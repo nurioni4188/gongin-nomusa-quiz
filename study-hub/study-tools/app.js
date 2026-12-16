@@ -35,6 +35,10 @@ try{
 const complete=await window.NOMUSA_COMPLETE_LOAD();
 const questions=[...new Map([...(window.QDATA||[]),...legacy,...(window.NOMUSA_FIRST_V42_TWO_THEORY||[]),...complete.first].filter(q=>q&&q.k).map(q=>[q.k,q])).values()];
 const questionById=new Map(questions.map(q=>[q.k,q]));
+// NOMUSA_HIDE_20261216 (소유자 요청): 1차 2008~2011년·경제학원론, 2차 민사소송법은 목록에서 숨김(데이터·저장기록·ID는 그대로).
+const hiddenFirst=q=>Number(q.y)<=2011||/경제/.test(q.s||'');
+const hiddenEssay=r=>/민사소송법/.test(r.subject||'');
+const visibleQuestions=questions.filter(q=>!hiddenFirst(q));
 const essaySources=new Map([
  ...(window.N27_CATALOG?.items||[]),
  ...(window.NOMUSA_2013_2014_SPLIT_V1?.items||[])
@@ -130,15 +134,15 @@ const sel=(id,values,label,valueFn)=>{
  if([...select.options].some(o=>o.value===keep))select.value=keep;
 };
 const uniq=list=>[...new Set(list)].filter(x=>x!=null&&x!=='').sort((a,b)=>String(a).localeCompare(String(b),'ko'));
-sel('fYear',uniq(questions.map(q=>q.y)).sort((a,b)=>b-a),'전체 연도',x=>x+'년');
-sel('fSubject',uniq(questions.map(q=>q.s)),'전체 과목');
-sel('pYear',uniq(essay.map(q=>q.year)).sort((a,b)=>b-a),'전체 연도',x=>x+'년');
-sel('pSubject',uniq(essay.map(q=>q.subject)),'전체 과목');
+sel('fYear',uniq(visibleQuestions.map(q=>q.y)).sort((a,b)=>b-a),'전체 연도',x=>x+'년');
+sel('fSubject',uniq(visibleQuestions.map(q=>q.s)),'전체 과목');
+sel('pYear',uniq(essay.filter(q=>!hiddenEssay(q)).map(q=>q.year)).sort((a,b)=>b-a),'전체 연도',x=>x+'년');
+sel('pSubject',uniq(essay.filter(q=>!hiddenEssay(q)).map(q=>q.subject)),'전체 과목');
 function isWrong(q){const d=store.items[q.k];return savedWrong.has(q.k)||Boolean(d&&Number(d.reviews)>0&&d.lastRating==='again')}
 function due(q){const d=store.items[q.k];return Boolean(d?.dueAt && new Date(d.dueAt).getTime()<=Date.now())}
 function updatePool(preferredId){
  const year=E('fYear').value,subject=E('fSubject').value,query=E('fQuery').value.trim().toLowerCase();
- pool=questions.filter(q=>(!year||String(q.y)===year)&&(!subject||q.s===subject)
+ pool=visibleQuestions.filter(q=>(!year||String(q.y)===year)&&(!subject||q.s===subject)
   &&(!query||[q.k,q.q,q.s,String(q.n)].some(x=>plain(x).toLowerCase().includes(query)))
   &&(!E('fWrong').checked||isWrong(q))&&(!E('fDue').checked||due(q)));
  const i=pool.findIndex(q=>q.k===(preferredId||store.lastId));
@@ -309,7 +313,7 @@ E('importStudyBackup').addEventListener('change',async ev=>{
 });
 function selectPItems(){
  const y=E('pYear').value,s=E('pSubject').value,prev=E('pItem').value;
- const rows=essay.filter(e=>(!y||String(e.year)===y)&&(!s||e.subject===s));
+ const rows=essay.filter(e=>!hiddenEssay(e)&&(!y||String(e.year)===y)&&(!s||e.subject===s));
  E('pItem').innerHTML='<option value="">문항 선택</option>'+rows.map(r=>'<option value="'+esc(r.id)+'">'+esc(r.year+' · '+r.subject+' · '+r.topic+' ('+(r.points||'?')+'점)')+'</option>').join('');
  if(rows.some(r=>r.id===prev))E('pItem').value=prev;
  else if(rows.length)E('pItem').value=rows[0].id;
