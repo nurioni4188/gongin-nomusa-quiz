@@ -2,7 +2,10 @@
 // Generated structures are NOT final model answers, legal opinions, or approved scoring keys.
 (function buildLegacy181AutoDrafts(){
   'use strict';
-  const source = (window.N27_CATALOG?.items || []).filter(r=>r.sourceOnly);
+  // 2026-12-16 V2 cascade fix: 6dc7994 moved six 2007-2011 items to EXPLANATION_DRAFT
+  // (sourceOnly:false). Keep them in this 181-item sidecar so the V2~V15 baselines stay intact.
+  const isV80Draft = r => r.answerStatus==='EXPLANATION_DRAFT' && r.sourceOnly===false && r.scoringApproved===false && /^legacy2-/.test(r.id||'');
+  const source = (window.N27_CATALOG?.items || []).filter(r=>r.sourceOnly || isV80Draft(r));
   const isTextSource = row => !/^\s*\[이미지형/.test(row.sourceText || '');
   const isGroup = row => /^(2013_|2014_)/.test(row.id) || !isTextSource(row);
   const subjectType = s => /노동경제/.test(s)?'economics':/경영조직/.test(s)?'organization':/인사노무/.test(s)?'hrm':/행정쟁송/.test(s)?'administrative':/민사소송/.test(s)?'civil':/노동법/.test(s)?'labor':'general';

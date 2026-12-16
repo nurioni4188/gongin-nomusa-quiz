@@ -3,6 +3,9 @@
  * app save keys, original IDs, original points or source PDF.
  * "All 57 drafted" does not mean 50pt 8-10 page manuscripts were certified. */
 (function(){'use strict';
+// 2026-12-16 V2 cascade fix: question-source provenance is unchanged when 6dc7994 authored
+// an EXPLANATION_DRAFT answer for a legacy source-only item (sourceOnly flipped to false).
+const legacyTextSource=q=>!!q.sourceOnly||(q.answerStatus==='EXPLANATION_DRAFT'&&q.sourceOnly===false&&/^legacy2-/.test(q.id||''));
 const before=window.NOMUSA_CANONICAL_SELECTION_V1;
 const catalog=window.N27_CATALOG?.items||[];
 const drafts=window.NOMUSA_V8_MANUSCRIPTS||{};
@@ -39,7 +42,7 @@ for(const id of pending){
     detailed:draft.full,compressed:draft.compact,
     detailedBeforeV8:prev.detailed,compressedBeforeV8:prev.compressed,
     issueBasedEssayV8:'ORIGINAL_QUESTION_ANSWER_REWRITTEN',
-    originalQuestionSourceType:q.sourceOnly?'LEGACY_HWP_TEXT_ONLY':'CATALOG_PDF_OR_EXAM_TEXT',
+    originalQuestionSourceType:legacyTextSource(q)?'LEGACY_HWP_TEXT_ONLY':'CATALOG_PDF_OR_EXAM_TEXT',
     recoveredQuestion2023:q.id==='2023-labor1-1'?recovered:null,
     legalAcademicEvidenceV8:draft.status||'HOLD',
     examYearOriginalPDFVisualVerified:false,
@@ -48,7 +51,7 @@ for(const id of pending){
     contentApproved:false,scoringApproved:false});
  rows.push(Object.freeze({id,year:q.year,points:q.points,subject:q.subject,
     manuscriptChars:draft.full.length,compressedChars:draft.compact.length,
-    sourceOnly:!!q.sourceOnly,
+    sourceOnly:legacyTextSource(q),
     sourcePageReadback:q.id==='2023-labor1-1'?'REPO_PDF_2023_P2':'NOT_APPROVED',
     previousDetailedSaved:!!transformed[id].detailedBeforeV8,
     previousCompressedSaved:!!transformed[id].compressedBeforeV8,
