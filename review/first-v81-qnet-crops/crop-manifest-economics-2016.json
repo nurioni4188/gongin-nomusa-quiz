@@ -1,0 +1,229 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2016-A-economics-101",
+      "page": 32,
+      "file": "legacy1-2016-A-economics-101.jpg",
+      "sha256": "89419c5e5ca7cc866103a956930257f380260cbde282e14211c20d626f50f878",
+      "bytes": 74949,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-102",
+      "page": 32,
+      "file": "legacy1-2016-A-economics-102.jpg",
+      "sha256": "3b2a26017a674ba9138af0a54a0b34447f40841c797665c227f16c9381a16e5b",
+      "bytes": 65518,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-103",
+      "page": 32,
+      "file": "legacy1-2016-A-economics-103.jpg",
+      "sha256": "ec09cf2c25c29bbbd071c60ca8f78f583b6896aa30b0b861663b335e7417c47d",
+      "bytes": 42692,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-104",
+      "page": 32,
+      "file": "legacy1-2016-A-economics-104.jpg",
+      "sha256": "4be1250d20f68d2503da260bf58bd3eab2c471a4dfb918c3404a0c28b410fcc5",
+      "bytes": 7431,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-105",
+      "page": 33,
+      "file": "legacy1-2016-A-economics-105.jpg",
+      "sha256": "e54dc70c22689f410a845848a295d098812fb257b20cc041c0a4a6021fb46d19",
+      "bytes": 59336,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-106",
+      "page": 33,
+      "file": "legacy1-2016-A-economics-106.jpg",
+      "sha256": "99e51c23af293f8926a0c037cf3b20aaca2de5543ab54ba4907d35d3541fc9e6",
+      "bytes": 49862,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-107",
+      "page": 33,
+      "file": "legacy1-2016-A-economics-107.jpg",
+      "sha256": "b493fbfffca886722f5fd17dc2829b3ac9e1fe58c009557541f32c535fa60045",
+      "bytes": 59523,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-108",
+      "page": 33,
+      "file": "legacy1-2016-A-economics-108.jpg",
+      "sha256": "5cedc88c9e5ba5bf4f34b34cdee2be3ecc6d2c8eaef5fe70e078125294048df6",
+      "bytes": 35708,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-109",
+      "page": 34,
+      "file": "legacy1-2016-A-economics-109.jpg",
+      "sha256": "c33401d5795720d520d3f7f1f07bb45ff4c4e7e35833e31abeee606199d2ce75",
+      "bytes": 41084,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-110",
+      "page": 34,
+      "file": "legacy1-2016-A-economics-110.jpg",
+      "sha256": "2af837ef3dfe52082966d9c5f71e5b394d591163a318ded6b6ad541bb94ec13b",
+      "bytes": 47663,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-111",
+      "page": 34,
+      "file": "legacy1-2016-A-economics-111.jpg",
+      "sha256": "41521075edbfe3ab6d30a7effcb805b49e71521b2f05cfc7e1c383e458818da2",
+      "bytes": 35735,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-112",
+      "page": 34,
+      "file": "legacy1-2016-A-economics-112.jpg",
+      "sha256": "0531f5ae2d02cf845c69c39b23d2d722ed68a57069b25fb82f94c00411f662a2",
+      "bytes": 38959,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-113",
+      "page": 35,
+      "file": "legacy1-2016-A-economics-113.jpg",
+      "sha256": "817966d035d01e7cbcf94f7e945a4fb090f841c26e338f4cf2d8d2fa3c7cf76e",
+      "bytes": 32039,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-114",
+      "page": 35,
+      "file": "legacy1-2016-A-economics-114.jpg",
+      "sha256": "2aa1870e8f813ceec5ecdfd73fb91ce591479fad0b500b36e780f5f2b3d1c24c",
+      "bytes": 30423,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-115",
+      "page": 35,
+      "file": "legacy1-2016-A-economics-115.jpg",
+      "sha256": "90a0794751a634e2bfbcdcd9a870468ecc1a8d4a2d859034766664a9e4f33acc",
+      "bytes": 31248,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-116",
+      "page": 35,
+      "file": "legacy1-2016-A-economics-116.jpg",
+      "sha256": "ca95fb32223f06aee4e3bbb81ec19d34c9527b50d43a60b4534577488df25e6c",
+      "bytes": 67314,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-117",
+      "page": 35,
+      "file": "legacy1-2016-A-economics-117.jpg",
+      "sha256": "20aa1c3f47236ea66167cdcf809b92c11ae7b7a5e18be7faf850b7eea272be82",
+      "bytes": 12051,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-118",
+      "page": 36,
+      "file": "legacy1-2016-A-economics-118.jpg",
+      "sha256": "130279c130b5706d90c408c09a0334f4c81384275ac37660b26bd3627ab51eee",
+      "bytes": 42268,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-119",
+      "page": 36,
+      "file": "legacy1-2016-A-economics-119.jpg",
+      "sha256": "1a89e308f7e17ef9758ce0ee0dea7c3646c318d577400c823891fa78f238d1c7",
+      "bytes": 40867,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-120",
+      "page": 36,
+      "file": "legacy1-2016-A-economics-120.jpg",
+      "sha256": "450c9b70abc00c4501236dc44085fbd266e1a65ff6e2a770b06108c71ecd7fbe",
+      "bytes": 51382,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-121",
+      "page": 36,
+      "file": "legacy1-2016-A-economics-121.jpg",
+      "sha256": "eedbe0a1127a6c217d02ff3486af61cac08e8277d0faa6de74c5d1e7cbe0758c",
+      "bytes": 14864,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-122",
+      "page": 37,
+      "file": "legacy1-2016-A-economics-122.jpg",
+      "sha256": "6462bfc6532fb7362220821c0e94dc53704de432ab1e46c2af81a6957cdfd338",
+      "bytes": 60654,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-123",
+      "page": 37,
+      "file": "legacy1-2016-A-economics-123.jpg",
+      "sha256": "d7139c878fe1080b8c23a37cc1cbafee10e15da5f5b7e2d0b7fa26a53cfb4840",
+      "bytes": 40760,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-124",
+      "page": 37,
+      "file": "legacy1-2016-A-economics-124.jpg",
+      "sha256": "14f8875dd3856b4cfe1cb7d1aadf48260f34049078b297df80a7a82b09fb38c7",
+      "bytes": 54630,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    },
+    {
+      "id": "legacy1-2016-A-economics-125",
+      "page": 37,
+      "file": "legacy1-2016-A-economics-125.jpg",
+      "sha256": "6941b4173345481e23f769c5b57015eb1f5efe546e70c70abb7cbd21da8d0ac1",
+      "bytes": 40219,
+      "sourcePDF": "2016-economics-A.pdf",
+      "sourcePDFSha256": "eb20585599fee9541ea5eae5ad7d56e87cba75a4c6fe1ed674f7280e43a3ac5e"
+    }
+  ]
+}
