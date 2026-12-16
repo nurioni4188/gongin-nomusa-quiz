@@ -97,9 +97,14 @@ const hasLegacyQdataEvidence=q=>q.chk==='MATCH'&&typeof q.img==='string'&&q.img.
 const hasV42CrosscheckedEvidence=q=>q.sourceReviewStatus==='V42_FULL_IMAGE_FIVE_OPTIONS_OFFICIAL_KEY_AND_THEORY_CROSSCHECKED'
  &&typeof q.finalAnswerPDFSHA256==='string'&&q.finalAnswerPDFSHA256.length>0
  &&typeof q.sourcePDFSHA256==='string'&&q.sourcePDFSHA256.length>0;
+// P5 (2026-12-16, 소유자 승인): Q-Net 공식 A형 원본 PDF(SHA)와 공식 최종정답표(SHA)로 대조된 Lane A 전사 문항.
+const hasP5OfficialKeyEvidence=q=>q.sourceReviewStatus==='P5_QNET_OFFICIAL_FINAL_KEY_CROSSCHECKED'
+ &&typeof q.finalAnswerPDFSHA256==='string'&&q.finalAnswerPDFSHA256.length===64
+ &&typeof q.sourcePDFSHA256==='string'&&q.sourcePDFSHA256.length===64
+ &&q.officialKeyP5&&Number(q.a?.[0])===Number(q.officialKeyP5.answer);
 const confirmKey=q=>q&&Array.isArray(q.o)&&q.o.length===5&&Array.isArray(q.a)&&q.a.length===1
  &&Number.isInteger(Number(q.a[0]))&&Number(q.a[0])>=1&&Number(q.a[0])<=5
- &&(hasLegacyQdataEvidence(q)||hasV42CrosscheckedEvidence(q));
+ &&(hasLegacyQdataEvidence(q)||hasV42CrosscheckedEvidence(q)||hasP5OfficialKeyEvidence(q));
 const sel=(id,values,label,valueFn)=>{
  const select=E(id),keep=select.value;
  select.innerHTML='<option value="">'+esc(label)+'</option>'+values.map(v=>'<option value="'+esc(v)+'">'+esc(valueFn?valueFn(v):v)+'</option>').join('');
