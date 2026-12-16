@@ -2,8 +2,19 @@
 
 Codex, ChatGPT, Claude 등 이 저장소를 여는 모든 AI 에이전트는 작업 전에 이 파일을 따른다.
 
+## 0. 최신 운영 구조 (2026-12-16 갱신 — 아래 1·3장보다 우선)
+- **운영판:** `https://nomu-go.vercel.app` (학습 허브 `/study-hub/`, 2차 `/second/`).
+  별도 프로젝트가 아니라 Vercel 프로젝트 `gongin-nomusa-rc27-preview`의 특정 배포를 가리키는 **별칭(alias)** 이다.
+- **운영 소스 브랜치:** `feature/nomusa-prd-v80`. `main`은 운영 소스가 아니다(단일 `index.html`만 있음).
+- **작업 방식:** `feature/nomusa-prd-v80`에서 `review/<주제>-<YYYYMMDD>` 브랜치를 만들고 Draft PR(대상 `feature/nomusa-prd-v80`) → 보호 Preview까지 진행.
+  PR 병합과 운영 반영(별칭 재지정)은 **PR별 소유자 승인 후에만** 한다.
+- **필수 게이트:** `second/`·`study-hub/`·카탈로그·`data.js`를 바꾸는 PR은
+  `python scripts/nomusa-apply-chain-gate.py .` (CI: `.github/workflows/nomusa-apply-chain-gate.yml`) 통과 필수.
+  특히 `answerStatus`·`sourceOnly`·`approved` 같은 **상태 필드 변경**은 V2~V15 적용 체인을 끊을 수 있다(2026-12-16 장애, 7장).
+- 운영 배포 절차는 7장을 따른다.
+
 ## 1. 작업 범위
-- 작업 브랜치: `review/nomusa-auto-v1-20year-gate-20261115` (기존 Draft PR #3). 새 PR은 꼭 필요할 때만.
+- (2026-11-17 기준, 0장으로 대체) 작업 브랜치: `review/nomusa-auto-v1-20year-gate-20261115` (기존 Draft PR #3). 새 PR은 꼭 필요할 때만.
 - **변경 금지:** `main`, Production, 기존 Vercel Preview(`gongin-nomusa-rc27-preview`), RC27/RC35, 문제 ID, 수험생 저장키, `source_pdf/`의 공식 원본 파일.
 - **금지 행위:** 배포, Draft PR 병합, 신규 Vercel 프로젝트·DB·서버, AI 자동채점, 이메일 자동 발송.
 - 변경 허용: 검토 브랜치의 검증 스크립트, 근거 자료, CI, 심사 패킷, 보고서, 스킬.
@@ -48,3 +59,31 @@ python scripts/nomusa-v23-validation-ledger.py .
 - 결과는 `review/NOMUSA_V23_*` 형식(또는 다음 버전 V24)의 원장·오류보고서·실행기록으로 남기고, 스킬 파일의 재현 경로를 갱신한다.
 - 같은 브랜치를 여러 에이전트가 동시에 수정하지 않는다. 한쪽 작업이 커밋된 뒤 다음 작업을 시작한다.
 - 생성물 `review-artifacts/`는 커밋하지 않는다(CI artifact로 게시).
+
+## 7. 운영 배포 절차 (2026-12-16)
+운영판 nomu-go는 별칭이므로 **"검증된 Preview 배포에 별칭을 옮기는 것"이 곧 운영 반영**이다. 소유자 승인 후에만 실행한다.
+
+1. **Preview 생성** — PR 브랜치 커밋으로 `gongin-nomusa-rc27-preview` 프로젝트에 Preview 배포(보호 상태 유지).
+   Vercel MCP `create_deployment`(gitSource: github `nurioni4188/gongin-nomusa-quiz`, ref=브랜치, sha=커밋) 또는 CLI.
+2. **Preview 검증** — 적용 체인 게이트 로컬/CI PASS + 실브라우저에서 `/study-hub/`·`/second/` 콘솔 오류 0건, 표시 가능 답안 328/328, 모바일 가로 넘침 없음.
+3. **운영 반영 (소유자 PC, Vercel CLI)** — 별칭 지정은 Claude 연결 권한으로는 403이므로 소유자가 실행한다.
+   ```powershell
+   vercel alias set <새-preview-주소>.vercel.app nomu-go.vercel.app --scope onnuri4188gmailcoms-projects
+   ```
+4. **되돌리기** — 직전 운영 배포 주소로 다시 지정한다. 반영 전에 직전 주소를 PR 본문에 기록해 둔다.
+   ```powershell
+   vercel alias set <직전-운영-배포>.vercel.app nomu-go.vercel.app --scope onnuri4188gmailcoms-projects
+   ```
+5. **반영 후 확인** — 캐시 우회 주소(`?v=YYYYMMDD`)로 PC 1440·모바일 375 이하에서 콘솔 오류 0건 확인. 반영 전 열어둔 탭의 오류 기록("earlier page load")은 제외.
+
+### 운영 배포 이력
+| 일시(KST) | 운영 배포 | 소스 | 비고 |
+|---|---|---|---|
+| 2026-12-16 10:43 이전 | `gongin-nomusa-rc27-preview-952xkjenb` | ec2090e 상당(CLI) | V2~V15 중단(콘솔 오류 14건) 상태 |
+| 2026-12-16 11:08 | `gongin-nomusa-rc27-preview-j1f9a9zyj` | 8f080ea (PR #4) | 체인 복구, 오류 0건 |
+
+### 2026-12-16 장애 기록 (재발 방지 근거)
+- 원인 커밋 `6dc7994`: 2007~2011 법률 50점 6건을 `EXPLANATION_DRAFT`(`sourceOnly:false`)로 변경 → `second/legacy-181-answer-drafts-v1110.js`가 `sourceOnly` 행만 수집하여 181→175건 → canonical 6건 표시 불가 → `nomusa-thin-answer-apply-v2.js` 예외 → V3~V15 기준값 불일치로 연쇄 중단.
+- 수정 PR #4(`8f080ea`): v1110 수집 조건과 V8 출처 판정 보완. 모든 `NOMUSA_*` 전역값이 마지막 정상 커밋(`6dc7994^`)과 동일함을 확인.
+- 소유자 결정: 위 6건은 기존 장문 재작성 답안을 표시하고, `6dc7994`의 초안은 카탈로그 데이터에만 보존.
+- 기준 지문 `review/NOMUSA_APPLY_CHAIN_BASELINE.json`: 의도한 답안 변경이면 `--update-baseline`으로 갱신해 같은 PR에 커밋하고, PR 본문에 바뀐 전역값을 적는다.
