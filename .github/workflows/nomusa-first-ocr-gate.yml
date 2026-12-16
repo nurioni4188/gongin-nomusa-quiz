@@ -1,0 +1,30 @@
+name: NOMUSA 1차 전사 OCR 대조 게이트
+on:
+  pull_request:
+    paths:
+      - 'review/NOMUSA_FIRST_V80_LANE_A_BATCH*'
+      - 'review/first-v81-qnet-crops/**'
+      - 'review/NOMUSA_FIRST_OCR_GATE_ALLOWLIST.json'
+      - 'scripts/nomusa-first-transcription-ocr-gate.py'
+  push:
+    branches: ['review/**']
+    paths:
+      - 'review/NOMUSA_FIRST_V80_LANE_A_BATCH*'
+      - 'review/first-v81-qnet-crops/**'
+jobs:
+  ocr-gate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tesseract (kor)
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list || true
+          sudo apt-get update -o Acquire::Retries=3
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-kor
+      - name: OCR gate
+        run: python3 scripts/nomusa-first-transcription-ocr-gate.py . --report ocr-gate-report.json
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-gate-report
+          path: ocr-gate-report.json
