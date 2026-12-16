@@ -20,6 +20,18 @@ if(window.NOMUSA_FIRST_BATCH_PACK && 'DecompressionStream' in window){
   legacy.push(...rows);
  }catch(err){console.warn('Legacy source-only bank could not be read:',err?.message||err)}
 }
+// P5-B (2026-12-16, 소유자 승인): 2011~2019 묶음 문항의 Q-Net 공식 최종정답 대조 근거를 붙인다.
+// 공식 정답 1개·정답표 SHA·원본 문제지 SHA·정답 일치·지문 대조(textMatch≥0.6)를 모두 갖춘 문항만 근거를 받는다.
+try{
+ const p5b=await fetch('/review/NOMUSA_FIRST_P5B_PACK_OFFICIAL_KEY_CROSSCHECK_20261216.json',{cache:'no-store'}).then(r=>r.ok?r.json():null);
+ const ok=new Map((p5b?.rows||[]).filter(r=>Number.isInteger(r.officialAnswer)&&r.match===true
+  &&String(r.answerKeySha256||'').length===64&&String(r.sourcePdfSha256||'').length===64
+  &&typeof r.textMatch==='number'&&r.textMatch>=0.6).map(r=>[r.id,r]));
+ for(const q of legacy){const r=ok.get(q.k);
+  if(!r||!Array.isArray(q.a)||q.a.length!==1||Number(q.a[0])!==r.officialAnswer)continue;
+  q.sourceReviewStatus='P5_QNET_OFFICIAL_FINAL_KEY_CROSSCHECKED';q.finalAnswerPDFSHA256=r.answerKeySha256;q.sourcePDFSHA256=r.sourcePdfSha256;
+  q.officialKeyP5={answer:r.officialAnswer,candidate:Number(q.a[0]),match:true,file:r.answerKeyFile||'',page:r.answerKeyPage||null,batch:'P5-B'};}
+}catch(err){console.warn('P5-B official key ledger could not be read:',err?.message||err)}
 const complete=await window.NOMUSA_COMPLETE_LOAD();
 const questions=[...new Map([...(window.QDATA||[]),...legacy,...(window.NOMUSA_FIRST_V42_TWO_THEORY||[]),...complete.first].filter(q=>q&&q.k).map(q=>[q.k,q])).values()];
 const questionById=new Map(questions.map(q=>[q.k,q]));
