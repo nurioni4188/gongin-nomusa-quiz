@@ -1,0 +1,58 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2021-A-management-101",
+      "page": 34,
+      "file": "legacy1-2021-A-management-101.jpg",
+      "sha256": "59c4cb53667e58d6c90837db0fed24e19fd3fe9d6eded26bad197a0a8352b3d9",
+      "bytes": 14350,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-management-102",
+      "page": 34,
+      "file": "legacy1-2021-A-management-102.jpg",
+      "sha256": "902228160ace96b386e8e6eb8a96c793a9063256fd0cfad4a872055e0e2aa513",
+      "bytes": 41142,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-management-103",
+      "page": 34,
+      "file": "legacy1-2021-A-management-103.jpg",
+      "sha256": "58dbc215be104e7542d00a7e4fb078c75fb2f8ffae32ca6138f0e33d2590120f",
+      "bytes": 41609,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-management-104",
+      "page": 34,
+      "file": "legacy1-2021-A-management-104.jpg",
+      "sha256": "1640b21efdbc1106509e5c32247803e1a18aa7a3775d7d3940925aabd0f88311",
+      "bytes": 31689,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-management-105",
+      "page": 34,
+      "file": "legacy1-2021-A-management-105.jpg",
+      "sha256": "9e40659e673dee7ef14e19516f898455e2782c098e85edf358916fd40ffc1957",
+      "bytes": 19795,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-economics-113",
+      "page": 36,
+      "file": "legacy1-2021-A-economics-113.jpg",
+      "sha256": "45ace8007b8a93930ec44520f7e5481c6caf561554d30d945d08f9b4d4b40d2c",
+      "bytes": 38781,
+      "sourcePDF": "2021-booklet-econ-group.pdf",
+      "sourcePDFSha256": "df53b6c7474281984a8155fea25762cbb6f175f7aeaa721236c523aac87f7531"
+    }
+  ]
+}

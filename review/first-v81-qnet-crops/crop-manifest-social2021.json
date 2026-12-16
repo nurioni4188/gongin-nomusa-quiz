@@ -1,0 +1,76 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2021-A-social-077",
+      "page": 27,
+      "file": "legacy1-2021-A-social-077.jpg",
+      "sha256": "7f5cd769dbea25d84ceb3779b64cecd888435fcdb17089b303590e468f8b4b50",
+      "bytes": 86486,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-social-081",
+      "page": 28,
+      "file": "legacy1-2021-A-social-081.jpg",
+      "sha256": "3261b39f3374336e650c3c6526ceba1f1f337e3727de76b10cf69efc400a8574",
+      "bytes": 63816,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-social-086",
+      "page": 30,
+      "file": "legacy1-2021-A-social-086.jpg",
+      "sha256": "c759d627d5dd07b460168dbe7d6664dd6eb473bbfc4ebcc9d9f70f9bc128b139",
+      "bytes": 68364,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-social-088",
+      "page": 30,
+      "file": "legacy1-2021-A-social-088.jpg",
+      "sha256": "0849675605d57bf15a9a690fdd0e609b2f1a6f6dabce7195f6599dcecb57aea2",
+      "bytes": 28050,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-social-090",
+      "page": 31,
+      "file": "legacy1-2021-A-social-090.jpg",
+      "sha256": "76e4d5cfa4bf82190c65cd696481fb9a19da41f203665220190801e6a2fd9009",
+      "bytes": 112588,
+      "sourcePDF": "2021-booklet-econ-group.pdf",
+      "sourcePDFSha256": "df53b6c7474281984a8155fea25762cbb6f175f7aeaa721236c523aac87f7531"
+    },
+    {
+      "id": "legacy1-2021-A-social-091",
+      "page": 31,
+      "file": "legacy1-2021-A-social-091.jpg",
+      "sha256": "595d92404e1b40c75fcb85998d887911fc02ab430abec380cc477f4d3cdcff0e",
+      "bytes": 46086,
+      "sourcePDF": "2021-booklet-econ-group.pdf",
+      "sourcePDFSha256": "df53b6c7474281984a8155fea25762cbb6f175f7aeaa721236c523aac87f7531"
+    },
+    {
+      "id": "legacy1-2021-A-social-097",
+      "page": 33,
+      "file": "legacy1-2021-A-social-097.jpg",
+      "sha256": "a82bf8ca14d22077eac3a62a6cf1133fbdc25501bdb64627275db996599638b6",
+      "bytes": 85154,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-social-098",
+      "page": 33,
+      "file": "legacy1-2021-A-social-098.jpg",
+      "sha256": "f999e8192cd3dc8cadddb1827c030952c730aef5232b584e257945309e0a9bcd",
+      "bytes": 53892,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    }
+  ]
+}
