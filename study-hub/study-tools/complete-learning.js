@@ -22,6 +22,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA13:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH13_11Q_20261216.json',
     laneA14:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH14_8Q_20261216.json',
     laneA15:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH15_6Q_20261216.json',
+    laneA16:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH16_25Q_20261216.json',
+    laneA17:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH17_25Q_20261216.json',
     laneA18:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH18_25Q_20261216.json',
     laneA19:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH19_25Q_20261216.json',
     laneA20:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH20_25Q_20261216.json',
@@ -41,7 +43,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       return await r.json();
     }catch(err){failures.push(path+': '+err.message);return null}
   };
-  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9,laneA10,laneA11,laneA12,laneA13,laneA14,laneA15,laneA18,laneA19,laneA20,laneA21,laneA22,laneA23,laneA24,laneA25,laneA26,laneA27]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9),fetchJSON(paths.laneA10),fetchJSON(paths.laneA11),fetchJSON(paths.laneA12),fetchJSON(paths.laneA13),fetchJSON(paths.laneA14),fetchJSON(paths.laneA15),fetchJSON(paths.laneA18),fetchJSON(paths.laneA19),fetchJSON(paths.laneA20),fetchJSON(paths.laneA21),fetchJSON(paths.laneA22),fetchJSON(paths.laneA23),fetchJSON(paths.laneA24),fetchJSON(paths.laneA25),fetchJSON(paths.laneA26),fetchJSON(paths.laneA27)]);
+  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9,laneA10,laneA11,laneA12,laneA13,laneA14,laneA15,laneA16,laneA17,laneA18,laneA19,laneA20,laneA21,laneA22,laneA23,laneA24,laneA25,laneA26,laneA27]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9),fetchJSON(paths.laneA10),fetchJSON(paths.laneA11),fetchJSON(paths.laneA12),fetchJSON(paths.laneA13),fetchJSON(paths.laneA14),fetchJSON(paths.laneA15),fetchJSON(paths.laneA16),fetchJSON(paths.laneA17),fetchJSON(paths.laneA18),fetchJSON(paths.laneA19),fetchJSON(paths.laneA20),fetchJSON(paths.laneA21),fetchJSON(paths.laneA22),fetchJSON(paths.laneA23),fetchJSON(paths.laneA24),fetchJSON(paths.laneA25),fetchJSON(paths.laneA26),fetchJSON(paths.laneA27)]);
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -60,6 +62,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
   if(!Array.isArray(laneA13?.rows)||laneA13.rows.length!==11)failures.push('V80 Lane A 13차 배치(11문항) 원장 행수 불일치');
   if(!Array.isArray(laneA14?.rows)||laneA14.rows.length!==8)failures.push('V80 Lane A 14차 배치(8문항) 원장 행수 불일치');
   if(!Array.isArray(laneA15?.rows)||laneA15.rows.length!==6)failures.push('V80 Lane A 15차 배치(6문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA16?.rows)||laneA16.rows.length!==25)failures.push('V80 Lane A 16차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA17?.rows)||laneA17.rows.length!==25)failures.push('V80 Lane A 17차 배치(25문항) 원장 행수 불일치');
   if(!Array.isArray(laneA18?.rows)||laneA18.rows.length!==25)failures.push('V80 Lane A 18차 배치(25문항) 원장 행수 불일치');
   if(!Array.isArray(laneA19?.rows)||laneA19.rows.length!==25)failures.push('V80 Lane A 19차 배치(25문항) 원장 행수 불일치');
   if(!Array.isArray(laneA20?.rows)||laneA20.rows.length!==25)failures.push('V80 Lane A 20차 배치(25문항) 원장 행수 불일치');
@@ -89,6 +93,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     ...(laneA13?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA14?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA15?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA16?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA17?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA18?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA19?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA20?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
