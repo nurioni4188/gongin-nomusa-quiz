@@ -39,9 +39,10 @@ def main():
                     })""")
                     assert inventory["target"]==181 and inventory["individualDrafts"]==132
                     assert inventory["bundleReview"]==14 and inventory["imageReview"]==35
-                    assert inventory["catalog"]==309 and inventory["years"]==20 and inventory["idCount"]==309
+                    # 2026-12-16: catalog grew 309 -> 377 (309 base + 68 mounted split children); IDs stay unique.
+                    assert inventory["catalog"]==377 and inventory["years"]==20 and inventory["idCount"]==377
                     assert inventory["approved"]==0
-                    results.append({"viewport":width,"check":"original_catalog_309_and_181_registry","status":"PASS"})
+                    results.append({"viewport":width,"check":"catalog_377_and_181_registry","status":"PASS"})
                     page.locator('[data-year="2010"]').click()
                     if width<701:page.locator('[data-action="list-toggle"]').click()
                     page.locator(f'[data-question="{key}"]').click()
@@ -86,7 +87,9 @@ def main():
                     assert '2026년' in page.locator('[data-selected-id]').locator("xpath=..").inner_text()
                     assert page.locator('[data-pane="detail"]').is_enabled()
                     assert page.locator('[data-pane="compressed"]').is_enabled()
-                    assert '학습용 초안' in page.locator('#trace-content').inner_text()
+                    # 2026-12-16: label became '문항별 심화답안 초안 · … · 공식 모범답안 아님'; keep the non-official-draft intent.
+                    trace=page.locator('#trace-content').inner_text()
+                    assert '초안' in trace and '공식 모범답안 아님' in trace
                     assert page.evaluate('document.documentElement.scrollWidth-document.documentElement.clientWidth')<=1
                     results.append({"viewport":width,"check":"existing_2026_answers_and_mobile_overflow","status":"PASS"})
                 except Exception as exc:
