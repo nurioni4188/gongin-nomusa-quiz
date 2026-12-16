@@ -1,0 +1,1061 @@
+{
+ "schema": "NOMUSA_FIRST_V80_LANE_A_BATCH3_25Q/1",
+ "asOfKST": "2026-12-16",
+ "repo": "nurioni4188/gongin-nomusa-quiz",
+ "branch": "feature/nomusa-prd-v80",
+ "workOrder": "WO-2026-1216-01 P1-E",
+ "sourceLedger": "review/NOMUSA_FIRST_V54_686_UNIFIED_PRIMARY_SOURCE_LEDGER_20261118.json",
+ "method": "Visual read of 25 official QNet A-form crops in review/first-v48-provisional-crops not used by batches 1-2 (civil 11, management 3, social insurance 11). Crop SHA-256 matched to the V54 ledger before transcription. Answers reasoned independently from statute text / case law / calculation, then compared with the prior unapproved ledger candidate. Remaining 7 crops (2021 social 083·084·085·087·095·096·099) are left for the next batch.",
+ "countsByYearSubject": {
+  "2020-civil": 4,
+  "2021-civil": 7,
+  "2020-management": 3,
+  "2020-social": 9,
+  "2021-social": 2
+ },
+ "crossCheckAgainstPriorUnapprovedLedgerCandidate": {
+  "totalItems": 25,
+  "independentlyMatchingPriorCandidate": 24,
+  "heldNoCandidate": 1,
+  "heldIds": [
+   "legacy1-2021-A-civil-067"
+  ]
+ },
+ "importantLimits": [
+  "officialAnswerTableVerified is false for all 25 items; confirmKey keeps grading and reveal closed for all of them.",
+  "independentHumanReviewerSignoff is false for all 25 items.",
+  "examDateStatuteVerified is false: article numbers and amounts for 2020/2021 social insurance law are read as of the exam date by the reviewer but not checked against law.go.kr version history (MEDIUM confidence items: 2020 social 097·099, 2021 social 076·080).",
+  "legacy1-2021-A-civil-067: reviewer reads both ① and ⑤ as correct statements, conflicting with the prior ledger candidate ①; reasonedCandidateAnswer=null (HOLD) instead of guessing.",
+  "Several crops include the next question below the target (cropContainsAdjacentQuestion=true); only the target question is transcribed.",
+  "This file does not modify the V54 686 ledger; additive overlay only."
+ ],
+ "rows": [
+  {
+   "id": "legacy1-2020-A-civil-060",
+   "year": 2020,
+   "subject": "민법",
+   "questionNumber": 60,
+   "form": "A",
+   "sourcePdfPage": 20,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-civil-060.jpg",
+   "sourceCropSha256": "b5a940351f60e0ba91834bfa38b1dfd2f33b2ebe2cbfb9fa7efd1b0725c1d926",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "법률행위의 무효 또는 취소에 관한 설명으로 옳은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "법률행위의 일부분이 무효인 경우 원칙적으로 그 일부분만 무효이다.",
+    "제한능력자가 법률행위를 취소한 경우 원칙적으로 그가 받은 이익전부를 상환하여야 한다.",
+    "취소할 수 있는 법률행위는 추인권자의 추인이 있은 후에는 취소하지 못한다.",
+    "법률행위의 취소권은 법률행위를 한 날부터 3년 내에, 추인할 수 있는 날부터 10년 내에 행사하여야 한다.",
+    "매도인에게 부과될 공과금을 매수인이 책임진다는 취지의 특약은 사회질서에 반하므로 무효이다."
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "민법 제143조 제1항은 취소할 수 있는 법률행위는 추인 후에는 취소하지 못한다고 규정하므로 ③이 옳다.",
+   "optionExplanations": [
+    "틀림 - 제137조: 일부무효는 원칙적으로 전부무효.",
+    "틀림 - 제141조 단서: 제한능력자는 현존이익 한도에서 상환.",
+    "옳음(정답) - 제143조 제1항.",
+    "틀림 - 제146조: 추인할 수 있는 날부터 3년, 법률행위를 한 날부터 10년(기간이 뒤바뀜).",
+    "틀림 - 판례: 공과금 부담 특약은 사회질서 위반이 아니어서 유효."
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-civil-065",
+   "year": 2020,
+   "subject": "민법",
+   "questionNumber": 65,
+   "form": "A",
+   "sourcePdfPage": 22,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-civil-065.jpg",
+   "sourceCropSha256": "7bc01bf2424b156d2f6593fce2f45cf3c84823dcab9522aa7d1cb85da81198d6",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "민법상 과실상계에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "불법행위의 성립에 관한 가해자의 과실과 과실상계에서의 피해자의 과실은 그 의미를 달리 한다.",
+    "피해자에게 과실이 있는 경우 가해자가 과실상계를 주장하지 않았더라도 법원은 손해배상액을 정함에 있어서 이를 참작하여야 한다.",
+    "매도인의 하자담보책임은 법이 특별히 인정한 무과실책임이지만 그 하자의 발생 및 확대에 가공한 매수인의 잘못이 있다면 법원은 이를 참작하여 손해배상의 범위를 정하여야 한다.",
+    "피해자의 부주의를 이용하여 고의의 불법행위를 한 자는 특별한 사정이 없는 한 피해자의 그 부주의를 이유로 과실상계를 주장할 수 없다.",
+    "손해를 산정함에 있어서 손익상계와 과실상계를 모두 하는 경우 손익상계를 먼저 하여야 한다."
+   ],
+   "reasonedCandidateAnswer": 5,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 과실상계를 먼저 한 뒤 손익상계를 하여야 한다고 보므로 ⑤가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례: 불법행위 성립의 과실과 과실상계의 과실(신의칙상 부주의)은 의미가 다름.",
+    "옳음 - 판례: 과실상계는 직권 참작 사유.",
+    "옳음 - 판례: 하자담보책임에도 과실상계 법리 유추로 매수인 잘못 참작.",
+    "옳음 - 판례: 피해자의 부주의를 이용한 고의 불법행위자는 과실상계 주장 불가.",
+    "틀림(정답) - 판례: 과실상계 후 손익상계 순서."
+   ],
+   "priorUnapprovedCandidate": [
+    5
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-civil-066",
+   "year": 2020,
+   "subject": "민법",
+   "questionNumber": 66,
+   "form": "A",
+   "sourcePdfPage": 22,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-civil-066.jpg",
+   "sourceCropSha256": "123eeabcb7361b799acc0af203b93c5bb9a35bd3c2da528e6f8f64a8f8f46aec",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "채권자 甲, 채무자 乙, 수익자 丙을 둘러싼 채권자취소소송에 관한 설명으로 옳은 것은? (단, 乙에게는 甲 외에 다수의 채권자가 존재하며 다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "채권자취소소송에서 원고는 甲이고 피고는 乙과 丙이다.",
+    "원상회복으로 丙이 금전을 지급하여야 하는 경우에 甲은 직접 자신에게 이를 지급할 것을 청구할 수 있다.",
+    "채권자취소권 행사의 효력은 소를 제기한 甲의 이익을 위해서만 발생한다.",
+    "乙의 사해의사는 특정 채권자인 甲을 해한다는 인식이 필요하다.",
+    "채권자취소소송은 甲이 乙의 대리인으로서 수행하는 것이다."
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 원상회복으로 금전 지급을 구하는 경우 취소채권자가 직접 자기에게 지급을 청구할 수 있다고 하므로 ②가 옳다.",
+   "optionExplanations": [
+    "틀림 - 피고는 수익자·전득자이고 채무자는 피고적격이 없음(판례).",
+    "옳음(정답) - 금전·동산 인도는 채권자 직접 청구 가능(판례).",
+    "틀림 - 제407조: 모든 채권자의 이익을 위하여 효력.",
+    "틀림 - 판례: 공동담보 부족을 인식하면 족하고 특정 채권자를 해한다는 인식은 불요.",
+    "틀림 - 채권자는 자기 이름으로 고유의 권리를 행사함."
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-civil-069",
+   "year": 2020,
+   "subject": "민법",
+   "questionNumber": 69,
+   "form": "A",
+   "sourcePdfPage": 23,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-civil-069.jpg",
+   "sourceCropSha256": "33d0cd0054bd9cd3f762699694f40fdfaefff21ea1a957e611c32d8478e517a1",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "변제에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "금액이 서로 다른 채무가 부진정연대관계에 있을 때, 다액채무자가 일부 변제를 하는 경우 변제로 먼저 소멸하는 부분은 다액채무자가 단독으로 채무를 부담하는 부분이다.",
+    "채권의 준점유자에게 한 변제는 변제자가 선의이며 과실 없음을 입증하면 채권자에 대하여 효력이 있다.",
+    "변제충당에 관한 당사자의 특별한 합의가 없으면 그 채무의 비용, 이자, 원본의 순서로 변제에 충당하여야 한다.",
+    "채권의 일부에 대하여 변제자대위가 인정되는 경우 그 대위자는 채무자의 채무불이행을 이유로 채권자와 채무자간의 계약을 해제할 수 있다.",
+    "채권자가 변제수령을 거절하면 채무자는 공탁함으로써 그 채무를 면할 수 있다."
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "제483조 제2항에 따라 일부대위의 경우 채무불이행을 원인으로 한 계약해제는 채권자만 할 수 있으므로 ④가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례: 다액채무자의 일부변제는 단독부담 부분부터 소멸.",
+    "옳음 - 제470조.",
+    "옳음 - 제479조.",
+    "틀림(정답) - 제483조 제2항: 해제·해지는 채권자만 가능.",
+    "옳음 - 제487조."
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-052",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 52,
+   "form": "A",
+   "sourcePdfPage": 19,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-052.jpg",
+   "sourceCropSha256": "9cd9535990b302ee7e8bb288db8cf488ac02a0f587c4acb55c379509c2261a4a",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "법인 아닌 사단에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "이사에 결원이 생겨 손해가 생길 염려가 있는 경우, 임시이사의 선임에 관한 민법 제63조가 유추적용될 수 있다.",
+    "법인 아닌 사단이 그 명의로 총유재산에 관한 소송을 제기할 때에는 특별한 사정이 없는 한 사원총회의 결의를 거쳐야 한다.",
+    "대표자로부터 사단의 제반 업무처리를 포괄적으로 위임 받은 자의 대행행위의 효력은 원칙적으로 법인 아닌 사단에 미친다.",
+    "대표자가 정관에 규정된 대표권 제한을 위반하여 법률행위를 한 경우, 그 상대방이 대표권 제한 사실을 알았거나 알 수 있었을 경우가 아니라면 그 법률행위는 유효하다.",
+    "사원이 존재하지 않게 된 경우, 법인 아닌 사단은 청산사무가 완료될 때까지 청산의 목적 범위 내에서 권리의무의 주체가 된다."
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 제62조를 유추하여 대표자가 포괄적으로 위임한 자의 대행행위는 법인 아닌 사단에 효력이 없다고 보므로 ③이 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례: 제63조 유추적용.",
+    "옳음 - 판례: 총유재산 소송은 사원총회 결의 필요.",
+    "틀림(정답) - 판례: 제62조 위반의 포괄적 복임은 사단에 효력 없음.",
+    "옳음 - 판례: 상대방이 알았거나 알 수 있었던 경우가 아니면 유효(단, 총유물 처분은 별도 법리).",
+    "옳음 - 판례: 사원이 없게 되어도 청산 목적 범위 내 권리주체."
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "크롭 하단에 53번 문항이 함께 포함됨(53번은 이번 배치 대상 아님)."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-054",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 54,
+   "form": "A",
+   "sourcePdfPage": 20,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-054.jpg",
+   "sourceCropSha256": "bfc9c68434e37d1da6cbcd41973ab5d9eb85eb54e5fb72d532b21797323017b3",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "통정허위표시에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "통정허위표시가 성립하기 위해서는 표의자의 진의와 표시의 불일치에 관하여 상대방과의 사이에 합의가 있어야 한다.",
+    "통정허위표시로 무효인 법률행위는 채권자취소권의 대상이 될 수 있다.",
+    "통정허위표시로서 의사표시가 무효라고 주장하는 자는 그 무효사유에 해당하는 사실을 증명할 책임이 있다.",
+    "가장근저당권설정계약이 유효하다고 믿고 그 피담보채권을 가압류한 자는 통정허위표시의 무효로 대항할 수 없는 제3자에 해당하지 않는다.",
+    "가장양수인으로부터 소유권이전등기청구권 보전을 위한 가등기를 경료받은 자는 특별한 사정이 없는 한 선의로 추정된다."
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 가장근저당권의 피담보채권을 가압류한 자도 제108조 제2항의 제3자에 해당한다고 보므로 ④가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례: 상대방과의 합의 필요.",
+    "옳음 - 판례: 가장행위도 사해행위 취소 대상.",
+    "옳음 - 무효 주장자에게 증명책임.",
+    "틀림(정답) - 판례: 피담보채권 가압류권자는 보호되는 제3자에 해당.",
+    "옳음 - 판례: 제3자의 선의는 추정."
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-055",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 55,
+   "form": "A",
+   "sourcePdfPage": 20,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-055.jpg",
+   "sourceCropSha256": "ef9b42a8fe1c76a36c547e76c9ef68976a5610284619281dd4dcf889b96a0b30",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "물건에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "주물과 종물은 원칙적으로 동일한 소유자에게 속하여야 한다.",
+    "주물과 종물에 관한 민법 제100조제2항의 법리는 압류와 같은 공법상 처분에는 적용되지 않는다.",
+    "당사자는 주물을 처분할 때에 특약으로 종물을 제외하거나 종물만 별도로 처분할 수 있다.",
+    "노동의 대가인 임금은 법정과실이 아니다.",
+    "매매목적물이 인도되지 않았고 매수인도 대금을 완제하지 않은 경우, 특별한 사정이 없는 한 매도인의 이행지체가 있더라도 매매목적물로부터 발생하는 과실은 매도인에게 귀속된다."
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 제100조 제2항의 법리가 압류와 같은 공법상 처분에도 적용된다고 보므로 ②가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 동일 소유자 요건.",
+    "틀림(정답) - 판례: 공법상 처분(압류 등)에도 적용.",
+    "옳음 - 제100조 제2항은 임의규정.",
+    "옳음 - 법정과실은 물건의 사용대가이며 노동의 대가는 아님.",
+    "옳음 - 제587조 및 판례."
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-056",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 56,
+   "form": "A",
+   "sourcePdfPage": 20,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-056.jpg",
+   "sourceCropSha256": "8bf684e4e12a6ab089802e0b524ae6c6f0e8d2f18cf05b9ea8f467885a02373a",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "착오로 인한 의사표시에 관한 설명으로 옳은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "상대방이 표의자의 착오를 알고 이를 이용한 경우, 표의자에게 중과실이 있으면 그 의사표시를 취소할 수 없다.",
+    "착오의 존재와 그 착오가 법률행위의 중요부분에 관한 것이라는 점은 표의자의 상대방이 증명하여야 한다.",
+    "신원보증서류에 서명날인한다는 착각에 빠진 상태로 연대보증서면에 서명날인한 것은 동기의 착오이다.",
+    "재단법인설립을 위한 출연행위는 상대방 없는 단독행위이므로 착오를 이유로 취소할 수 없다.",
+    "표시상 착오가 제3자의 기망행위에 의하여 일어난 경우, 표의자는 제3자의 기망행위를 상대방이 알았는지 여부를 불문하고 착오를 이유로 의사표시를 취소할 수 있다."
+   ],
+   "reasonedCandidateAnswer": 5,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "판례는 제3자의 기망으로 표시상 착오가 생긴 경우 사기가 아닌 착오 법리를 적용하므로 상대방의 인식과 무관하게 착오 취소가 가능하다. ⑤가 옳다.",
+   "optionExplanations": [
+    "틀림 - 판례: 상대방이 착오를 알고 이용하면 중과실이 있어도 취소 가능.",
+    "틀림 - 표의자가 증명.",
+    "틀림 - 판례: 표시상의 착오.",
+    "틀림 - 판례: 재단법인 출연행위도 착오 취소 가능.",
+    "옳음(정답) - 판례: 표시상 착오는 착오 법리로 취소."
+   ],
+   "priorUnapprovedCandidate": [
+    5
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-057",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 57,
+   "form": "A",
+   "sourcePdfPage": 21,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-057.jpg",
+   "sourceCropSha256": "80f0c1c4415e71ffeb362c406070604aed9700727df26e3acc7647b6cfe62b85",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "소멸시효에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "공유관계가 존속하는 한 공유물분할청구권은 소멸시효에 걸리지 않는다.",
+    "소멸시효는 그 기산일에 소급하여 효력이 생긴다.",
+    "정지조건부채권의 소멸시효는 조건성취 시부터 진행된다.",
+    "시효중단의 효력있는 승인에는 상대방의 권리에 관한 처분의 능력이나 권한있음을 요하지 아니한다.",
+    "천재지변으로 인하여 소멸시효를 중단할 수 없을 경우, 그 사유가 종료한 때로부터 6월내에는 시효가 완성되지 아니한다."
+   ],
+   "reasonedCandidateAnswer": 5,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "제182조는 천재 기타 사변의 경우 그 사유가 종료한 때부터 1월 내에는 시효가 완성되지 않는다고 규정하므로 ⑤가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례.",
+    "옳음 - 제167조.",
+    "옳음 - 판례.",
+    "옳음 - 제177조.",
+    "틀림(정답) - 제182조: 1월."
+   ],
+   "priorUnapprovedCandidate": [
+    5
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-058",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 58,
+   "form": "A",
+   "sourcePdfPage": 21,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-058.jpg",
+   "sourceCropSha256": "37ddea073de4c6b0e3f4d68e46fe8d9b80e9eb906605e20663883db28f872fd0",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "민법상 대리에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "매매계약 체결의 대리권을 수여받은 대리인은 특별한 사정이 없는 한 중도금을 수령할 권한이 있다.",
+    "권한의 정함이 없는 대리인은 기한이 도래한 채무를 변제할 수 있다.",
+    "대리인이 수인인 경우 대리인은 특별한 사정이 없는 한 각자가 본인을 대리한다.",
+    "대리인의 쌍방대리는 금지되나 채무의 이행은 가능하므로, 쌍방의 허락이 없더라도 경개계약을 체결할 수 있다.",
+    "사채알선업자가 대주와 차주 쌍방을 대리하여 소비대차계약을 유효하게 체결한 경우, 사채알선업자는 특별한 사정이 없는 한 차주가 한 변제를 수령할 권한이 있다."
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "제124조 단서가 허용하는 것은 채무의 이행뿐이며, 새로운 이해관계를 만드는 경개계약은 허락 없이 할 수 없으므로 ④가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 판례.",
+    "옳음 - 제118조 보존행위.",
+    "옳음 - 제119조 각자대리.",
+    "틀림(정답) - 제124조: 경개는 채무의 이행이 아님.",
+    "옳음 - 판례."
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-civil-067",
+   "year": 2021,
+   "subject": "민법",
+   "questionNumber": 67,
+   "form": "A",
+   "sourcePdfPage": 24,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-civil-067.jpg",
+   "sourceCropSha256": "472989cfe58382a6fde2194aa2f87dfe6dc63c9a1655a5da158aec8de106719d",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "다수당사자간의 법률관계에 관한 설명으로 옳지 않은 것은? (다툼이 있으면 판례에 따름)",
+   "originalFiveOptionsDraft": [
+    "공동임차인의 차임지급의무는 특별한 사정이 없는 한 불가분채무이다.",
+    "특별한 사정이 없는 한 연대채무자 중 1인이 채무 일부를 면제받더라도 그가 지급해야 할 잔존 채무액이 그의 부담부분을 초과한다면, 다른 연대채무자는 채무 전액을 부담한다.",
+    "연대채무자 중 1인이 연대의 면제를 받더라도, 다른 연대채무자는 채무 전액을 부담한다.",
+    "부진정연대채무의 다액채무자가 일부 변제한 경우, 그 변제로 인하여 먼저 소멸하는 부분은 다액채무자가 단독으로 부담하는 부분이다.",
+    "보증채무의 이행을 확보하기 위하여 채권자와 보증인은 보증채무에 관해서만 손해배상액을 예정할 수 있다."
+   ],
+   "reasonedCandidateAnswer": null,
+   "reasonedConfidence": "LOW_HOLD",
+   "explanationDraft": "AI 판독상 ①(판례상 공동임차인의 차임지급의무는 불가분채무)과 ⑤(제429조 제2항: 보증인은 보증채무에 관한 위약금·손해배상액 예정 가능) 모두 옳은 서술로 보여 정답을 특정하지 못함. 기존 미승인 장부 후보는 ①. 공식 최종정답표 확인 전까지 후보를 비워 둠.",
+   "optionExplanations": [
+    "판단 보류 - 판례상 불가분채무로 이해되나 기존 장부 후보(①)와 충돌.",
+    "옳음 - 판례(일부 면제와 부담부분).",
+    "옳음 - 연대의 면제는 다른 연대채무자에 영향 없음(통설).",
+    "옳음 - 판례(다액채무자 일부변제).",
+    "판단 보류 - 제429조 제2항과 일치해 보이나 출제의도 미확인."
+   ],
+   "priorUnapprovedCandidate": [
+    1
+   ],
+   "priorUnapprovedCandidateMatches": false,
+   "reviewerNotes": [
+    "기존 미승인 장부 후보 ①과 AI 판독 결과 불일치 → reasonedCandidateAnswer=null, 공식 정답표 대조 필요.",
+    "크롭 하단에 68번 문항이 함께 포함됨."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_NO_CANDIDATE_HOLD"
+  },
+  {
+   "id": "legacy1-2020-A-management-117",
+   "year": 2020,
+   "subject": "경영학",
+   "questionNumber": 117,
+   "form": "A",
+   "sourcePdfPage": 35,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-management-117.jpg",
+   "sourceCropSha256": "ca9e4ae1f4a1cdaed9620df0ec3018fbebbb2bcd69c52f10b2465f1af317a3ee",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "(주)한국의 연도별 제품 판매량은 다음과 같다. 과거 3년간의 데이터를 바탕으로 단순이동평균법을 적용하였을 때 2020년도의 수요예측량은? [표: 2014년 2,260 / 2015년 2,090 / 2016년 2,110 / 2017년 2,150 / 2018년 2,310 / 2019년 2,410 (단위: 개)]",
+   "originalFiveOptionsDraft": [
+    "2,270",
+    "2,280",
+    "2,290",
+    "2,300",
+    "2,310"
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "최근 3년(2017~2019) 판매량의 단순평균 = (2,150 + 2,310 + 2,410) ÷ 3 = 6,870 ÷ 3 = 2,290개. ③이 정답이다.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "옳음(정답) - (2,150+2,310+2,410)/3 = 2,290.",
+    "틀림",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "원문의 표는 연도·판매량 6행으로 구성되며, stem에 표 내용을 대괄호로 옮겨 적음(표 레이아웃 독립 교열 HOLD)."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-management-121",
+   "year": 2020,
+   "subject": "경영학",
+   "questionNumber": 121,
+   "form": "A",
+   "sourcePdfPage": 36,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-management-121.jpg",
+   "sourceCropSha256": "88b898c7bb3f7dc79f68415f1e52e8eb0ac5860cd42799c52c5f74a26eb5e60d",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "자본항목의 분류가 다른 것은?",
+   "originalFiveOptionsDraft": [
+    "주식할인발행차금",
+    "감자차손",
+    "자기주식",
+    "미교부주식배당금",
+    "자기주식처분이익"
+   ],
+   "reasonedCandidateAnswer": 5,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "①~④는 자본조정 항목이고 ⑤ 자기주식처분이익은 자본잉여금이다.",
+   "optionExplanations": [
+    "자본조정",
+    "자본조정",
+    "자본조정",
+    "자본조정",
+    "자본잉여금(정답)"
+   ],
+   "priorUnapprovedCandidate": [
+    5
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-management-125",
+   "year": 2020,
+   "subject": "경영학",
+   "questionNumber": 125,
+   "form": "A",
+   "sourcePdfPage": 37,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-management-125.jpg",
+   "sourceCropSha256": "11b9b03ebd81e5d5865e462b7e6503b192f88b8b69583b1d8c7c38777f6cd364",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "기업이 미래 의사결정 및 예측을 위하여 보유하고 있는 고객, 거래, 상품 등의 데이터와 각종 외부 데이터를 분석하여 숨겨진 패턴이나 규칙을 발견하는 것은?",
+   "originalFiveOptionsDraft": [
+    "데이터 관리(data management)",
+    "데이터 무결성(data integrity)",
+    "데이터 마이닝(data mining)",
+    "데이터 정제(data cleaning)",
+    "데이터 마트(data mart)"
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "대량의 데이터에서 숨겨진 패턴·규칙·관계를 발견하는 기법은 데이터 마이닝이다.",
+   "optionExplanations": [
+    "틀림 - 데이터의 수집·저장·유지 전반.",
+    "틀림 - 데이터의 정확성·일관성.",
+    "옳음(정답)",
+    "틀림 - 오류·중복 제거 전처리.",
+    "틀림 - 특정 부서용 소규모 데이터웨어하우스."
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-076",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 76,
+   "form": "A",
+   "sourcePdfPage": 26,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-076.jpg",
+   "sourceCropSha256": "cd85bc3494f916e0edf1ea2caa402cbc687e21e505be06f6878c245c062d2512",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "사회보장기본법에 관한 설명으로 옳은 것은?",
+   "originalFiveOptionsDraft": [
+    "사회보장수급권은 다른 사람에게 양도하거나 담보로 제공할 수 있으며, 이를 압류할 수 있다.",
+    "국내에 거주하는 외국인에게 사회보장제도를 적용할 때에는 상호주의에 따르되, 관계 법령에서 정하는 바에 따른다.",
+    "사회보장수급권의 포기는 원칙적으로 취소할 수 없다.",
+    "국가는 사회보장제도의 안정적인 운영을 위하여 중장기 사회보장 재정추계를 3년마다 실시한다.",
+    "공공부조란 국민에게 발생하는 사회적 위험을 보험의 방식으로 대처함으로써 국민의 건강과 소득을 보장하는 제도를 말한다."
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "사회보장기본법 제8조에 따라 외국인에 대한 사회보장제도 적용은 상호주의 원칙에 따르되 관계 법령에서 정하는 바에 따르므로 ②가 옳다.",
+   "optionExplanations": [
+    "틀림 - 제12조: 양도·담보제공·압류 불가.",
+    "옳음(정답) - 제8조.",
+    "틀림 - 제14조 제2항: 포기는 취소할 수 있음.",
+    "틀림 - 제5조 제4항: 격년으로 실시.",
+    "틀림 - 사회보험의 정의(제3조 제2호)."
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "크롭 하단에 77번 문항이 함께 포함됨."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-089",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 89,
+   "form": "A",
+   "sourcePdfPage": 29,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-089.jpg",
+   "sourceCropSha256": "b3647a8b1fadd0bb3bf502f3b69ad0ddb919d1b943288a53801ce191a8e1ea72",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "산업재해보상보험법령에 따른 업무상 재해에 해당하는 것을 모두 고른 것은? [ㄱ. 업무수행 과정에서 하는 용변 등 생리적 필요 행위를 하던 중에 발생한 사고 / ㄴ. 통상적인 경로와 방법으로 출퇴근하는 중 일상생활에 필요한 용품을 구입하기 위한 출퇴근 경로 일탈 중의 사고 / ㄷ. 사업주가 제공한 시설물등을 사업주의 구체적인 지시를 위반하여 이용한 행위로 발생한 사고 / ㄹ. 직장 내 괴롭힘 등으로 인한 업무상 정신적 스트레스가 원인이 되어 발생한 질병]",
+   "originalFiveOptionsDraft": [
+    "ㄱ, ㄴ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄹ",
+    "ㄱ, ㄷ, ㄹ",
+    "ㄴ, ㄷ, ㄹ"
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "ㄱ은 시행령상 업무수행 중 사고, ㄴ은 법 제37조 제3항 단서의 일상생활 필요 행위로서 출퇴근재해, ㄹ은 법 제37조 제1항 제2호 다목(2019.7.16. 시행)의 업무상 질병에 해당한다. ㄷ은 사업주의 구체적 지시 위반 이용으로 제외된다. 따라서 ③.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "옳음(정답) - ㄱ·ㄴ·ㄹ.",
+    "틀림",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "시험일(2020) 당시 법 제37조 제1항 제2호 다목 시행 여부는 2019.7.16. 시행으로 이해 — 연혁법령 대조 HOLD."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-090",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 90,
+   "form": "A",
+   "sourcePdfPage": 30,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-090.jpg",
+   "sourceCropSha256": "2d4a0d0af2e82cad58ae9301a958fd19b09b031910b6b75a5a3dda0dbe4765e5",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "산업재해보상보험법상 직업재활급여에 관한 설명으로 옳은 것은?",
+   "originalFiveOptionsDraft": [
+    "직업훈련비용은 직업훈련을 받은 자에게 지급한다.",
+    "직업훈련비용의 금액은 고용노동부장관이 훈련비용, 훈련기간 및 노동시장의 여건 등을 고려하여 고시하는 금액의 범위에서 실제 드는 비용으로 한다.",
+    "직업훈련비용을 지급하는 훈련기간은 24개월 이내로 한다.",
+    "직장적응훈련비 및 재활운동비의 지급기간은 6개월 이내로 한다.",
+    "직업훈련수당의 1일당 지급액은 평균임금의 100분의 70에 상당하는 금액으로 한다."
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "법 제73조 제3항이 직업훈련비용의 금액을 ②와 같이 정하고 있다.",
+   "optionExplanations": [
+    "틀림 - 직업훈련을 실시한 직업훈련기관에 지급.",
+    "옳음(정답) - 제73조 제3항.",
+    "틀림 - 훈련기간은 12개월 이내.",
+    "틀림 - 3개월 이내(제75조).",
+    "틀림 - 최저임금액 상당(제74조)."
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "크롭 하단에 91번 문항이 함께 포함됨.",
+    "조문 번호는 시험일 기준 연혁법령 대조 HOLD."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-093",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 93,
+   "form": "A",
+   "sourcePdfPage": 30,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-093.jpg",
+   "sourceCropSha256": "f432423ad11b25de1ffaf3afadce90045957bc92c8f64cc154b0e108e7d49957",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "국민연금법상 급여에 관한 설명으로 옳지 않은 것은?",
+   "originalFiveOptionsDraft": [
+    "급여의 종류는 노령연금, 장애연금, 유족연금, 반환일시금이 있다.",
+    "급여는 수급권자의 청구에 따라 국민연금공단이 지급한다.",
+    "연금액은 지급사유에 따라 기본연금액과 부양가족연금액을 기초로 산정한다.",
+    "연금은 매월 25일에 그 달의 금액을 지급하되, 지급일이 공휴일이면 그 다음날에 지급한다.",
+    "급여수급전용계좌에 입금된 급여와 이에 관한 채권은 압류할 수 없다."
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "국민연금법 제54조에 따라 지급일이 토요일이나 공휴일이면 그 전날 지급하므로 ④가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 제49조.",
+    "옳음 - 제50조 제1항.",
+    "옳음 - 제50조 제2항.",
+    "틀림(정답) - 지급일이 토요일·공휴일이면 그 전날 지급.",
+    "옳음 - 수급권 보호 규정."
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-094",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 94,
+   "form": "A",
+   "sourcePdfPage": 31,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-094.jpg",
+   "sourceCropSha256": "8477c21ed2944a01a510daf63498a18f2cfc0387e5ce6d00d9e146237b44484f",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "국민건강보험법상 이의신청 및 심판청구에 관한 설명으로 옳은 것을 모두 고른 것은? [ㄱ. 요양급여비용에 관한 건강보험심사평가원의 처분에 이의가 있는 자는 건강보험심사평가원에 이의신청을 할 수 있다. / ㄴ. 이의신청은 처분이 있음을 안 날부터 90일 이내에, 처분이 있은 날부터 1년 이내에 문서로 하여야 한다. / ㄷ. 이의신청에 대한 결정에 불복하는 자는 건강보험분쟁조정위원회에 심판청구를 할 수 있다.]",
+   "originalFiveOptionsDraft": [
+    "ㄴ",
+    "ㄱ, ㄴ",
+    "ㄱ, ㄷ",
+    "ㄴ, ㄷ",
+    "ㄱ, ㄴ, ㄷ"
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "ㄱ(제87조 제2항)과 ㄷ(제88조)은 옳고, ㄴ은 처분이 있은 날부터 180일 이내이므로 틀리다. 따라서 ③.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "옳음(정답) - ㄱ·ㄷ.",
+    "틀림",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-095",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 95,
+   "form": "A",
+   "sourcePdfPage": 31,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-095.jpg",
+   "sourceCropSha256": "96e85577688ce631959c3e26ceb1aa0e7d85d3fceaf58b15fef9bc6ea4250571",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "국민건강보험법상의 요양급여가 아닌 것은?",
+   "originalFiveOptionsDraft": [
+    "입원",
+    "이송",
+    "상병수당",
+    "예방·재활",
+    "약제·치료재료의 지급"
+   ],
+   "reasonedCandidateAnswer": 3,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "요양급여(제41조)는 진찰·검사, 약제·치료재료의 지급, 처치·수술 및 그 밖의 치료, 예방·재활, 입원, 간호, 이송이며, 상병수당은 부가급여(제50조)이다.",
+   "optionExplanations": [
+    "요양급여",
+    "요양급여",
+    "요양급여 아님(정답) - 부가급여.",
+    "요양급여",
+    "요양급여"
+   ],
+   "priorUnapprovedCandidate": [
+    3
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "크롭 높이 142px로 문항 전체(발문+5지)는 포함됨을 육안 확인."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-096",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 96,
+   "form": "A",
+   "sourcePdfPage": 31,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-096.jpg",
+   "sourceCropSha256": "fa94a079d0a22da95093d2c2f8796a17015af018def05403bd294570253b8876",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률상의 내용이다. ( )에 들어갈 내용으로 옳은 것은? [○ 국민건강보험공단은 보험가입자가 보험료를 납부기한까지 내지 아니하면 기한을 정하여 그 납부의무자에게 징수금을 낼 것을 독촉하여야 한다. 국민건강보험공단이 독촉을 하는 경우에는 독촉장을 발급하여야 한다. 이 경우의 납부기한은 독촉장 발급일부터 ( ㄱ )일 이상의 여유가 있도록 하여야 한다. ○ 보험료를 징수하거나 그 반환받을 수 있는 권리는 ( ㄴ )년간 행사하지 아니하면 시효로 인하여 소멸한다.]",
+   "originalFiveOptionsDraft": [
+    "ㄱ: 7, ㄴ: 1",
+    "ㄱ: 7, ㄴ: 3",
+    "ㄱ: 10, ㄴ: 1",
+    "ㄱ: 10, ㄴ: 3",
+    "ㄱ: 14, ㄴ: 1"
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "독촉장 납부기한은 발급일부터 10일 이상의 여유(제27조), 보험료 징수·반환 권리의 소멸시효는 3년(제41조)이므로 ④.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "틀림",
+    "옳음(정답) - 10일·3년.",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-097",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 97,
+   "form": "A",
+   "sourcePdfPage": 31,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-097.jpg",
+   "sourceCropSha256": "4bf6a0f22935273fd6b079091ef9aede3c896340ae256ee3699a749b70b3a419",
+   "cropContainsAdjacentQuestion": false,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률상 산재보험료율의 결정에 관한 내용이다. ( )에 들어갈 내용으로 옳은 것은? [○ 업무상 사고에 따른 업무상 재해에 관한 산재보험료율은 매년 6월 30일 현재 과거 ( ㄱ )년 동안의 보수총액에 대한 산재보험급여총액의 비율을 기초로 하여 「산업재해보상보험법」에 따른 연금 등 산재보험급여에 드는 금액, 재해예방 및 재해근로자의 복지증진에 드는 비용 등을 고려하여 사업의 종류별로 구분하여 고용노동부령으로 정한다. ○ 고용노동부장관은 산재보험료율을 정하는 경우에는 특정 사업 종류의 산재보험료율이 전체 사업의 평균 산재보험료율의 ( ㄴ )배를 초과하지 아니하도록 하여야 한다.]",
+   "originalFiveOptionsDraft": [
+    "ㄱ: 2, ㄴ: 20",
+    "ㄱ: 2, ㄴ: 30",
+    "ㄱ: 3, ㄴ: 15",
+    "ㄱ: 3, ㄴ: 20",
+    "ㄱ: 3, ㄴ: 30"
+   ],
+   "reasonedCandidateAnswer": 4,
+   "reasonedConfidence": "MEDIUM",
+   "explanationDraft": "산재보험료율은 과거 3년간의 보수총액 대비 산재보험급여총액 비율을 기초로 하며, 특정 사업 종류의 요율은 전체 평균의 20배를 초과할 수 없다(제14조). 따라서 ④.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "틀림",
+    "옳음(정답) - 3년·20배.",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    4
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "20배 상한의 규정 위치(법률/시행령)와 시험일 기준 문언은 연혁법령 대조 HOLD."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2020-A-social-099",
+   "year": 2020,
+   "subject": "사회보험법",
+   "questionNumber": 99,
+   "form": "A",
+   "sourcePdfPage": 32,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2020-A-social-099.jpg",
+   "sourceCropSha256": "12cc53b4b823b96dac8875bee4870bf61ce7fa798f48081e4eafbfc47b6398ca",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률상 월별보험료 연체와 관련된 내용이다. ( )에 들어갈 내용으로 옳은 것은? [국민건강보험공단은 납부기한 후 30일이 지난 날부터 매 ( ㄱ )일이 경과할 때마다 체납된 월별보험료의 ( ㄴ )에 해당하는 연체금을 이미 발생한 연체금에 더하여 징수한다. 이 경우 연체금은 체납된 월별보험료의 ( ㄷ )을 넘지 못한다.]",
+   "originalFiveOptionsDraft": [
+    "ㄱ: 1, ㄴ: 1천분의 1, ㄷ: 1천분의 30",
+    "ㄱ: 1, ㄴ: 3천분의 1, ㄷ: 1천분의 90",
+    "ㄱ: 1, ㄴ: 1천분의 1, ㄷ: 1천분의 90",
+    "ㄱ: 7, ㄴ: 1천분의 1, ㄷ: 1천분의 30",
+    "ㄱ: 7, ㄴ: 3천분의 1, ㄷ: 1천분의 90"
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "MEDIUM",
+   "explanationDraft": "시험 당시 제25조 제2항은 납부기한 후 30일이 지난 날부터 매 1일마다 체납 월별보험료의 3천분의 1을 가산하고 총 1천분의 90을 넘지 못하도록 정하였던 것으로 이해되어 ②가 후보이다.",
+   "optionExplanations": [
+    "틀림",
+    "후보(정답) - 1일·3천분의 1·1천분의 90.",
+    "틀림",
+    "틀림",
+    "틀림"
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "연체금 비율은 이후 개정으로 인하되었을 수 있음 — 시험일(2020) 시행 문언을 연혁법령으로 대조 필요(HOLD).",
+    "크롭 하단에 100번 문항이 함께 포함됨."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-social-076",
+   "year": 2021,
+   "subject": "사회보험법",
+   "questionNumber": 76,
+   "form": "A",
+   "sourcePdfPage": 27,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-076.jpg",
+   "sourceCropSha256": "b1f54e32149dd6a1017f7a5f6d00377ef0bb6fef372542a6d8f66590958f7990",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "사회보장기본법령상 국가와 지방자치단체의 책임에 관한 내용으로 옳지 않은 것은?",
+   "originalFiveOptionsDraft": [
+    "국가와 지방자치단체는 국가 발전수준에 부응하고 사회환경의 변화에 선제적으로 대응하며 지속가능한 사회보장제도를 확립하고 매년 이에 필요한 재원을 조달하여야 한다.",
+    "국가와 지방자치단체는 사회보장 관계 법령에서 규정한 권리나 의무를 모든 국민에게 설명하여야 한다.",
+    "국가와 지방자치단체는 사회보장에 관한 책임과 역할을 합리적으로 분담하여야 한다.",
+    "국가는 사회보장제도의 안정적인 운영을 위하여 중장기 사회보장 재정추계를 격년으로 실시하고 이를 공표하여야 한다.",
+    "국가와 지방자치단체는 모든 국민의 인간다운 생활을 유지·증진하는 책임을 가진다."
+   ],
+   "reasonedCandidateAnswer": 2,
+   "reasonedConfidence": "MEDIUM",
+   "explanationDraft": "사회보장 관계 법령상 권리·의무의 설명은 '해당 국민에게 설명하도록 노력하여야 한다'는 노력의무이므로 '모든 국민에게 설명하여야 한다'는 ②가 옳지 않다.",
+   "optionExplanations": [
+    "옳음 - 제5조.",
+    "틀림(정답) - 설명 대상·의무 성격이 다름(노력의무).",
+    "옳음 - 제5조.",
+    "옳음 - 제5조 제4항.",
+    "옳음 - 제5조 제1항."
+   ],
+   "priorUnapprovedCandidate": [
+    2
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "설명의무 조문 번호·문언은 시험일 기준 대조 HOLD.",
+    "크롭 하단에 77번 문항이 함께 포함됨."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  },
+  {
+   "id": "legacy1-2021-A-social-080",
+   "year": 2021,
+   "subject": "사회보험법",
+   "questionNumber": 80,
+   "form": "A",
+   "sourcePdfPage": 28,
+   "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-080.jpg",
+   "sourceCropSha256": "66b550add639a0a61f26203fa005d56c99566896f20f5765bcd659edb8924cf5",
+   "cropContainsAdjacentQuestion": true,
+   "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+   "exactStemFromImageDraft": "고용보험법령상 장애인고용촉진 및 직업재활법에 따른 장애인인 甲(45세)은 근무하던 A회사를 퇴사하여 직업안정기관으로부터 구직급여 수급자격을 인정받았다. 피보험기간이 15년인 甲이 받을 수 있는 구직급여의 소정급여일수는?",
+   "originalFiveOptionsDraft": [
+    "120일",
+    "180일",
+    "210일",
+    "240일",
+    "270일"
+   ],
+   "reasonedCandidateAnswer": 5,
+   "reasonedConfidence": "MEDIUM",
+   "explanationDraft": "고용보험법 별표(구직급여의 소정급여일수)는 이직일 현재 50세 이상인 사람과 장애인을 같은 구간으로 보아, 피보험기간 10년 이상이면 270일로 정한다(2019.10.1. 시행 개정 기준). 따라서 ⑤.",
+   "optionExplanations": [
+    "틀림",
+    "틀림",
+    "틀림",
+    "틀림 - 50세 미만 비장애인의 10년 이상 구간.",
+    "옳음(정답) - 장애인·10년 이상: 270일."
+   ],
+   "priorUnapprovedCandidate": [
+    5
+   ],
+   "priorUnapprovedCandidateMatches": true,
+   "reviewerNotes": [
+    "별표 개정 시행일과 시험일(2021) 적용 문언 대조 HOLD.",
+    "크롭 하단에 81번 문항이 함께 포함됨."
+   ],
+   "examDateStatuteVerified": false,
+   "officialAnswerTableVerified": false,
+   "independentHumanReviewerSignoff": false,
+   "scoringApproved": false,
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+  }
+ ]
+}

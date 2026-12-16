@@ -81,6 +81,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 |---|---|---|---|
 | 2026-12-16 10:43 이전 | `gongin-nomusa-rc27-preview-952xkjenb` | ec2090e 상당(CLI) | V2~V15 중단(콘솔 오류 14건) 상태 |
 | 2026-12-16 11:08 | `gongin-nomusa-rc27-preview-j1f9a9zyj` | 8f080ea (PR #4) | 체인 복구, 오류 0건 |
+| 2026-12-16 11:41 | `gongin-nomusa-rc27-preview-o3u1v26v3` | e1f60a3 (PR #7) | V31 학술형 50점 8건 다듬기, 오류 0건 |
 
 ### 2026-12-16 장애 기록 (재발 방지 근거)
 - 원인 커밋 `6dc7994`: 2007~2011 법률 50점 6건을 `EXPLANATION_DRAFT`(`sourceOnly:false`)로 변경 → `second/legacy-181-answer-drafts-v1110.js`가 `sourceOnly` 행만 수집하여 181→175건 → canonical 6건 표시 불가 → `nomusa-thin-answer-apply-v2.js` 예외 → V3~V15 기준값 불일치로 연쇄 중단.
