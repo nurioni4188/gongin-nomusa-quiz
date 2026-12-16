@@ -15,19 +15,20 @@
  },
  "crossCheckAgainstPriorUnapprovedLedgerCandidate": {
   "totalItems": 25,
-  "independentlyMatchingPriorCandidate": 24,
-  "heldNoCandidate": 1,
-  "heldIds": [
+  "independentlyMatchingPriorCandidate": 25,
+  "heldNoCandidate": 0,
+  "heldIds": [],
+  "correctedOn20261216F": [
    "legacy1-2021-A-civil-067"
   ]
  },
  "importantLimits": [
   "officialAnswerTableVerified is false for all 25 items; confirmKey keeps grading and reveal closed for all of them.",
   "independentHumanReviewerSignoff is false for all 25 items.",
-  "examDateStatuteVerified is false: article numbers and amounts for 2020/2021 social insurance law are read as of the exam date by the reviewer but not checked against law.go.kr version history (MEDIUM confidence items: 2020 social 097·099, 2021 social 076·080).",
-  "legacy1-2021-A-civil-067: reviewer reads both ① and ⑤ as correct statements, conflicting with the prior ledger candidate ①; reasonedCandidateAnswer=null (HOLD) instead of guessing.",
   "Several crops include the next question below the target (cropContainsAdjacentQuestion=true); only the target question is transcribed.",
-  "This file does not modify the V54 686 ledger; additive overlay only."
+  "This file does not modify the V54 686 ledger; additive overlay only.",
+  "examDateStatuteVerified remains false for all 25: the 2020/2021 social-insurance items flagged earlier were checked on 2026-12-16 against secondary sources (statute text reproduced by legal portals, ministry announcement coverage), not against law.go.kr version history.",
+  "legacy1-2021-A-civil-067 was HOLD in the first pass and corrected on 2026-12-16 (F step) to candidate ① via 민법 제654조·제616조; still not an official key."
  ],
  "rows": [
   {
@@ -451,29 +452,29 @@
     "부진정연대채무의 다액채무자가 일부 변제한 경우, 그 변제로 인하여 먼저 소멸하는 부분은 다액채무자가 단독으로 부담하는 부분이다.",
     "보증채무의 이행을 확보하기 위하여 채권자와 보증인은 보증채무에 관해서만 손해배상액을 예정할 수 있다."
    ],
-   "reasonedCandidateAnswer": null,
-   "reasonedConfidence": "LOW_HOLD",
-   "explanationDraft": "AI 판독상 ①(판례상 공동임차인의 차임지급의무는 불가분채무)과 ⑤(제429조 제2항: 보증인은 보증채무에 관한 위약금·손해배상액 예정 가능) 모두 옳은 서술로 보여 정답을 특정하지 못함. 기존 미승인 장부 후보는 ①. 공식 최종정답표 확인 전까지 후보를 비워 둠.",
+   "reasonedCandidateAnswer": 1,
+   "reasonedConfidence": "HIGH",
+   "explanationDraft": "민법 제654조는 사용대차의 제616조(수인이 공동하여 물건을 차용한 때에는 연대하여 그 의무를 부담한다)를 임대차에 준용한다. 따라서 공동임차인의 차임지급의무는 불가분채무가 아니라 연대채무이므로 ①이 옳지 않다. (2026-12-16 F 단계 재검토: 배치 3 최초 판독의 판단 보류를 정정)",
    "optionExplanations": [
-    "판단 보류 - 판례상 불가분채무로 이해되나 기존 장부 후보(①)와 충돌.",
+    "틀림(정답) - 제654조·제616조: 공동임차인은 연대하여 의무를 부담(연대채무).",
     "옳음 - 판례(일부 면제와 부담부분).",
     "옳음 - 연대의 면제는 다른 연대채무자에 영향 없음(통설).",
     "옳음 - 판례(다액채무자 일부변제).",
-    "판단 보류 - 제429조 제2항과 일치해 보이나 출제의도 미확인."
+    "옳음 - 제429조 제2항."
    ],
    "priorUnapprovedCandidate": [
     1
    ],
-   "priorUnapprovedCandidateMatches": false,
+   "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "기존 미승인 장부 후보 ①과 AI 판독 결과 불일치 → reasonedCandidateAnswer=null, 공식 정답표 대조 필요.",
+    "최초 판독에서 ①을 불가분채무 판례로 오인해 후보를 비웠으나, 제654조의 제616조 준용(연대채무)으로 ① 오답이 확정되어 기존 장부 후보 ①과 일치하게 정정.",
     "크롭 하단에 68번 문항이 함께 포함됨."
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_NO_CANDIDATE_HOLD"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
   },
   {
    "id": "legacy1-2020-A-management-117",
@@ -673,13 +674,16 @@
    ],
    "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "시험일(2020) 당시 법 제37조 제1항 제2호 다목 시행 여부는 2019.7.16. 시행으로 이해 — 연혁법령 대조 HOLD."
+    "시험일 법령은 2차 출처로 확인, 국가법령정보센터 연혁법령 원문 대조는 미실시"
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING",
+   "examDateStatuteSecondaryEvidence": [
+    "산재법 제37조 제1항 제2호 다목(직장 내 괴롭힘 등 정신적 스트레스 질병)은 2019년 개정으로 신설되어 2019.9. 법무부 자료에 시행 중 조문으로 소개 — 2020년 시험 시점 적용 확인(2026-12-16, 2차 출처)"
+   ]
   },
   {
    "id": "legacy1-2020-A-social-090",
@@ -906,7 +910,7 @@
     "ㄱ: 3, ㄴ: 30"
    ],
    "reasonedCandidateAnswer": 4,
-   "reasonedConfidence": "MEDIUM",
+   "reasonedConfidence": "HIGH",
    "explanationDraft": "산재보험료율은 과거 3년간의 보수총액 대비 산재보험급여총액 비율을 기초로 하며, 특정 사업 종류의 요율은 전체 평균의 20배를 초과할 수 없다(제14조). 따라서 ④.",
    "optionExplanations": [
     "틀림",
@@ -920,13 +924,16 @@
    ],
    "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "20배 상한의 규정 위치(법률/시행령)와 시험일 기준 문언은 연혁법령 대조 HOLD."
+    "시험일 법령은 2차 출처로 확인, 국가법령정보센터 연혁법령 원문 대조는 미실시"
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING",
+   "examDateStatuteSecondaryEvidence": [
+    "징수법 제14조 제3항(과거 3년)·제5항(평균의 20배 초과 금지, 개정 2010.6.4.) — 법령 해설·유권해석 게재 조문 원문으로 확인(2026-12-16, 2차 출처)"
+   ]
   },
   {
    "id": "legacy1-2020-A-social-099",
@@ -948,7 +955,7 @@
     "ㄱ: 7, ㄴ: 3천분의 1, ㄷ: 1천분의 90"
    ],
    "reasonedCandidateAnswer": 2,
-   "reasonedConfidence": "MEDIUM",
+   "reasonedConfidence": "HIGH",
    "explanationDraft": "시험 당시 제25조 제2항은 납부기한 후 30일이 지난 날부터 매 1일마다 체납 월별보험료의 3천분의 1을 가산하고 총 1천분의 90을 넘지 못하도록 정하였던 것으로 이해되어 ②가 후보이다.",
    "optionExplanations": [
     "틀림",
@@ -962,14 +969,17 @@
    ],
    "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "연체금 비율은 이후 개정으로 인하되었을 수 있음 — 시험일(2020) 시행 문언을 연혁법령으로 대조 필요(HOLD).",
-    "크롭 하단에 100번 문항이 함께 포함됨."
+    "크롭 하단에 100번 문항이 함께 포함됨.",
+    "시험일 법령은 2차 출처로 확인, 국가법령정보센터 연혁법령 원문 대조는 미실시"
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING",
+   "examDateStatuteSecondaryEvidence": [
+    "연체금 인하(30일까지 최대 2%, 이후 최대 5%)는 2021년 1월분 보험료부터 적용 — 개정 전(2020년 시험 당시)에는 30일 이후 매 1일 3천분의 1·최대 1천분의 90(9%) 체계였음을 보도자료 기사로 확인(2026-12-16, 2차 출처)"
+   ]
   },
   {
    "id": "legacy1-2021-A-social-076",
@@ -991,7 +1001,7 @@
     "국가와 지방자치단체는 모든 국민의 인간다운 생활을 유지·증진하는 책임을 가진다."
    ],
    "reasonedCandidateAnswer": 2,
-   "reasonedConfidence": "MEDIUM",
+   "reasonedConfidence": "HIGH",
    "explanationDraft": "사회보장 관계 법령상 권리·의무의 설명은 '해당 국민에게 설명하도록 노력하여야 한다'는 노력의무이므로 '모든 국민에게 설명하여야 한다'는 ②가 옳지 않다.",
    "optionExplanations": [
     "옳음 - 제5조.",
@@ -1005,14 +1015,18 @@
    ],
    "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "설명의무 조문 번호·문언은 시험일 기준 대조 HOLD.",
-    "크롭 하단에 77번 문항이 함께 포함됨."
+    "크롭 하단에 77번 문항이 함께 포함됨.",
+    "시험일 법령은 2차 출처로 확인, 국가법령정보센터 연혁법령 원문 대조는 미실시"
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING",
+   "examDateStatuteSecondaryEvidence": [
+    "사회보장기본법 제34조: '해당 국민에게 설명하도록 노력하여야 한다'(노력의무, 개정 표시 없음) → ② '모든 국민에게 설명하여야 한다'는 틀림",
+    "제5조 제4항(격년 재정추계)은 2024.12.20. 삭제 — 2021년 시험 당시 유효(2026-12-16, 2차 출처)"
+   ]
   },
   {
    "id": "legacy1-2021-A-social-080",
@@ -1034,7 +1048,7 @@
     "270일"
    ],
    "reasonedCandidateAnswer": 5,
-   "reasonedConfidence": "MEDIUM",
+   "reasonedConfidence": "HIGH",
    "explanationDraft": "고용보험법 별표(구직급여의 소정급여일수)는 이직일 현재 50세 이상인 사람과 장애인을 같은 구간으로 보아, 피보험기간 10년 이상이면 270일로 정한다(2019.10.1. 시행 개정 기준). 따라서 ⑤.",
    "optionExplanations": [
     "틀림",
@@ -1048,14 +1062,17 @@
    ],
    "priorUnapprovedCandidateMatches": true,
    "reviewerNotes": [
-    "별표 개정 시행일과 시험일(2021) 적용 문언 대조 HOLD.",
-    "크롭 하단에 81번 문항이 함께 포함됨."
+    "크롭 하단에 81번 문항이 함께 포함됨.",
+    "시험일 법령은 2차 출처로 확인, 국가법령정보센터 연혁법령 원문 대조는 미실시"
    ],
    "examDateStatuteVerified": false,
    "officialAnswerTableVerified": false,
    "independentHumanReviewerSignoff": false,
    "scoringApproved": false,
-   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+   "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING",
+   "examDateStatuteSecondaryEvidence": [
+    "개정 고용보험법 2019.10.1. 시행: 소정급여일수 120~270일, '50세 이상 및 장애인' 10년 이상 270일 — 고용노동부 발표 보도로 확인(2026-12-16, 2차 출처)"
+   ]
   }
  ]
 }

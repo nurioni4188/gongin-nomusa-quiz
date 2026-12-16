@@ -1,0 +1,57 @@
+{
+ "schema": "NOMUSA_WO1216_F_EXAMDATE_LAW_CHECK/1",
+ "asOfKST": "2026-12-16",
+ "workOrder": "WO-2026-1216-01 P2-F",
+ "scope": "1차 배치 3의 시험일 법령 의존 문항 5건 + 정답 보류 1건 재검토. 2차 판례 3건·주요 개정 14건은 상태 재확인.",
+ "checked": [
+  {
+   "id": "legacy1-2020-A-social-097",
+   "claim": "징수법 제14조: 과거 3년 기준, 평균 산재보험료율 20배 상한",
+   "result": "CONFIRMED_SECONDARY",
+   "candidate": 4
+  },
+  {
+   "id": "legacy1-2020-A-social-099",
+   "claim": "2020년 당시 연체금: 30일 이후 매 1일 3천분의 1, 최대 1천분의 90",
+   "result": "CONFIRMED_SECONDARY",
+   "detail": "인하 개정은 2021년 1월분 보험료부터 적용",
+   "candidate": 2
+  },
+  {
+   "id": "legacy1-2021-A-social-076",
+   "claim": "사회보장기본법 제34조 설명 노력의무, 제5조 제4항 격년 추계(2024.12.20. 삭제)",
+   "result": "CONFIRMED_SECONDARY",
+   "candidate": 2
+  },
+  {
+   "id": "legacy1-2021-A-social-080",
+   "claim": "2019.10.1. 시행 소정급여일수: 50세 이상 및 장애인 10년 이상 270일",
+   "result": "CONFIRMED_SECONDARY",
+   "candidate": 5
+  },
+  {
+   "id": "legacy1-2020-A-social-089",
+   "claim": "산재법 제37조 제1항 제2호 다목 2019년 신설·시행",
+   "result": "CONFIRMED_SECONDARY",
+   "candidate": 3
+  },
+  {
+   "id": "legacy1-2021-A-civil-067",
+   "claim": "공동임차인 차임지급의무의 성질",
+   "result": "CORRECTED_HOLD_TO_CANDIDATE",
+   "detail": "민법 제654조의 제616조 준용 → 연대채무, ① 오답 확정(기존 장부 후보와 일치)",
+   "candidate": 1
+  }
+ ],
+ "secondTwoStatus": {
+  "cases3": "2012다81609·2011두7526·2024구합76393 — 2026-11-17 공식·공공 자료로 사건번호·선고일 교차확인 완료(review/NOMUSA_V23_CASE_3_CORROBORATION_20261117.json). 판결서 전문 대조는 여전히 HOLD(대법원 종합법률정보 접속 불가 이력).",
+  "amendments14": "V23에서 시행 전 연도 문항의 무표시 언급 0건 확인. 개정별 시행일의 국가법령정보센터 연혁법령 원문 대조는 미실시(HOLD) — 다음 F 배치 대상."
+ },
+ "evidenceLevel": "SECONDARY_ONLY — 법령 해설 포털 게재 조문 원문, 정부 발표 보도. 국가법령정보센터 연혁법령 원문 직접 대조는 아님.",
+ "notChanged": [
+  "2차 328 답안 원고",
+  "문항 ID·저장키·배점",
+  "confirmKey(채점 잠금)",
+  "전문가 승인 0/328"
+ ]
+}
