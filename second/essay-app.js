@@ -37,6 +37,7 @@ const keywordsFrom=x=>[...new Set(String(x||'').split(/[,\n;|]+|\s+·\s+/).map(t
 const acronymOf=words=>words.map(w=>(w.match(/[가-힣A-Za-z0-9]/)||[])[0]||'').join('');
 // V10.7.2: three-word mnemonic chunks; exact-string self-recall is not legal/academic scoring.
 const chunk3=words=>Array.from({length:Math.ceil(words.length/3)},(_,i)=>words.slice(i*3,i*3+3));
+const chunkRangeLabel=(j,len)=>{const start=j*3+1,end=j*3+len;return start===end?`${start}번`:`${start}~${end}번`;};
 const normalized=x=>String(x||'').normalize('NFKC').replace(/[\s·.,;:()·-]+/g,'').toLowerCase();
 function recallAccuracy(words,answer){const typed=keywordsFrom(answer);const matches=words.filter((w,i)=>normalized(w)===normalized(typed[i])).length;return {matches,total:words.length,percent:words.length?Math.round(100*matches/words.length):0};}
 const quality=window.N1074_QUALITY||{items:{}};
@@ -181,7 +182,7 @@ function answerGuide(r){const q=qualityFor(r);if(q)return curatedAnswerGuide(r,q
  return `<section class="n107-answer-plan n1072-answer-flow" aria-label="원문 요구사항과 답안 연결"><h3>원본문제 요구사항 → 4단계 답안 연결</h3><p>배점 ${esc(r.points)} · <strong>자동 구조안내 · 개인 확인용</strong>으로, 실제 출제·채점기준이나 판례 검증 결과가 아닙니다.</p><div class="n1072-req"><strong>문제에서 추출한 요구사항 (원본 전사 대조 필요)</strong>${source.length?source.map(t=>`<p>${esc(t)}</p>`).join(''):'<p>요구사항을 원본 PDF에서 확인해 주세요.</p>'}</div><div class="n1072-flow-grid">${blocks.map(([title,question,re])=>{const key='flow-'+title;const matches=heads.filter(h=>re.test(h)).slice(0,2);return `<section class="n1072-stage"><h4>${esc(title)}</h4><p>${esc(question)}</p><small>${matches.length?'기존 답안 초안의 소제목 후보: '+esc(matches.join(' / ')):'이 단계에 맞는 소제목은 직접 대조하세요.'}</small><label class="n1072-stage-check"><input type="checkbox" data-flow-check="${esc(key)}" ${checks[key]?'checked':''}> 직접 원문·답안을 대조함</label></section>`;}).join('')}</div></section>`;
 }
 function memoryBody(r){const sections=sectionsFor(r);
- return `<section class="n107-memory-area" aria-label="두음자 암기 학습"><h3>키워드·두음자 암기실 · 3개씩 묶음</h3><p class="n27-note">자동 후보는 <strong>검토 전 학습자료</strong>입니다. 원본·법령·판례를 대조하고 수정하세요. 아래 회상률은 <strong>순서별 문자열 일치율</strong>이며 내용 정답률이나 채점기준이 아닙니다.</p>${sections.map((s,i)=>{const k=mnemonicKey(r,i),c=cardFor(r,s,i),words=keywordsFrom(c.words),chunks=chunk3(words),ac=acronymOf(words),hide=!!recallHidden[k],review=c.review==='known'?'암기함':c.review==='retry'?'복습 필요':'미점검';const score=Number.isFinite(c.lastAccuracy)?`<p class="n1072-last-score" role="status">최근 회상 문자열 일치율 <strong>${c.lastAccuracy}%</strong> · 연습 ${Number(c.recallAttempts)||0}회 · 개념 이해 및 실제 채점과 별개</p>`:'';return `<article class="n107-memory-card" data-card="${esc(k)}"><h4>${esc(s.title||'핵심어')}</h4><div class="n27-actions"><button type="button" class="btn" data-mnem-suggest="${esc(k)}">자동 후보 불러오기</button><small class="n27-note">법령·판례 검증 전 학습용 키워드</small></div><label>핵심 키워드 (쉼표 또는 공백 있는 · 로 구분)<textarea data-mnem-words="${esc(k)}" rows="2" maxlength="1200" placeholder="예: 통합, 순응, 지배, 회피, 타협">${esc(c.words||'')}</textarea></label><div class="n107-acronym"><span>나의 두음자</span><strong class="n107-initials">${esc(ac||'키워드를 입력하세요')}</strong></div><ol class="n1072-groups" aria-label="세 개씩 나눈 두음자">${chunks.map((g,j)=>`<li><span>${j+1}묶음</span><strong>${esc(acronymOf(g))}</strong><small>${j*3+1}~${j*3+g.length}번</small></li>`).join('')||'<li>키워드 입력 후 묶음 생성</li>'}</ol><div class="n107-recall"><span class="n107-recall-words">${hide?'핵심어를 가렸습니다. 두음자만 보고 순서대로 회상하세요.':esc(words.join(' · ')||'키워드를 입력하면 암기카드가 생성됩니다.')}</span><button class="btn" type="button" data-recall-toggle="${esc(k)}" aria-pressed="${hide}">${hide?'정답 키워드 펼치기':'핵심어 가리고 회상'}</button></div>${hide?`<div class="n1072-recall-work"><label>기억나는 핵심어를 원래 순서대로 입력하세요<textarea data-recall-answer="${esc(k)}" rows="3" placeholder="쉼표로 구분하여 입력 · 순서별 문자 일치로 확인">${esc(recallInput[k]||'')}</textarea></label><button class="btn" type="button" data-recall-grade="${esc(k)}" ${words.length?'':'disabled'}>내 회상률 확인</button><small>회상 내용 자체는 저장하지 않으며 최근 일치율만 기록합니다.</small></div>`:''}${score}<label>연상문장 · 암기팁 (직접 작성)<textarea data-mnem-story="${esc(k)}" rows="2" maxlength="900" placeholder="내 기억에 남는 두음자 문장을 적어보세요.">${esc(c.story||'')}</textarea></label><div class="n107-review-buttons"><button class="btn ${c.review==='known'?'n1072-selected':''}" aria-pressed="${c.review==='known'}" type="button" data-mnem-rate="known" data-mnem-key="${esc(k)}">암기함</button><button class="btn ${c.review==='retry'?'n1072-selected':''}" aria-pressed="${c.review==='retry'}" type="button" data-mnem-rate="retry" data-mnem-key="${esc(k)}">복습 필요</button><small data-review-status="${esc(k)}">카드 상태: ${esc(review)}</small></div></article>`;}).join('')}<p class="n27-note">문항 전체 복습 완료: <strong>${questionReviewed(r)?'완료':'미완료'}</strong> · 개별 암기카드가 모두 ‘암기함’일 때 문항 완료로 동기화됩니다.</p></section>`;
+ return `<section class="n107-memory-area" aria-label="두음자 암기 학습"><div class="n1079-mem-head"><h3>키워드·두음자 암기</h3><div class="n1079-mem-notice"><span class="n27-note">검토 전 학습자료입니다.</span><details class="n1079-mem-info"><summary>ⓘ 자세히</summary><p class="n27-note">자동 후보는 <strong>검토 전 학습자료</strong>입니다. 원본·법령·판례를 대조하고 수정하세요. 아래 회상률은 <strong>순서별 문자열 일치율</strong>이며 내용 정답률이나 채점기준이 아닙니다.</p></details></div></div>${sections.map((s,i)=>{const k=mnemonicKey(r,i),c=cardFor(r,s,i),words=keywordsFrom(c.words),chunks=chunk3(words),hide=!!recallHidden[k],review=c.review==='known'?'암기함':c.review==='retry'?'복습 필요':'미점검';const score=Number.isFinite(c.lastAccuracy)?`<p class="n1072-last-score" role="status">최근 회상 문자열 일치율 <strong>${c.lastAccuracy}%</strong> · 연습 ${Number(c.recallAttempts)||0}회 · 개념 이해 및 실제 채점과 별개</p>`:'';return `<article class="n107-memory-card" data-card="${esc(k)}"><h4>${esc(s.title||'핵심어')}</h4><ol class="n1072-groups" aria-label="세 개씩 나눈 두음자">${chunks.map((g,j)=>`<li><span>${j+1}묶음</span><strong>${esc(acronymOf(g))}</strong><small>${chunkRangeLabel(j,g.length)}</small></li>`).join('')||'<li>키워드 입력 후 묶음 생성</li>'}</ol><div class="n107-recall n1079-recall-stack"><button class="btn primary n1079-recall-btn" type="button" data-recall-toggle="${esc(k)}" aria-pressed="${hide}">${hide?'정답 키워드 펼치기':'핵심어 가리고 회상'}</button><span class="n107-recall-words">${hide?'핵심어를 가렸습니다. 두음자만 보고 순서대로 회상하세요.':esc(words.join(' · ')||'키워드를 입력하면 암기카드가 생성됩니다.')}</span></div><details class="n1079-edit-keywords"${words.length?'':' open'}><summary>키워드 수정</summary><div class="n1079-edit-keywords-body"><div class="n27-actions"><button type="button" class="btn" data-mnem-suggest="${esc(k)}">자동 후보 불러오기</button><small class="n27-note">법령·판례 검증 전 학습용 키워드</small></div><label>핵심 키워드 (쉼표 또는 공백 있는 · 로 구분)<textarea data-mnem-words="${esc(k)}" rows="2" maxlength="1200" placeholder="예: 통합, 순응, 지배, 회피, 타협">${esc(c.words||'')}</textarea></label></div></details>${hide?`<div class="n1072-recall-work"><label>기억나는 핵심어를 원래 순서대로 입력하세요<textarea data-recall-answer="${esc(k)}" rows="3" placeholder="쉼표로 구분하여 입력 · 순서별 문자 일치로 확인">${esc(recallInput[k]||'')}</textarea></label><button class="btn" type="button" data-recall-grade="${esc(k)}" ${words.length?'':'disabled'}>내 회상률 확인</button><small>회상 내용 자체는 저장하지 않으며 최근 일치율만 기록합니다.</small></div>`:''}${score}<label>연상문장 · 암기팁 (직접 작성)<textarea data-mnem-story="${esc(k)}" rows="2" maxlength="900" placeholder="내 기억에 남는 두음자 문장을 적어보세요.">${esc(c.story||'')}</textarea></label><div class="n107-review-buttons"><button class="btn ${c.review==='known'?'n1072-selected':''}" aria-pressed="${c.review==='known'}" type="button" data-mnem-rate="known" data-mnem-key="${esc(k)}">암기함</button><button class="btn ${c.review==='retry'?'n1072-selected':''}" aria-pressed="${c.review==='retry'}" type="button" data-mnem-rate="retry" data-mnem-key="${esc(k)}">복습 필요</button><small data-review-status="${esc(k)}">카드 상태: ${esc(review)}</small></div></article>`;}).join('')}<p class="n27-note">문항 전체 복습 완료: <strong>${questionReviewed(r)?'완료':'미완료'}</strong> · 개별 암기카드가 모두 ‘암기함’일 때 문항 완료로 동기화됩니다.</p></section>`;
 }
 function keywordComparison(r){const sections=r.sections?.length?r.sections:[{title:'직접 만든 키워드'}];
  const groups=sections.map((section,i)=>{const c=cardFor(r,section,i),words=keywordsFrom(c.words),mine=saved.drafts[r.id]||'';if(!words.length)return '';
@@ -281,6 +282,124 @@ function checklistBody(r,lock){const items=checklist(r);if(lock||!items.length||
  const checked=saved.checks[r.id]||{},done=items.filter(x=>checked[x.key]).length;
  return `<section class="n106-checks" aria-label="자가점검 체크리스트"><h3>쟁점별 스스로 확인 <small>${done}/${items.length}개 직접 확인</small></h3><p class="n27-note">아래 체크는 본인이 직접 표시하며, 자동 채점이나 법령·판례 승인 결과가 아닙니다.</p>${items.map(x=>`<label class="n106-check"><input type="checkbox" data-check="${x.key}" ${checked[x.key]?'checked':''}><span><b>${esc(x.title)}</b> ${esc(x.text)}</span></label>`).join('')}</section>`;
 }
+function answerExportData(r,mode){
+ const canonical=canonicalFor(r),isOnly=!!r.sourceOnly&&!canonical?.renderable;
+ const tabLabel=mode==='compact'?'시험장 압축답안':'상세 학습답안';
+ const questionText=String(r.sourceText||sourceRequirements(r).join('\n')||'원본 PDF에서 질문을 확인하세요.').trim();
+ let blocks=[];
+ if(canonical?.renderable){
+  blocks=[{heading:mode==='compact'?'대표 시험장 압축답안':'대표 상세 학습답안',text:String((mode==='compact'?canonical.compressed:canonical.detailed)||'').trim()}];
+ }else if(isOnly){
+  blocks=[{heading:tabLabel,text:'검토된 학습답안이 없습니다. 원본문제지를 확인하고 직접 작성하세요.'}];
+ }else if(mode==='compact'){
+  blocks=r.examOutlineVersion==='V11.38_DEDUP_V1'
+   ?[{heading:'시험장 압축답안',text:String(r.examCompressedAnswer||'').trim()}]
+   :(r.sections||[]).map(t=>({heading:String(t.title||''),text:compactText(t)}));
+ }else{
+  const expanded=expandedSet[r.id],q=qualityFor(r);
+  if(expanded)blocks=expanded.parts.map(p=>({heading:String(p.heading||''),text:String(p.text||'').trim()}));
+  else if(q?.improvedDraft)blocks=[{heading:'통합 상세 학습답안',text:String(q.improvedDraft).trim()}];
+  else if(r.examOutlineVersion==='V11.38_DEDUP_V1')blocks=[{heading:'상세 학습답안',text:String(r.examFullLengthDraft||'').trim()}];
+  else blocks=(r.sections||[]).map(t=>({heading:String(t.title||''),text:String(t.detailed||'').trim()}));
+ }
+ return {tabLabel,questionText,blocks:blocks.filter(b=>b.heading||b.text),notice:'© 2026 누리온 · 비공식 학습 초안 · 전문가 승인 전'};
+}
+const isAnswerHeadingLine=s=>/^(?:[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+(?:-[0-9]+)?|[0-9]+(?:-[0-9]+)?)\.\s*\S/.test(s)&&s.length<100&&!/[다요]\.$/.test(s);
+function doAnswerPrint(r,mode){
+ const d=answerExportData(r,mode);
+ const renderLines=text=>String(text||'').split(/\r?\n/).map(line=>{
+  const t=line.trimEnd();
+  if(!t.trim())return '<div class="n27-print-gap"></div>';
+  return `<p class="n27-print-p${isAnswerHeadingLine(t.trim())?' is-head':''}">${esc(t)}</p>`;
+ }).join('');
+ document.querySelector('.n27-answer-print-layer')?.remove();
+ document.getElementById('n27-answer-print-page')?.remove();
+ const pageStyle=document.createElement('style');
+ pageStyle.id='n27-answer-print-page';
+ pageStyle.textContent='@media print{@page{size:A4 portrait;margin:16mm}}';
+ const lay=document.createElement('div');
+ lay.className='n27-answer-print-layer';
+ lay.setAttribute('aria-hidden','true');
+ lay.innerHTML=`<header class="n27-print-head"><div class="n27-print-meta">${esc(r.year)}년 · ${esc(r.subject)} · ${esc(r.points)}점 · ${esc(d.tabLabel)}</div><h1>${esc(r.topic)}</h1></header><section class="n27-print-block"><h2>기출문제 원문</h2><div class="n27-print-text">${esc(d.questionText)}</div></section><section class="n27-print-answer"><h2>${esc(d.tabLabel)}</h2>${d.blocks.map(b=>`<section class="n27-print-part">${b.heading?`<h3>${esc(b.heading)}</h3>`:''}${renderLines(b.text)}</section>`).join('')}</section><footer class="n27-print-foot">${esc(d.notice)}</footer>`;
+ document.head.appendChild(pageStyle);
+ document.body.appendChild(lay);
+ document.body.classList.add('n27-printing-answer');
+ const clear=()=>{lay.remove();pageStyle.remove();document.body.classList.remove('n27-printing-answer');window.removeEventListener('afterprint',clear);};
+ window.addEventListener('afterprint',clear);
+ window.print();
+ setTimeout(clear,2500);
+}
+const crc32Table=(()=>{const t=new Uint32Array(256);for(let i=0;i<256;i++){let c=i;for(let k=0;k<8;k++)c=c&1?0xedb88320^(c>>>1):c>>>1;t[i]=c>>>0;}return t;})();
+function crc32(bytes){let c=0xffffffff;for(let i=0;i<bytes.length;i++)c=crc32Table[(c^bytes[i])&0xff]^(c>>>8);return (c^0xffffffff)>>>0;}
+function buildStoreZip(entries){
+ const enc=new TextEncoder(),parts=[],central=[];let offset=0;
+ const now=new Date(),dosTime=((now.getHours()&31)<<11)|((now.getMinutes()&63)<<5)|((now.getSeconds()>>1)&31),dosDate=(((Math.max(1980,now.getFullYear())-1980)&127)<<9)|(((now.getMonth()+1)&15)<<5)|(now.getDate()&31);
+ for(const item of entries){
+  const name=enc.encode(item.name),data=typeof item.data==='string'?enc.encode(item.data):item.data,sum=crc32(data);
+  const lh=new Uint8Array(30+name.length),lv=new DataView(lh.buffer);
+  lv.setUint32(0,0x04034b50,true);lv.setUint16(4,20,true);lv.setUint16(6,0x0800,true);lv.setUint16(8,0,true);
+  lv.setUint16(10,dosTime,true);lv.setUint16(12,dosDate,true);lv.setUint32(14,sum,true);
+  lv.setUint32(18,data.length,true);lv.setUint32(22,data.length,true);lv.setUint16(26,name.length,true);lv.setUint16(28,0,true);
+  lh.set(name,30);parts.push(lh,data);
+  const ch=new Uint8Array(46+name.length),cv=new DataView(ch.buffer);
+  cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint16(8,0x0800,true);cv.setUint16(10,0,true);
+  cv.setUint16(12,dosTime,true);cv.setUint16(14,dosDate,true);cv.setUint32(16,sum,true);
+  cv.setUint32(20,data.length,true);cv.setUint32(24,data.length,true);cv.setUint16(28,name.length,true);
+  cv.setUint16(30,0,true);cv.setUint16(32,0,true);cv.setUint16(34,0,true);cv.setUint16(36,0,true);
+  cv.setUint32(38,0,true);cv.setUint32(42,offset,true);
+  ch.set(name,46);central.push(ch);offset+=lh.length+data.length;
+ }
+ const cdSize=central.reduce((n,b)=>n+b.length,0);
+ const eocd=new Uint8Array(22),ev=new DataView(eocd.buffer);
+ ev.setUint32(0,0x06054b50,true);ev.setUint16(4,0,true);ev.setUint16(6,0,true);
+ ev.setUint16(8,entries.length,true);ev.setUint16(10,entries.length,true);
+ ev.setUint32(12,cdSize,true);ev.setUint32(16,offset,true);ev.setUint16(20,0,true);
+ return new Blob([...parts,...central,eocd],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'});
+}
+const xmlEsc=s=>String(s??'').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+function docxParagraph(text,opts={}){
+ const sz=opts.size||22,before=opts.before??0,after=opts.after??100;
+ const rPr=`<w:rPr><w:rFonts w:ascii="Malgun Gothic" w:eastAsia="맑은 고딕" w:hAnsi="Malgun Gothic" w:cs="Malgun Gothic"/>${opts.bold?'<w:b/><w:bCs/>':''}<w:sz w:val="${sz}"/><w:szCs w:val="${sz}"/></w:rPr>`;
+ const pPr=`<w:pPr><w:spacing w:before="${before}" w:after="${after}" w:line="384" w:lineRule="auto"/></w:pPr>`;
+ if(!String(text||'').length)return `<w:p>${pPr}</w:p>`;
+ return `<w:p>${pPr}<w:r>${rPr}<w:t xml:space="preserve">${xmlEsc(text)}</w:t></w:r></w:p>`;
+}
+function buildDocxBlob(r,mode){
+ const d=answerExportData(r,mode),ps=[];
+ ps.push(docxParagraph(`${r.year}년 · ${r.subject} · ${r.points}점 · ${d.tabLabel}`,{bold:true,size:22,after:60}));
+ ps.push(docxParagraph(r.topic,{bold:true,size:28,after:180}));
+ ps.push(docxParagraph('기출문제 원문',{bold:true,size:24,before:120,after:80}));
+ for(const line of d.questionText.split(/\r?\n/))ps.push(docxParagraph(line,{size:22,after:80}));
+ ps.push(docxParagraph(d.tabLabel,{bold:true,size:24,before:200,after:100}));
+ for(const b of d.blocks){
+  if(b.heading)ps.push(docxParagraph(b.heading,{bold:true,size:24,before:140,after:80}));
+  for(const line of String(b.text||'').split(/\r?\n/)){
+   const trimmed=line.trim();
+   ps.push(docxParagraph(line,{bold:isAnswerHeadingLine(trimmed),size:22,before:isAnswerHeadingLine(trimmed)?100:0,after:80}));
+  }
+ }
+ ps.push(docxParagraph(d.notice,{size:18,before:220,after:60}));
+ const docXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>${ps.join('')}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1020" w:right="1020" w:bottom="1020" w:left="1020"/></w:sectPr></w:body></w:document>`;
+ const stylesXml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Malgun Gothic" w:eastAsia="맑은 고딕" w:hAnsi="Malgun Gothic" w:cs="Malgun Gothic"/><w:sz w:val="22"/><w:szCs w:val="22"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:line="384" w:lineRule="auto" w:after="100"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>';
+ const contentTypes='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-officedocument.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>';
+ const rootRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>';
+ const docRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>';
+ return buildStoreZip([
+  {name:'[Content_Types].xml',data:contentTypes},
+  {name:'_rels/.rels',data:rootRels},
+  {name:'word/_rels/document.xml.rels',data:docRels},
+  {name:'word/styles.xml',data:stylesXml},
+  {name:'word/document.xml',data:docXml}
+ ]);
+}
+function doAnswerDocx(r,mode){
+ const safePart=s=>String(s??'').replace(/[^가-힣A-Za-z0-9 _.-]/g,'_').replace(/\s+/g,' ').trim()||'항목';
+ const filename=`노무사2차_${safePart(r.year)}_${safePart(r.subject)}_${mode==='compact'?'압축':'상세'}.docx`;
+ const url=URL.createObjectURL(buildDocxBlob(r,mode));
+ const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),2500);
+ toast(`${filename} 내려받기를 시작했습니다.`);
+}
 const verifyNote='<strong>학습자료 유의:</strong> 원본 PDF의 무결성과 해설의 법률·학술 정확성은 별개입니다. 모든 기존 상세·압축답안은 학습용 검토 초안이며 공식 모범답안·채점기준이 아닙니다. 과거 연도의 원본 전사는 미검수된 경우가 있습니다.';
 function detail(r,found){
  if(!r)return '<article class="n27-detail"><h2>검색 결과가 없습니다.</h2><p>연도·과목·검색어를 변경해 주세요.</p></article>';
@@ -296,6 +415,7 @@ function detail(r,found){
  <div class="n27-actions n27-nav"><button class="btn" id="n27-prev" ${ix<=0?'disabled':''}>이전</button><button class="btn" id="n27-next" ${ix>=found.length-1?'disabled':''}>다음</button><button class="btn" id="n27-bookmark">${saved.bookmarks[r.id]?'★ 즐겨찾기 해제':'☆ 즐겨찾기'}</button></div>
  <section class="n1079-question" aria-label="기출문제"><div class="n1079-question-head"><h3>기출문제</h3><span class="n27-note">${esc(r.points)}점 · ${esc(targetLabel)}</span></div><div class="n1079-question-text">${esc(requirement||r.sourceText||'원본 PDF에서 질문을 확인하세요.')}</div><div class="n1079-question-tools">${pdf?`<a href="${esc(pdf)}" target="_blank" rel="noopener noreferrer">원본문제지 PDF 열기</a>`:''}<span class="n27-note">문제 텍스트·배점은 원본 대조가 필요합니다.</span></div></section>
  <div class="n106-tabs n1079-tabs" role="group" aria-label="학습 단계">${panes.map(([id,title])=>`<button type="button" class="n106-tab ${pane===id?'current':''}" data-pane="${id}" aria-pressed="${pane===id}" ${lock&&id!=='write'?'disabled title="실전에서는 작성만 가능"':''}>${id==='compact'?'압축답안':id==='memory'?'암기':title}</button>`).join('')}</div>
+ ${!lock&&(pane==='detail'||pane==='compact')?`<div class="n27-actions n27-export-bar" role="group" aria-label="답안 출력 및 내려받기"><button type="button" class="btn n27-export-btn" id="n27-print-answer">인쇄·PDF 저장</button><button type="button" class="btn n27-export-btn" id="n27-docx-answer">한글·Word 파일 내려받기(.docx)</button></div>`:''}
  ${pane==='write'||lock?`<section class="n106-workspace n106-write" aria-label="나의 답안 작성"><div class="n106-work-head"><h3>내 답안 <span class="n27-note">· 자동저장</span></h3><span id="n106-count" class="n27-note">${lengthOf(saved.drafts[r.id]||'')}자</span></div><textarea id="n27-draft" rows="16" placeholder="쟁점 → 법리·이론 → 사안 적용·분석 → 결론">${esc(saved.drafts[r.id]||'')}</textarea><div class="n106-work-foot"><button type="button" class="btn" id="n106-outline">답안 틀 삽입</button><span id="n27-save-state" role="status" class="n27-note">${saved.drafts[r.id]?'저장된 답안 있음':'새 답안'}</span></div><p class="n27-note">브라우저에 자동 저장됩니다. 로그인·기기 간 동기화는 제공하지 않습니다.</p></section>`:''}
  ${modelBody(r,lock,isOnly)}
  ${!lock&&pane==='compare'?checklistBody(r,lock):''}
@@ -319,6 +439,8 @@ function render(){stopExpired();if(locked()&&pane!=='write')pane='write';const f
  const jump=root.querySelector('#n1079-jump');if(jump)jump.onchange=e=>{selected=e.target.value;pdfOpen=false;render();};
  root.querySelectorAll('[data-answer]').forEach(el=>el.onclick=()=>{selected=el.dataset.answer;pdfOpen=false;render()});
  root.querySelectorAll('[data-pane]').forEach(el=>el.onclick=()=>{if(locked()&&el.dataset.pane!=='write')return;pane=el.dataset.pane;render();if(pane==='write')root.querySelector('#n27-draft')?.focus();});
+ const printAnswerBtn=root.querySelector('#n27-print-answer');if(printAnswerBtn&&current)printAnswerBtn.onclick=()=>doAnswerPrint(current,pane);
+ const docxAnswerBtn=root.querySelector('#n27-docx-answer');if(docxAnswerBtn&&current)docxAnswerBtn.onclick=()=>doAnswerDocx(current,pane);
  const resetPg=root.querySelector('#n1079-reset-length');if(resetPg&&current)resetPg.onclick=()=>{saved.writingPlans[current.id]={...(saved.writingPlans[current.id]||{}),perPage:writingPlan(current).perPage};delete saved.writingPlans[current.id].pages;store();render();};
  const pg=root.querySelector('#n1077-pages'),pp=root.querySelector('#n1077-per-page');
  if(pg&&pp&&current){
@@ -329,7 +451,7 @@ function render(){stopExpired();if(locked()&&pane!=='write')pane='write';const f
  root.querySelectorAll('[data-scholar-field]').forEach(el=>el.oninput=()=>{if(!current||!isStudyTheory(current))return;if(!saved.researchCards||typeof saved.researchCards!=='object')saved.researchCards={};const old=saved.researchCards[current.id]||{};old[el.dataset.scholarField]=el.value;saved.researchCards[current.id]=old;store();});
  const sourceCheck=root.querySelector('#n107-source-checked');if(sourceCheck&&current)sourceCheck.onchange=e=>{saved.sourceChecks[current.id]=e.target.checked;store();};
  root.querySelectorAll('[data-mnem-suggest]').forEach(el=>el.onclick=()=>{if(!current)return;const k=el.dataset.mnemSuggest,i=Number(k.split('::').at(-1)),sections=current.sections?.length?current.sections:[{title:'내 키워드'}],section=sections[i];if(!section)return;const suggestions=seedKeywords(current,section,i);if(!suggestions.length){toast('이 항목은 자동 키워드 후보가 없습니다. 원본에서 직접 입력해 주세요.');return;}const previous=cardFor(current,section,i);if(previous.words?.trim()&&previous.words.trim()!==suggestions.join(', ')&&!confirm('기존에 저장한 키워드를 자동 후보로 바꾸시겠습니까?'))return;saved.memoryCards[k]={...previous,words:suggestions.join(', ')};store();render();});
- root.querySelectorAll('[data-mnem-words],[data-mnem-story]').forEach(el=>el.oninput=()=>{const k=el.dataset.mnemWords||el.dataset.mnemStory;if(!k||!current)return;const i=Number(k.split('::').at(-1)),section=(current.sections?.length?current.sections:[{title:'내 키워드'}])[i];if(!section)return;const c={...cardFor(current,section,i)};if(el.hasAttribute('data-mnem-words')){c.words=el.value;delete c.lastAccuracy;delete c.lastRecallAt;}else c.story=el.value;saved.memoryCards[k]=c;store();if(el.hasAttribute('data-mnem-words')){const node=el.closest('.n107-memory-card');if(node){const words=keywordsFrom(el.value);node.querySelector('.n1072-last-score')?.remove();recallInput[k]='';node.querySelector('.n107-initials').textContent=acronymOf(words)||'키워드를 입력하세요';const groups=node.querySelector('.n1072-groups');if(groups)groups.innerHTML=chunk3(words).map((g,j)=>`<li><span>${j+1}묶음</span><strong>${esc(acronymOf(g))}</strong><small>${j*3+1}~${j*3+g.length}번</small></li>`).join('')||'<li>키워드 입력 후 묶음 생성</li>'; const hint=node.querySelector('.n107-recall-words');if(hint&&!recallHidden[k])hint.textContent=words.join(' · ')||'키워드를 입력하면 암기카드가 생성됩니다.';}}});
+ root.querySelectorAll('[data-mnem-words],[data-mnem-story]').forEach(el=>el.oninput=()=>{const k=el.dataset.mnemWords||el.dataset.mnemStory;if(!k||!current)return;const i=Number(k.split('::').at(-1)),section=(current.sections?.length?current.sections:[{title:'내 키워드'}])[i];if(!section)return;const c={...cardFor(current,section,i)};if(el.hasAttribute('data-mnem-words')){c.words=el.value;delete c.lastAccuracy;delete c.lastRecallAt;}else c.story=el.value;saved.memoryCards[k]=c;store();if(el.hasAttribute('data-mnem-words')){const node=el.closest('.n107-memory-card');if(node){const words=keywordsFrom(el.value);node.querySelector('.n1072-last-score')?.remove();recallInput[k]='';const initEl=node.querySelector('.n107-initials');if(initEl)initEl.textContent=acronymOf(words)||'키워드를 입력하세요';const groups=node.querySelector('.n1072-groups');if(groups)groups.innerHTML=chunk3(words).map((g,j)=>`<li><span>${j+1}묶음</span><strong>${esc(acronymOf(g))}</strong><small>${chunkRangeLabel(j,g.length)}</small></li>`).join('')||'<li>키워드 입력 후 묶음 생성</li>'; const hint=node.querySelector('.n107-recall-words');if(hint&&!recallHidden[k])hint.textContent=words.join(' · ')||'키워드를 입력하면 암기카드가 생성됩니다.';}}});
  root.querySelectorAll('[data-recall-toggle]').forEach(el=>el.onclick=()=>{const k=el.dataset.recallToggle;recallHidden[k]=!recallHidden[k];if(recallHidden[k])recallInput[k]='';render()});
  root.querySelectorAll('[data-recall-answer]').forEach(el=>el.oninput=()=>{recallInput[el.dataset.recallAnswer]=el.value;});
  root.querySelectorAll('[data-recall-grade]').forEach(el=>el.onclick=()=>{if(!current)return;const k=el.dataset.recallGrade,i=Number(k.split('::').at(-1)),section=sectionsFor(current)[i];if(!section)return;const card={...cardFor(current,section,i)};const scored=recallAccuracy(keywordsFrom(card.words),recallInput[k]||'');card.recallAttempts=Math.min(100000,(Number(card.recallAttempts)||0)+1);card.recallHits=Math.min(100000,(Number(card.recallHits)||0)+scored.matches);card.lastAccuracy=scored.percent;card.lastRecallAt=new Date().toISOString();saved.memoryCards[k]=card;store();render();toast(`자가회상 문자열 일치 ${scored.matches}/${scored.total} · ${scored.percent}% (정답 채점 아님)`);});
