@@ -197,7 +197,7 @@
         <nav class="nav" aria-label="주 메뉴">${navigation('nav')}</nav>
         <div class="sidebar-bottom">
           <div class="protect">${icon('shield')}<div><b>Preview 전용</b><br>이 브라우저에 학습 기록 저장</div></div>
-          ${locked() || S.qa ? '' : link(sourcePath('index.html'), '1차 전체 문제풀이 · RC35')}
+          ${locked() || S.qa ? '' : link('study-tools/', '1차 전체 문제풀이 · 집중학습')}
           ${locked() || S.qa ? '' : link('quality-console/', '문항 품질관리 · 1·2차')}
           ${locked() || S.qa ? '' : link('study-tools/', '전체 기출 학습 · 원문대조 HOLD 포함')}
         </div>
@@ -240,7 +240,7 @@
       </section>
       <section class="stats" aria-label="학습 자료 범위">
         <div class="stat"><div class="stat-top">2차 · ${essayYearRange} ${icon('book')}</div><strong>${essayRows.length}</strong><span class="unit">개 연습 단위</span><p>기존 학습답안 ${essayDraftCount}개 · 과거 원문 ${legacyDraftRegistryCount}개 + 분리한 대문항 ${split2013And2014.length}개 · 기존 ID 보존</p></div>
-        <div class="stat"><div class="stat-top">1차 · 2008–2026 ${icon('layers')}</div><strong>${firstCoverageTotal.toLocaleString('ko-KR')}</strong><span class="unit">문항 · 수록된 연도 기준</span><p><a class="button mini" href="${esc(sourcePath('index.html'))}">1차 전체 문제풀이</a></p></div>
+        <div class="stat"><div class="stat-top">1차 기출 ${icon('layers')}</div><strong>2012–2026</strong><span class="unit">년 · 채점 가능 문항은 집중학습에 표시</span><p><a class="button mini" href="study-tools/">1차 전 연도 문제풀이</a></p></div>
         <div class="stat"><div class="stat-top">2차 · 신규 대문제 ${icon('note')}</div><strong>57</strong><span class="unit">개 대문제</span><p>${button('신규 대문제 보기', 'new57', 'mini')}</p></div>
       </section>
       <div class="grid-main"><div>
@@ -257,7 +257,7 @@
             const short=(firstGapEvidence?.partialYearMissingA||{})[item.year];
             return `<div class="year-card" aria-label="${item.year}년 ${item.count}문항 수록${short?` · ${short}문항 편입 대기`:``}"><b>${item.year}</b><small>${item.count?`${item.count}문항 수록${short?` · ${short}대기`:``}`:"편입 대기"}</small></div>`;
           }).join("")}</div>
-          <p class="muted small">수록된 2,279문항만 학습 문제수에 합산합니다. 2013·2016·2018·2020·2021년은 기존 A·B 정답 후보 각 300건이 있어 연도 선택 시 검토페이지로 이동하지만 문제풀이 편입·채점 승인을 뜻하지 않습니다. <a href="first-legacy-answers.html">원본·정답 검증 단계 전체보기(3,400건 후보)</a> · <a href="first-v37-native14-practice.html">2017·2019년 원본 이미지 14문항</a> · <a href="first-v38-2020-2021-source-pages-practice.html">2020·2021년 원본 PDF 페이지 연습(274후보·26위치HOLD)</a></p>
+          <p class="muted small">이 표는 예전 편입 장부 기준입니다. 2012~2026년 전 연도의 문제풀이와 채점(Q-Net 공식 최종정답 또는 학원 정답표 대조)은 <a href="study-tools/">집중학습</a> 화면에서 하세요. 2008~2011년과 경제학원론은 소유자 설정으로 숨겼습니다. <a href="first-legacy-answers.html">원본·정답 검증 단계 전체보기(3,400건 후보)</a> · <a href="first-v37-native14-practice.html">2017·2019년 원본 이미지 14문항</a> · <a href="first-v38-2020-2021-source-pages-practice.html">2020·2021년 원본 PDF 페이지 연습(274후보·26위치HOLD)</a></p>
         </section>
         <section class="card"><div class="section-head"><h2>내 학습 진도</h2></div>
           ${progressLine('2차 복습 완료', doneEssay, essayRows.length)}
@@ -325,7 +325,7 @@
         </div>
         ${!essay && !locked() && !S.qa ? link(sourcePath('index.html'), '기존 RC35') : ''}
       </div>
-      ${!essay ? `<div class="notice gray"><div><b>1차 확장 문제은행 안내</b><p>현재 허브 내부 선택지는 2022~2026년 기존 ${firstRows.length.toLocaleString('ko-KR')}문항입니다. 2008~2026년 수록 ${firstCoverageTotal.toLocaleString('ko-KR')}문항은 <a href="${esc(sourcePath('index.html'))}">1차 전체 문제풀이 화면</a>에서 연도·과목을 선택하세요. 미편입 문항과 정답 검증 HOLD는 별도로 유지되며, 수록 후보를 공식 채점 승인으로 간주하지 않습니다.</p></div></div>` : ''}
+      ${!essay ? `<div class="notice gray"><div><b>1차 확장 문제은행 안내</b><p>현재 허브 내부 선택지는 2022~2026년 기존 ${firstRows.length.toLocaleString('ko-KR')}문항입니다. 2012~2026년 전 연도 문제풀이와 채점(Q-Net 공식 최종정답 또는 학원 정답표 대조)은 <a href="study-tools/">집중학습 화면</a>에서 이용하세요. 2008~2011년과 경제학원론은 소유자 설정으로 숨겼으며, 미확인 문항과 정답 검증 HOLD는 별도로 유지됩니다.</p></div></div>` : ''}
       <details class="study-filters" id="study-filters" ${filterOpen ? 'open' : ''}>
         <summary>연도·과목·회차 필터 <span>${rows.length.toLocaleString('ko-KR')}개</span></summary>
         <label class="search-field">${icon('search')}<input id="search" type="search" aria-label="문항 검색" placeholder="문제 · 논점 · ID 검색" value="${esc(filters.query)}"></label>
