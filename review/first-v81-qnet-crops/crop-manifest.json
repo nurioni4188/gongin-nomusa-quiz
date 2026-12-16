@@ -1,0 +1,131 @@
+{
+  "sourcePDFSHA256": "87e3913d8a6fe5a7973356d8e3063a8165ca36327874562268fc8b3e1b61c23d",
+  "crops": [
+    {
+      "id": "legacy1-2020-A-labor1-001",
+      "page": 2,
+      "file": "legacy1-2020-A-labor1-001.jpg",
+      "sha256": "23e8a823a8bc62b1e9e895ac478b0c35c2306f2e26e471ba1abffef1dff5b83d",
+      "bytes": 121316
+    },
+    {
+      "id": "legacy1-2020-A-labor1-002",
+      "page": 2,
+      "file": "legacy1-2020-A-labor1-002.jpg",
+      "sha256": "0e66b2af07004b64f3be39e4527ffec2d40cc29bfb995319efe0b636104492b8",
+      "bytes": 94700
+    },
+    {
+      "id": "legacy1-2020-A-labor1-003",
+      "page": 2,
+      "file": "legacy1-2020-A-labor1-003.jpg",
+      "sha256": "4719b6538f42b52d8a0132af12acaac0144db95c470c025071c239fb0fd9b0d7",
+      "bytes": 52489
+    },
+    {
+      "id": "legacy1-2020-A-labor1-004",
+      "page": 3,
+      "file": "legacy1-2020-A-labor1-004.jpg",
+      "sha256": "a9efc84c05387428af73ea89fb85ac1c1bf34f2cba2c4a990aa1bb333d0c7adb",
+      "bytes": 77596
+    },
+    {
+      "id": "legacy1-2020-A-labor1-005",
+      "page": 3,
+      "file": "legacy1-2020-A-labor1-005.jpg",
+      "sha256": "b2db5d6174a2b3f57db56c0b82c77116a0fddc443cb487ee1e3d5f29ecd11f6d",
+      "bytes": 133579
+    },
+    {
+      "id": "legacy1-2020-A-labor1-006",
+      "page": 3,
+      "file": "legacy1-2020-A-labor1-006.jpg",
+      "sha256": "5ac627511512549fb2fb60fde4f05957517a14782dc9c70700a2ddf5677d8b7a",
+      "bytes": 73010
+    },
+    {
+      "id": "legacy1-2020-A-labor1-007",
+      "page": 4,
+      "file": "legacy1-2020-A-labor1-007.jpg",
+      "sha256": "fc1344b9040145716b881d9e1a90b86d51db24a030c7bc9892913b7e5c402ba9",
+      "bytes": 31439
+    },
+    {
+      "id": "legacy1-2020-A-labor1-008",
+      "page": 4,
+      "file": "legacy1-2020-A-labor1-008.jpg",
+      "sha256": "28a2b42737e0876440f2642dd5cd0a1e8470c2918a22f63dcf823a1c30c59e5a",
+      "bytes": 66068
+    },
+    {
+      "id": "legacy1-2020-A-labor1-009",
+      "page": 4,
+      "file": "legacy1-2020-A-labor1-009.jpg",
+      "sha256": "c3ea447a0df247eeec6bf1cd52356f9f4a9e8b7e2b4cacf1d56ebf91034b3914",
+      "bytes": 98113
+    },
+    {
+      "id": "legacy1-2020-A-labor1-011",
+      "page": 5,
+      "file": "legacy1-2020-A-labor1-011.jpg",
+      "sha256": "c29e2c1cd3cd8b4c494321bfa889886f599540e90c85969c495edce0eaf2672e",
+      "bytes": 92925
+    },
+    {
+      "id": "legacy1-2020-A-labor1-012",
+      "page": 5,
+      "file": "legacy1-2020-A-labor1-012.jpg",
+      "sha256": "6954e980ebbfd88bab46b1044ead5c39724d8505cfc94f7bac12b72c21df2f94",
+      "bytes": 67654
+    },
+    {
+      "id": "legacy1-2020-A-labor1-013",
+      "page": 5,
+      "file": "legacy1-2020-A-labor1-013.jpg",
+      "sha256": "c4c073edf9baa6923d9ec1a19c8d1d58fd85426388371853cc4b5ac4747b67b9",
+      "bytes": 94908
+    },
+    {
+      "id": "legacy1-2020-A-labor1-016",
+      "page": 6,
+      "file": "legacy1-2020-A-labor1-016.jpg",
+      "sha256": "debe5bac2106ecdc2dbb66d005d9562c67a30a47b9190143cf2e55a4390c6a97",
+      "bytes": 97765
+    },
+    {
+      "id": "legacy1-2020-A-labor1-019",
+      "page": 7,
+      "file": "legacy1-2020-A-labor1-019.jpg",
+      "sha256": "b62b4ec39aa61c3ee27a3d8d171dce3224b716f12dc7406c39e6d721f37601a9",
+      "bytes": 98457
+    },
+    {
+      "id": "legacy1-2020-A-labor1-021",
+      "page": 8,
+      "file": "legacy1-2020-A-labor1-021.jpg",
+      "sha256": "1353616415e298f08b1b8dfce09237b67f6292ec2a232c0e07df4c96482c6c4d",
+      "bytes": 64707
+    },
+    {
+      "id": "legacy1-2020-A-labor1-022",
+      "page": 8,
+      "file": "legacy1-2020-A-labor1-022.jpg",
+      "sha256": "76f3a4662d052f4a45730fd9d23c740bcae5f6971a9a4a956aeb42867a2dc2ea",
+      "bytes": 74947
+    },
+    {
+      "id": "legacy1-2020-A-labor1-023",
+      "page": 9,
+      "file": "legacy1-2020-A-labor1-023.jpg",
+      "sha256": "b86f74907b50ce033789d511d49f6b027ca8f102bdfced537f9e455a7d30af0e",
+      "bytes": 57956
+    },
+    {
+      "id": "legacy1-2020-A-labor1-024",
+      "page": 9,
+      "file": "legacy1-2020-A-labor1-024.jpg",
+      "sha256": "65eb425cfb3321b5518631fced69ed3b2df822c23ecc54f9250a67ff5c660bc0",
+      "bytes": 36668
+    }
+  ]
+}
