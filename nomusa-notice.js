@@ -22,7 +22,7 @@
   var css = document.createElement('style');
   css.textContent =
     '#nomusa-notice{box-sizing:border-box;max-width:1100px;margin:32px auto 0;padding:16px 18px 20px;border-top:1px solid rgba(127,127,127,.35);' +
-    'font:14px/1.7 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:inherit;word-break:keep-all;overflow-wrap:anywhere}' +
+    'font:14px/1.7 Pretendard,"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:inherit;text-align:left;word-break:keep-all;overflow-wrap:anywhere}' +
     '#nomusa-notice p{margin:0 0 8px}#nomusa-notice summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}' +
     '#nomusa-notice ul{margin:4px 0 0;padding-left:1.2em}#nomusa-notice li{margin:2px 0}' +
     '@media print{#nomusa-notice details{display:none}}';
