@@ -1,0 +1,229 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2018-A-social-076",
+      "page": 25,
+      "file": "legacy1-2018-A-social-076.jpg",
+      "sha256": "e6412216ecd51b8695d5e27b5b373a72253e261fabd0b3b7d8674e14edbaeb64",
+      "bytes": 52829,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-077",
+      "page": 25,
+      "file": "legacy1-2018-A-social-077.jpg",
+      "sha256": "d7b5d0c034d63bf1cf4365954cf54870f66022dab2f65c002594634facc5c2f0",
+      "bytes": 75659,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-078",
+      "page": 25,
+      "file": "legacy1-2018-A-social-078.jpg",
+      "sha256": "04b5698c39557b256cc693c41ff58e9ab89d4dad53c2a05743c10d5d82499b47",
+      "bytes": 70924,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-079",
+      "page": 26,
+      "file": "legacy1-2018-A-social-079.jpg",
+      "sha256": "dbd64a03374226e5a8225c268a4b46dd491556b56178fa9c427e3c10a59aa6ea",
+      "bytes": 13405,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-080",
+      "page": 26,
+      "file": "legacy1-2018-A-social-080.jpg",
+      "sha256": "7c7a3604f66e55cdf3ed90c842351f438bcb27fad5d7d7ac1a268a9382891c36",
+      "bytes": 27545,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-081",
+      "page": 26,
+      "file": "legacy1-2018-A-social-081.jpg",
+      "sha256": "3ec29b705b3785ffa0b98b4e3aae1b68c102037ab6c075381d364f4b5d105b6c",
+      "bytes": 40673,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-082",
+      "page": 26,
+      "file": "legacy1-2018-A-social-082.jpg",
+      "sha256": "edb13d0cd2ec877068ef9fba082d70e0e8fe8506f7e1707e782312ce1a1a7e8b",
+      "bytes": 77804,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-083",
+      "page": 26,
+      "file": "legacy1-2018-A-social-083.jpg",
+      "sha256": "110a714b7133f4f6ec8b52e1956318d7cb88f8fd1beaed2eed13e90d9dd67867",
+      "bytes": 72081,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-084",
+      "page": 27,
+      "file": "legacy1-2018-A-social-084.jpg",
+      "sha256": "ccc385a545694229a8761a03339746e748ad55811b60fbe218b625301fe28e87",
+      "bytes": 79866,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-085",
+      "page": 27,
+      "file": "legacy1-2018-A-social-085.jpg",
+      "sha256": "119265a51022d086ab2a5b3858f13e1617cd114568c518accee29da68c9bddd5",
+      "bytes": 53802,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-086",
+      "page": 27,
+      "file": "legacy1-2018-A-social-086.jpg",
+      "sha256": "934c5297f39370a3f85b62c9d1fb4c5321b957f5738f01c9b6ba610f786f965f",
+      "bytes": 71933,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-087",
+      "page": 28,
+      "file": "legacy1-2018-A-social-087.jpg",
+      "sha256": "21b380ef27348a4973086e7971387c6652b11449b05681a230a04452e7f9d57b",
+      "bytes": 53417,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-088",
+      "page": 28,
+      "file": "legacy1-2018-A-social-088.jpg",
+      "sha256": "c72215b6edeb7c917d673b8a9dba3dd0de22b59abe6e2d5772d78aab374b1b87",
+      "bytes": 64493,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-089",
+      "page": 28,
+      "file": "legacy1-2018-A-social-089.jpg",
+      "sha256": "f40db8e3c4baab0946ef4d8c9e6bd96cfc21ba99da744de620d5185694d0175a",
+      "bytes": 57853,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-090",
+      "page": 28,
+      "file": "legacy1-2018-A-social-090.jpg",
+      "sha256": "0bef2c3248c7cb5f37af0d7e0aa469f1fd9cbc69349b451bf4c30c164b1d2dc0",
+      "bytes": 49670,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-091",
+      "page": 29,
+      "file": "legacy1-2018-A-social-091.jpg",
+      "sha256": "e31f2b16f2f38beb8c4ae324010d054b4b997285bd8d2118177d4ecb80ff9f61",
+      "bytes": 39202,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-092",
+      "page": 29,
+      "file": "legacy1-2018-A-social-092.jpg",
+      "sha256": "a181038d35489e051df30b2a8ce86dfbf73d3c67271fab26c6f6a0944f96e5ff",
+      "bytes": 35564,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-093",
+      "page": 29,
+      "file": "legacy1-2018-A-social-093.jpg",
+      "sha256": "a7acaf3a351354ed7342980f35a781ee4a44c1ee5d95132eb12756cf0312e810",
+      "bytes": 49215,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-094",
+      "page": 29,
+      "file": "legacy1-2018-A-social-094.jpg",
+      "sha256": "9c6a0eb25317446642b62771c91474bf1f1a9fff1afd339c9be41ebe585537f4",
+      "bytes": 83175,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-095",
+      "page": 30,
+      "file": "legacy1-2018-A-social-095.jpg",
+      "sha256": "4c4627e3e065907e105b89f4d4700e6726e14dcc0bc4dd7e094029c90d3bdb46",
+      "bytes": 63083,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-096",
+      "page": 30,
+      "file": "legacy1-2018-A-social-096.jpg",
+      "sha256": "3143b5148398040da09e84e25a584d5c449af07aa3110fd0fc9e8f31dffa4eac",
+      "bytes": 47450,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-097",
+      "page": 30,
+      "file": "legacy1-2018-A-social-097.jpg",
+      "sha256": "fb30cdbabc53cfe67885309658b9fcc38ba586e11a14f1c97a9b04cc4c700323",
+      "bytes": 82316,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-098",
+      "page": 31,
+      "file": "legacy1-2018-A-social-098.jpg",
+      "sha256": "7e72c48cf516ba102e13ef2c51ef9f3df03fbe6e2046cd3eb2a9ba79a620cfde",
+      "bytes": 72093,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-099",
+      "page": 31,
+      "file": "legacy1-2018-A-social-099.jpg",
+      "sha256": "5389bb92064f6fc79bc6acea4e30e39432667b3f26abd4784cd2845040d9747a",
+      "bytes": 47745,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    },
+    {
+      "id": "legacy1-2018-A-social-100",
+      "page": 31,
+      "file": "legacy1-2018-A-social-100.jpg",
+      "sha256": "47acf760413e99d0a3e7ae020c6afb866708c04e5c2a09757702d988717b1085",
+      "bytes": 68113,
+      "sourcePDF": "2018-management-A.pdf",
+      "sourcePDFSha256": "5666e3e99d5eba68cff47f41a8c3c957fd88b9398991c6aa3c4238c34476b5de"
+    }
+  ]
+}
