@@ -1,0 +1,103 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2020-A-economics-102",
+      "page": 33,
+      "file": "legacy1-2020-A-economics-102.jpg",
+      "sha256": "5e82b410a713423e3d73dbaeb244860b05df6a5f55ed43ee099ecaa823c3d047",
+      "bytes": 45964,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-109",
+      "page": 34,
+      "file": "legacy1-2020-A-economics-109.jpg",
+      "sha256": "02a00e22ee26ad51311aa9bcf6c312f13512879a2e3af302f26aecc3d9f26183",
+      "bytes": 16319,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-111",
+      "page": 35,
+      "file": "legacy1-2020-A-economics-111.jpg",
+      "sha256": "d1bdf766c14f1d3012f77299cd8ab4543ca49ac4c4f05934b785f258a695242c",
+      "bytes": 22803,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-113",
+      "page": 35,
+      "file": "legacy1-2020-A-economics-113.jpg",
+      "sha256": "27a1cc56b00d3ac8a755abca6604a274d7bce8051e5806fd8c2c7f5bd8e4f56d",
+      "bytes": 50456,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-114",
+      "page": 36,
+      "file": "legacy1-2020-A-economics-114.jpg",
+      "sha256": "4be9eb8625cad1a2dcddf619a2cba04e47fd9a9dd73707eb61a7ed0e310e688d",
+      "bytes": 64946,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-117",
+      "page": 36,
+      "file": "legacy1-2020-A-economics-117.jpg",
+      "sha256": "c91311b9cbde551d59c69aaa6476b53d84833f6d182e8616238f5e68c4e37c91",
+      "bytes": 32651,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-118",
+      "page": 37,
+      "file": "legacy1-2020-A-economics-118.jpg",
+      "sha256": "e470a375e84a764ab57febf0666b619f0178d32ab76cf627328e9bd394c8553e",
+      "bytes": 88217,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-122",
+      "page": 38,
+      "file": "legacy1-2020-A-economics-122.jpg",
+      "sha256": "ee934f8821fb36fde3e03c3d4ca243bdce2b8449d4824f8838e72cccead46234",
+      "bytes": 100802,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-economics-123",
+      "page": 38,
+      "file": "legacy1-2020-A-economics-123.jpg",
+      "sha256": "13a99317583328e062678abd64f43690da47aac353047766388a923ab805bcd8",
+      "bytes": 28708,
+      "sourcePDF": "2020-booklet-econ-group.pdf",
+      "sourcePDFSha256": "6b30599acb6683d1d0a4bfe635ab04ca37d2ff126603e7b0bd50136d3e7c7552"
+    },
+    {
+      "id": "legacy1-2020-A-management-110",
+      "page": 34,
+      "file": "legacy1-2020-A-management-110.jpg",
+      "sha256": "af9793b48991614f271171d51abefb079cb8a4cedf44306a8ebcf8469b4efd72",
+      "bytes": 50960,
+      "sourcePDF": "2020-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "87e3913d8a6fe5a7973356d8e3063a8165ca36327874562268fc8b3e1b61c23d"
+    },
+    {
+      "id": "legacy1-2020-A-management-124",
+      "page": 37,
+      "file": "legacy1-2020-A-management-124.jpg",
+      "sha256": "38f444cb9e96b11aa752708617a58a0d1983c6ec242fa6e7940892624d905402",
+      "bytes": 64632,
+      "sourcePDF": "2020-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "87e3913d8a6fe5a7973356d8e3063a8165ca36327874562268fc8b3e1b61c23d"
+    }
+  ]
+}

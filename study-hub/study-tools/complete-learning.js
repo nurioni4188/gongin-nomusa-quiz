@@ -15,7 +15,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA6:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH6_18Q_20261216.json',
     laneA7:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH7_14Q_20261216.json',
     laneA8:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH8_17Q_20261216.json',
-    laneA9:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH9_16Q_20261216.json'
+    laneA9:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH9_16Q_20261216.json',
+    laneA10:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH10_11Q_20261216.json'
   };
   const failures=[];
   const fetchJSON=async path=>{
@@ -25,7 +26,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       return await r.json();
     }catch(err){failures.push(path+': '+err.message);return null}
   };
-  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9)]);
+  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9,laneA10]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9),fetchJSON(paths.laneA10)]);
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -38,6 +39,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
   if(!Array.isArray(laneA7?.rows)||laneA7.rows.length!==14)failures.push('V80 Lane A 7차 배치(14문항) 원장 행수 불일치');
   if(!Array.isArray(laneA8?.rows)||laneA8.rows.length!==17)failures.push('V80 Lane A 8차 배치(17문항) 원장 행수 불일치');
   if(!Array.isArray(laneA9?.rows)||laneA9.rows.length!==16)failures.push('V80 Lane A 9차 배치(16문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA10?.rows)||laneA10.rows.length!==11)failures.push('V80 Lane A 10차 배치(11문항) 원장 행수 불일치');
   // Overlay only: never mutates the 686 ledger itself, only supplies transcribed
   // stem/options/reasoned-candidate content for rows whose id matches. Later
   // batches take priority over earlier ones on id collision (none expected).
@@ -50,7 +52,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     ...(laneA6?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA7?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA8?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
-    ...(laneA9?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row])
+    ...(laneA9?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA10?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row])
   ]);
   const sourcePaths=[...new Set((a?.rows||[]).map(row=>row.originalRecord).filter(path=>/^review\/[A-Za-z0-9_./-]+\.json$/.test(path)))];
   const sources=await Promise.all(sourcePaths.map(async path=>[path,await fetchJSON('/'+path)]));
