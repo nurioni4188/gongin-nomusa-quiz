@@ -35,7 +35,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA26:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH26_25Q_20261216.json',
     laneA27:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH27_25Q_20261216.json',
     p5Key:'/review/NOMUSA_FIRST_P5_OFFICIAL_KEY_CROSSCHECK_20261216.json',
-    p5cKey:'/review/NOMUSA_FIRST_P5C_103_OFFICIAL_KEY_CROSSCHECK_20261216.json'
+    p5cKey:'/review/NOMUSA_FIRST_P5C_103_OFFICIAL_KEY_CROSSCHECK_20261216.json',
+    p5dKey:'/review/NOMUSA_FIRST_P5D_2013_THIRD_PARTY_KEY_TEXT_20261216.json'
   };
   const failures=[];
   const fetchJSON=async path=>{
@@ -55,6 +56,13 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
   const p5cById=new Map((p5c?.rows||[]).filter(r=>typeof r?.id==='string'&&Number.isInteger(r.officialAnswer)&&r.officialAnswer>=1&&r.officialAnswer<=5
     &&String(r.answerKeySha256||'').length===64&&((r.stemRecall>=0.6&&r.optRecall>=0.5)||typeof r.reviewerVisualCheck==='string')).map(r=>[r.id,r]));
   if(!Array.isArray(p5c?.rows)||p5c.rows.length!==103)failures.push('P5-C 103 공식 최종정답 대조 원장 행수 불일치(103 기대)');
+  // P5-D (2026-12-16, 소유자 승인): 2013년 제3자 제공 정답표 + 학원 HWP 지문. 정답표가 저장소의 독립 정답후보와 일치하고
+  // 지문·5개 선택지·SHA가 모두 있을 때만 채점 근거로 쓴다. Q-Net 공식 정답으로 표시하지 않는다.
+  const p5d=await fetchJSON(paths.p5dKey);
+  const p5dById=new Map((p5d?.rows||[]).filter(r=>typeof r?.id==='string'&&r.match===true&&Number.isInteger(r.keyAnswer)&&r.keyAnswer>=1&&r.keyAnswer<=5
+    &&r.keyAnswer===r.independentHistoricCandidate&&String(r.answerKeySha256||'').length===64&&String(r.textSourceSha256||'').length===64
+    &&typeof r.stem==='string'&&r.stem.trim()&&Array.isArray(r.options)&&r.options.length===5&&r.options.every(o=>typeof o==='string'&&o.trim())).map(r=>[r.id,r]));
+  if(!Array.isArray(p5d?.rows)||p5d.rows.length!==150)failures.push('P5-D 2013 정답표 원장 행수 불일치(150 기대)');
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -201,6 +209,11 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       sourceEvidence:row.knownQNetNoticeOrOriginalURL||'',
       sourceReviewStatus:(laneA&&p5ById.has(row.id)&&row.sourceGrade==='OFFICIAL_QNET_A_PDF_AT_BOOKLET_LEVEL')?'P5_QNET_OFFICIAL_FINAL_KEY_CROSSCHECKED':(laneA?'VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING':(row.sourceGrade||'원문·5개 선택지·정답 검증 필요'))
     });
+    {const d=!laneA&&p5dById.get(row.id);
+      if(d){Object.assign(first[first.length-1],{q:d.stem,o:d.options.slice(),a:[d.keyAnswer],provisional:false,
+        finalAnswerPDFSHA256:d.answerKeySha256,sourcePDFSHA256:d.textSourceSha256,
+        thirdPartyKeyP5D:{answer:d.keyAnswer,independentCandidate:d.independentHistoricCandidate,file:d.answerKeyFile||'',textFile:d.textSourceFile||'',batch:'P5-D'},
+        sourceReviewStatus:'P5D_THIRD_PARTY_KEY_INDEPENDENT_CANDIDATE_MATCH'});}}
   }
   // Original authored records take priority in the caller; 328 ledger provides
   // stable ID, source provenance and writing entry points, not fabricated text.
