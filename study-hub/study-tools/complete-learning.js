@@ -33,7 +33,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA24:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH24_25Q_20261216.json',
     laneA25:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH25_25Q_20261216.json',
     laneA26:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH26_25Q_20261216.json',
-    laneA27:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH27_25Q_20261216.json'
+    laneA27:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH27_25Q_20261216.json',
+    p5Key:'/review/NOMUSA_FIRST_P5_OFFICIAL_KEY_CROSSCHECK_20261216.json'
   };
   const failures=[];
   const fetchJSON=async path=>{
@@ -44,6 +45,10 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     }catch(err){failures.push(path+': '+err.message);return null}
   };
   const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9,laneA10,laneA11,laneA12,laneA13,laneA14,laneA15,laneA16,laneA17,laneA18,laneA19,laneA20,laneA21,laneA22,laneA23,laneA24,laneA25,laneA26,laneA27]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9),fetchJSON(paths.laneA10),fetchJSON(paths.laneA11),fetchJSON(paths.laneA12),fetchJSON(paths.laneA13),fetchJSON(paths.laneA14),fetchJSON(paths.laneA15),fetchJSON(paths.laneA16),fetchJSON(paths.laneA17),fetchJSON(paths.laneA18),fetchJSON(paths.laneA19),fetchJSON(paths.laneA20),fetchJSON(paths.laneA21),fetchJSON(paths.laneA22),fetchJSON(paths.laneA23),fetchJSON(paths.laneA24),fetchJSON(paths.laneA25),fetchJSON(paths.laneA26),fetchJSON(paths.laneA27)]);
+  // P5 (2026-12-16): Q-Net 공식 최종정답 대조 결과. 공식 정답·정답표 SHA·원본 PDF SHA가 모두 있을 때만 채점 근거로 쓴다.
+  const p5=await fetchJSON(paths.p5Key);
+  const p5ById=new Map((p5?.rows||[]).filter(r=>typeof r?.id==='string'&&Number.isInteger(r.officialAnswer)&&r.officialAnswer>=1&&r.officialAnswer<=5&&typeof r.answerKeySha256==='string'&&r.answerKeySha256.length===64).map(r=>[r.id,r]));
+  if(!Array.isArray(p5?.rows)||p5.rows.length!==495)failures.push('P5 공식 최종정답 대조 원장 행수 불일치(495 기대)');
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -159,7 +164,11 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       // Reasoned candidate from independent statute-text analysis, NOT an official
       // key. chk/sourceReviewStatus below deliberately do NOT say MATCH/CHECKED,
       // so confirmKey() in app.js keeps this hidden behind the HOLD gate.
-      a:laneA&&Number.isInteger(laneA.reasonedCandidateAnswer)?[laneA.reasonedCandidateAnswer]:[],
+      // P5 공식 최종정답이 있으면 그 정답을 쓰고(AI 후보와 다르면 공식 정답 우선), 없으면 AI 후보(채점 잠금).
+      a:(laneA&&p5ById.has(row.id))?[p5ById.get(row.id).officialAnswer]:(laneA&&Number.isInteger(laneA.reasonedCandidateAnswer)?[laneA.reasonedCandidateAnswer]:[]),
+      officialKeyP5:(laneA&&p5ById.has(row.id))?{answer:p5ById.get(row.id).officialAnswer,candidate:laneA.reasonedCandidateAnswer,match:p5ById.get(row.id).match===true,file:p5ById.get(row.id).answerKeyFile||'',page:p5ById.get(row.id).answerKeyPage||null}:null,
+      finalAnswerPDFSHA256:(laneA&&p5ById.has(row.id))?p5ById.get(row.id).answerKeySha256:'',
+      sourcePDFSHA256:(laneA&&p5ById.has(row.id)&&row.sourceGrade==='OFFICIAL_QNET_A_PDF_AT_BOOKLET_LEVEL')?(row.officialAFormOriginalBooklet?.officialSourcePdfSha256||''):'',
       form:'A',
       fullStage:'source686',provisional:!laneA,
       visuallyTranscribedFromCrop:!!laneA,
@@ -177,7 +186,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       sourcePageIndependentlyVerified:row.independentQuestionNumberAndOriginalPDFPageProof===true,
       sourceCandidateURL:row.thirdPartyMirrorOnly?.candidateURL||'',
       sourceEvidence:row.knownQNetNoticeOrOriginalURL||'',
-      sourceReviewStatus:laneA?'VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING':(row.sourceGrade||'원문·5개 선택지·정답 검증 필요')
+      sourceReviewStatus:(laneA&&p5ById.has(row.id)&&row.sourceGrade==='OFFICIAL_QNET_A_PDF_AT_BOOKLET_LEVEL')?'P5_QNET_OFFICIAL_FINAL_KEY_CROSSCHECKED':(laneA?'VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING':(row.sourceGrade||'원문·5개 선택지·정답 검증 필요'))
     });
   }
   // Original authored records take priority in the caller; 328 ledger provides
