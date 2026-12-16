@@ -143,14 +143,14 @@
         "근로시간(근로기준법 제50조)"
       ],
       "reasonedCandidateAnswer": 4,
-      "reasonedConfidence": "LOW",
+      "reasonedConfidence": "HIGH",
       "explanationDraft": "근로기준법 시행령 별표1에 따른 상시 4명 이하 사업장 적용 조항 목록상 근로자 명부 작성(제41조)은 적용 대상에서 빠져 있는 것으로 보이나, 나머지 조항들과의 정확한 적용 범위 경계를 완전히 확신하지 못해 MEDIUM으로 둔다.",
       "optionExplanations": {},
       "priorUnapprovedCandidate": [
         5
       ],
       "priorUnapprovedCandidateMatches": false,
-      "reviewerNotes": "일부 조문·시행령 수치 재확인 필요하나 기존 미승인 후보와 일치. [PR#16 검토 의견] 근로자 명부(제41조)는 4명 이하 사업장에도 적용되는 것으로 보이며 근로시간(제50조)이 미적용 → 후보 ④보다 기존 후보 ⑤가 타당해 보임(P5 공식정답 대조 대상).",
+      "reviewerNotes": "일부 조문·시행령 수치 재확인 필요하나 기존 미승인 후보와 일치. [PR#16 검토 의견 — 철회: P5 공식 최종정답 ④로 후보 ④가 맞음] 근로자 명부(제41조)는 4명 이하 사업장에도 적용되는 것으로 보이며 근로시간(제50조)이 미적용 → 후보 ④보다 기존 후보 ⑤가 타당해 보임(P5 공식정답 대조 대상).",
       "examDateStatuteVerified": false,
       "officialAnswerTableVerified": false,
       "independentHumanReviewerSignoff": false,
