@@ -114,12 +114,16 @@ const hasP5OfficialKeyEvidence=q=>q.sourceReviewStatus==='P5_QNET_OFFICIAL_FINAL
  &&typeof q.finalAnswerPDFSHA256==='string'&&q.finalAnswerPDFSHA256.length===64
  &&typeof q.sourcePDFSHA256==='string'&&q.sourcePDFSHA256.length===64
  &&q.officialKeyP5&&Number(q.a?.[0])===Number(q.officialKeyP5.answer);
+// P5-D (2026-12-16, 소유자 승인): 2013년 제3자 제공 정답표가 저장소의 독립 정답후보와 일치하고 지문 원본(HWP) SHA가 있는 문항.
+const hasP5DThirdPartyKeyEvidence=q=>q.sourceReviewStatus==='P5D_THIRD_PARTY_KEY_INDEPENDENT_CANDIDATE_MATCH'
+ &&String(q.finalAnswerPDFSHA256||'').length===64&&String(q.sourcePDFSHA256||'').length===64
+ &&q.thirdPartyKeyP5D&&Number(q.a?.[0])===Number(q.thirdPartyKeyP5D.answer)&&Number(q.thirdPartyKeyP5D.answer)===Number(q.thirdPartyKeyP5D.independentCandidate);
 // 2023 스캔본 91문항 등: 공식 문항 이미지(img)·원본 대조(chk MATCH)·출처(src)는 있으나 OCR 텍스트에서 선택지가 분리되지 않은 문항.
 // 원본 이미지를 그대로 보여 주고 ①~⑤로 풀게 한다(선택지 텍스트를 추정해 만들지 않음).
 const isImageOnlyOfficial=q=>!!q&&hasLegacyQdataEvidence(q)&&/^[0-9]{4}-[A-Za-z0-9]+-[0-9]{3}\.png$/.test(q.img)&&(!Array.isArray(q.o)||q.o.length===0);
 const confirmKey=q=>q&&((Array.isArray(q.o)&&q.o.length===5)||isImageOnlyOfficial(q))&&Array.isArray(q.a)&&q.a.length===1
  &&Number.isInteger(Number(q.a[0]))&&Number(q.a[0])>=1&&Number(q.a[0])<=5
- &&(hasLegacyQdataEvidence(q)||hasV42CrosscheckedEvidence(q)||hasP5OfficialKeyEvidence(q));
+ &&(hasLegacyQdataEvidence(q)||hasV42CrosscheckedEvidence(q)||hasP5OfficialKeyEvidence(q)||hasP5DThirdPartyKeyEvidence(q));
 const sel=(id,values,label,valueFn)=>{
  const select=E(id),keep=select.value;
  select.innerHTML='<option value="">'+esc(label)+'</option>'+values.map(v=>'<option value="'+esc(v)+'">'+esc(valueFn?valueFn(v):v)+'</option>').join('');
@@ -208,7 +212,7 @@ function renderQuestion(){
      '<p class="rationale-notice">선택지별 독립 논증·교열 대기</p>')+
    '</details>':'';
  const reviewStatus=rec.dueAt?'다음 복습: '+new Date(rec.dueAt).toLocaleDateString('ko-KR'):'복습 간격 미설정';
- E('question').innerHTML='<div class="question-head"><span class="eyebrow">'+esc(q.y+'년 · '+q.s+' · '+q.n+'번')+'</span><span class="tag hold">'+(approved?'정답표 대조 · 전문가 승인 HOLD':'정답 근거 HOLD')+'</span></div>'
+ E('question').innerHTML='<div class="question-head"><span class="eyebrow">'+esc(q.y+'년 · '+q.s+' · '+q.n+'번')+'</span><span class="tag hold">'+(approved?(q.thirdPartyKeyP5D?'학원 정답표 대조':'정답표 대조')+' · 전문가 승인 HOLD':'정답 근거 HOLD')+'</span></div>'
   +'<div class="question-id">'+esc(q.k)+'</div>'+(imageOnly?'':'<div class="stem">'+esc(q.q||'텍스트 원문 대조 필요 · 기존 1차 문제지에서 확인하세요.')+'</div>')
   +sourceIntegrity+sourcePageHelp+sourceNote+cropHTML+optionHTML+answer+officialExplanation+draftRationale
   +(q.fullStage?'<div class="evidence-links">'+evidenceLinks.join(' ')+'</div>':'')
