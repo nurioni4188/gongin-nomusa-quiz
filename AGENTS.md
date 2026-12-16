@@ -66,6 +66,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 
 1. **Preview 생성** — PR 브랜치 커밋으로 `gongin-nomusa-rc27-preview` 프로젝트에 Preview 배포(보호 상태 유지).
    Vercel MCP `create_deployment`(gitSource: github `nurioni4188/gongin-nomusa-quiz`, ref=브랜치, sha=커밋) 또는 CLI.
+   - **Preview는 Git 소스로 만든다.** PC 작업폴더에서 `vercel deploy`로 올리면 `.claude/settings.local.json`·잘못 생긴 빈 파일 등 저장소에 없는 파일이 공개될 수 있다(2026-12-16 `gaydmfpqh` 사례 — 운영 반영에서 제외).
 2. **Preview 검증** — 적용 체인 게이트 로컬/CI PASS + 실브라우저에서 `/study-hub/`·`/second/` 콘솔 오류 0건, 표시 가능 답안 328/328, 모바일 가로 넘침 없음.
 3. **운영 반영 (소유자 PC, Vercel CLI)** — 별칭 지정은 Claude 연결 권한으로는 403이므로 소유자가 실행한다.
    ```powershell
@@ -85,6 +86,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 | 2026-12-16 11:41 | `gongin-nomusa-rc27-preview-o3u1v26v3` | e1f60a3 (PR #7) | V31 학술형 50점 8건 다듬기, 오류 0건 |
 | 2026-12-16 11:51 | `gongin-nomusa-rc27-preview-ce4td01ld` | 4e2085b (PR #8) | 1차 686건 중 25문항 전사(채점 잠금 유지), 오류 0건 |
 | 2026-12-16 11:57 | `gongin-nomusa-rc27-preview-gyhvg4j38` | e56be4c (PR #9) | 시험일 법령 확인·민법 67번 후보 정정, 오류 0건 |
+| 2026-12-16 13:05 | `gongin-nomusa-rc27-preview-4j3a7z9fr` | 1cf1750 (PR #12, Git 소스) | 1차 사회보험법 7문항 전사(67/686, 채점 잠금 유지)·개정 11건 연혁 대조, 오류 0건 |
 
 ### 브랜치·태그 현황 (2026-12-16 정리 후)
 - 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
