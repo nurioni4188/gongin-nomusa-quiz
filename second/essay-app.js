@@ -9,19 +9,21 @@ const sk='nomusa_rc27_v103_essay_records_v1';
 const defaultState=()=>({drafts:{},flags:{},bookmarks:{},checks:{},memoryCards:{},sourceChecks:{},researchCards:{},writingPlans:{},examEnd:0});
 let saved=defaultState();
 try{const x=JSON.parse(localStorage.getItem(sk)||'null');if(x&&typeof x==='object') saved={drafts:x.drafts||{},flags:x.flags||{},bookmarks:x.bookmarks||{},checks:x.checks||{},memoryCards:x.memoryCards||{},sourceChecks:x.sourceChecks||{},researchCards:x.researchCards||{},writingPlans:x.writingPlans||{},examEnd:Number(x.examEnd)||0};}catch(e){}
-let selected=rows.find(r=>r.year===2026)?.id||rows[0]?.id, year='all',subject='all',answerType='all',query='',message='',pane='detail', pdfOpen=false;
+// NOMUSA_HIDE_20261216 (소유자 요청): 민사소송법은 목록·과목 선택에서 숨김(데이터·저장기록·ID는 그대로).
+const hiddenSubject=r=>/민사소송법/.test(r?.subject||'');
+let selected=rows.find(r=>r.year===2026&&!hiddenSubject(r))?.id||rows.find(r=>!hiddenSubject(r))?.id, year='all',subject='all',answerType='all',query='',message='',pane='detail', pdfOpen=false;
 try{const fromHub=new URLSearchParams(location.search).get('item');if(fromHub&&byId.has(fromHub))selected=fromHub;}catch(e){}
 const recallHidden={}, recallInput={};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const locked=()=>saved.examEnd>Date.now();
 const years=[...new Set(rows.map(r=>r.year))].sort((a,b)=>b-a);
-const subjects=[...new Set(rows.map(r=>r.subject))].sort((a,b)=>a.localeCompare(b,'ko'));
+const subjects=[...new Set(rows.filter(r=>!hiddenSubject(r)).map(r=>r.subject))].sort((a,b)=>a.localeCompare(b,'ko'));
 const answerCount=rows.filter(r=>Array.isArray(r.sections)&&r.sections.length>0).length;
 const sourceCount=rows.filter(r=>r.sourceOnly).length;
 function store(){try{localStorage.setItem(sk,JSON.stringify(saved));return true;}catch(e){message='브라우저 저장이 차단되었습니다. 기록 내보내기를 이용하세요.';return false;}}
 function stopExpired(){if(saved.examEnd&&saved.examEnd<=Date.now()){saved.examEnd=0;store();}}
 function toast(t){message=t;const a=root.querySelector('#n27-status');if(a)a.textContent=t;}
-function matches(r){const q=query.trim().toLowerCase();return (year==='all'||String(r.year)===year)&&(subject==='all'||r.subject===subject)&&(answerType==='all'||(answerType==='draft'?!r.sourceOnly:!!r.sourceOnly))&&(!q||[r.topic,r.subject,r.id,r.sourceText].join(' ').toLowerCase().includes(q));}
+function matches(r){const q=query.trim().toLowerCase();return !hiddenSubject(r)&&(year==='all'||String(r.year)===year)&&(subject==='all'||r.subject===subject)&&(answerType==='all'||(answerType==='draft'?!r.sourceOnly:!!r.sourceOnly))&&(!q||[r.topic,r.subject,r.id,r.sourceText].join(' ').toLowerCase().includes(q));}
 function getRows(){return rows.filter(matches);}
 const opt=(v,t,c)=>`<option value="${esc(v)}" ${c===v?'selected':''}>${esc(t)}</option>`;
 function download(){const value={schema:'nomusa-rc27-essay-records/1',saved:{drafts:saved.drafts,flags:saved.flags,bookmarks:saved.bookmarks,checks:saved.checks,memoryCards:saved.memoryCards,sourceChecks:saved.sourceChecks,researchCards:saved.researchCards,writingPlans:saved.writingPlans,examEnd:0}};const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='nomusa_2cha_2013_2026_study_backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}

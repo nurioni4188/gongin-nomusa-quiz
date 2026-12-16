@@ -562,14 +562,17 @@ async function readPracticeBatch() {
 }
 let FIRST_BATCH=[];
 try { FIRST_BATCH=await readPracticeBatch(); } catch (error) { console.error("1차 추가 문항 데이터",error); }
-const Q = [...BASE, ...FIRST_2008, ...FIRST_2009, ...FIRST_2010, ...FIRST_BATCH, ...FIRST_V42, ...FIRST_V44];
+// NOMUSA_HIDE_20261216 (소유자 요청): 1차 2008~2011년과 경제학원론은 목록에서 숨김(데이터·저장기록은 그대로). 다시 보이려면 이 줄의 조건을 지우면 됨.
+const NOMUSA_HIDE_FIRST = q => (Number(q.y) <= 2011) || /경제/.test(q.s || '');
+const Q_ALL = [...BASE, ...FIRST_2008, ...FIRST_2009, ...FIRST_2010, ...FIRST_BATCH, ...FIRST_V42, ...FIRST_V44];
+const Q = Q_ALL.filter(q => !NOMUSA_HIDE_FIRST(q));
 const V42_PILOT_SCORED_IDS = new Set(window.NOMUSA_FIRST_V42_SCORING_IDS || []);
 const V44_APPROVED_SCORED_IDS = new Set(window.NOMUSA_FIRST_V44_SCORING_IDS || []);
-if (FIRST_V42.length!==2 || V42_PILOT_SCORED_IDS.size!==2 || FIRST_V44.length!==V44_APPROVED_SCORED_IDS.size || Q.length!==2281+FIRST_V44.length || new Set(Q.map(q=>q.k)).size!==Q.length ||
+if (FIRST_V42.length!==2 || V42_PILOT_SCORED_IDS.size!==2 || FIRST_V44.length!==V44_APPROVED_SCORED_IDS.size || Q_ALL.length!==2281+FIRST_V44.length || new Set(Q_ALL.map(q=>q.k)).size!==Q_ALL.length ||
     FIRST_V42.some(q=>!V42_PILOT_SCORED_IDS.has(q.k)||q.a.length!==1||q.a[0]!==3||q.sourceReviewStatus!=="V42_FULL_IMAGE_FIVE_OPTIONS_OFFICIAL_KEY_AND_THEORY_CROSSCHECKED") ||
     FIRST_V44.some(q=>!V44_APPROVED_SCORED_IDS.has(q.k)||q.o?.length!==5||!q.a?.length||q.sourceReviewStatus!=="V44_VERIFIED_FULL_ORIGINAL_OFFICIAL_FINAL_KEY_AND_EXPLANATION"))
   throw Error("V42_PILOT_SOURCE_KEY_OR_BASEBANK_GUARD_FAILED");
-const BY = Object.fromEntries(Q.map(q=>[q.k,q]));
+const BY = Object.fromEntries(Q_ALL.map(q=>[q.k,q]));
 const YEARS=[...new Set(Q.map(q=>q.y))].sort((a,b)=>b-a);
 const FIRST_GAPS_RAW=window.NOMUSA_FIRST_V33_COVERAGE;
 const FIRST_GAPS={...FIRST_GAPS_RAW,
