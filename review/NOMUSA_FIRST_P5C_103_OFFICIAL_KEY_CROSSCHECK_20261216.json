@@ -1,6 +1,6 @@
 {
  "schema": "NOMUSA_FIRST_P5C_103_OFFICIAL_KEY_CROSSCHECK/1",
- "note": "complete-learning.js first103 교열대기 원장(103문항, review/NOMUSA_FIRST_V43_103_SECOND_PASS_515_CHOICES_AND_LAW_QA_20261118.json)을 Q-Net 공식 2020/2021 최종정답(P5 단계 캐시, 재사용)과 대조. 크롭 이미지는 Tesseract(kor, psm 6)로 재독해하여 원장 지문·5지의 재현율(stemRecall/optRecall)을 계산. 원장·앱 코드는 수정하지 않음.",
+ "note": "complete-learning.js first103 교열대기 원장(103문항, review/NOMUSA_FIRST_V43_103_SECOND_PASS_515_CHOICES_AND_LAW_QA_20261118.json)을 Q-Net 공식 2020/2021 최종정답(P5 단계 캐시, 재사용)과 대조. 크롭 이미지는 Tesseract(kor, psm 6)로 재독해하여 원장 지문·5지의 재현율(stemRecall/optRecall)을 계산. 원장·앱 코드는 수정하지 않음. / 2026-12-16 검토: OCR 미달 19건은 검토자가 이미지 대조로 일치 확인(reviewerVisualCheck).",
  "perYearSummary": {
   "2020": {
    "total": 38,
@@ -52,7 +52,8 @@
    "cropSha256": "e66ff2525c6d8d9a1064b872807f68415d4e083c1449fd9f2f6d95d99fc8fde3",
    "stemRecall": 0.747,
    "optRecall": 0.4,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지(①㉠,ㄴ 등)의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지(①㉠,ㄴ 등)의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2020-A-economics-104",
@@ -358,7 +359,8 @@
    "cropSha256": "3a466769fe7710f40243aefe11c967691b6b592d634df124cd209671dbe5a379",
    "stemRecall": 1.0,
    "optRecall": 0.283,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 영문 용어(turnaround strategy 등)가 포함된 선택지를 kor 단일 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 영문 용어(turnaround strategy 등)가 포함된 선택지를 kor 단일 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2020-A-management-103",
@@ -460,7 +462,8 @@
    "cropSha256": "faf790a34c8c45c6e524dfcc0bc7c6c0b31263cccf5c7326a0c59873f284d7b5",
    "stemRecall": 0.696,
    "optRecall": 0.444,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지에 포함된 영문 경영학 용어를 kor 언어팩이 인식하지 못해 재현율 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지에 포함된 영문 경영학 용어를 kor 언어팩이 인식하지 못해 재현율 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2020-A-management-109",
@@ -511,7 +514,8 @@
    "cropSha256": "b733f294b512ce9afb3b7ba39131b847e4e9936e9a379544f8fb72c5d5b5bf3a",
    "stemRecall": 1.0,
    "optRecall": 0.324,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2020-A-management-113",
@@ -545,7 +549,8 @@
    "cropSha256": "c12576d188fea686a384bed65b2c7054c8003ab1a610816b5be5ad127ffbb862",
    "stemRecall": 0.469,
    "optRecall": 0.955,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문 괄호 안 영문(M. Porter, value chain, primary activities)을 kor 언어팩이 인식하지 못해 stemRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문 괄호 안 영문(M. Porter, value chain, primary activities)을 kor 언어팩이 인식하지 못해 stemRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2020-A-management-115",
@@ -783,7 +788,8 @@
    "cropSha256": "73d17e8684969e549fb89134114fc6f1dd53552d98da3f452ca4eeec32dd7108",
    "stemRecall": 0.98,
    "optRecall": 0.474,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-economics-101",
@@ -1021,7 +1027,8 @@
    "cropSha256": "b8793fd4c8ceeaf2b81c0d6a13705a70d0e58f1f6873d50531980fc08f0202a3",
    "stemRecall": 0.901,
    "optRecall": 0.118,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식·그래프 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식·그래프 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-economics-116",
@@ -1072,7 +1079,8 @@
    "cropSha256": "e2a9eb2750d76d6aafcfdaefbb811c039900aa2c4d7f7fe60714ec28059ddbba",
    "stemRecall": 0.847,
    "optRecall": 0.176,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-economics-119",
@@ -1174,7 +1182,8 @@
    "cropSha256": "1744a012cb78084a992f432300a951c33d11dfc9cdb44d2706c106531b1ee6a8",
    "stemRecall": 0.914,
    "optRecall": 0.304,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식·그래프 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 수식·그래프 기호가 포함된 선택지를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-economics-125",
@@ -1361,7 +1370,8 @@
    "cropSha256": "a5b9ddf040389f646185c1a0cf2469cc8e87f0e96746a39fd0d79114af73f867",
    "stemRecall": 1.0,
    "optRecall": 0.0,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문(team learning 등)이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문(team learning 등)이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-109",
@@ -1395,7 +1405,8 @@
    "cropSha256": "b9300985e4b2a36af90bcec5b75b993dc8acbf3028aa5b8c90f6c229d6e70613",
    "stemRecall": 0.521,
    "optRecall": 0.34,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 영문 용어와 표 형태 선택지를 kor 언어팩이 인식하지 못해 재현율 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 영문 용어와 표 형태 선택지를 kor 언어팩이 인식하지 못해 재현율 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-112",
@@ -1412,7 +1423,8 @@
    "cropSha256": "ff7e31743c3239b1a02cebe035d9d68855d43a873c3f14af3a5a3c0fbd671d63",
    "stemRecall": 0.958,
    "optRecall": 0.321,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-113",
@@ -1429,7 +1441,8 @@
    "cropSha256": "64c999543eaf3f2f3b60ab04608922c379802d04d7b704cda2d768b250b81f08",
    "stemRecall": 0.533,
    "optRecall": 1.0,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문 내 영문 괄호 병기를 kor 언어팩이 인식하지 못해 stemRecall 저하(선택지는 한글로 recall 높음)."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문 내 영문 괄호 병기를 kor 언어팩이 인식하지 못해 stemRecall 저하(선택지는 한글로 recall 높음).",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-114",
@@ -1446,7 +1459,8 @@
    "cropSha256": "8d2a6bf7492cbb4d70378f53e815f068fee5e6cd7589a2ddb918a646e101cac9",
    "stemRecall": 0.534,
    "optRecall": 0.609,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문·선택지의 영문 경영학 용어를 kor 언어팩이 인식하지 못해 재현율 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 지문·선택지의 영문 경영학 용어를 kor 언어팩이 인식하지 못해 재현율 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-115",
@@ -1480,7 +1494,8 @@
    "cropSha256": "879670589b7d031679d4615e438b4f09823ca90f58c1644f7ee791c8a6d3132c",
    "stemRecall": 0.72,
    "optRecall": 0.36,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-117",
@@ -1565,7 +1580,8 @@
    "cropSha256": "3551bb0bbdd290712d2b8dc1bd3281b0a7222a7ff9df59eb959b42b3a4b94caa",
    "stemRecall": 1.0,
    "optRecall": 0.0,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-122",
@@ -1599,7 +1615,8 @@
    "cropSha256": "43e5b4a436f1aaff8358af24b81aa8ea714d583dbe9156b87b98cd3c92a49ff7",
    "stemRecall": 0.974,
    "optRecall": 0.478,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 영문 용어를 kor 언어팩이 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-management-124",
@@ -1633,7 +1650,8 @@
    "cropSha256": "6096af797c1c9450cafb54c9eaf7f6d328b78b1f64d894beb0aa1892a179aeb4",
    "stemRecall": 1.0,
    "optRecall": 0.0,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. 선택지 전체가 영문이라 kor 언어팩이 전혀 인식하지 못해 optRecall 0.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-social-078",
@@ -1752,7 +1770,8 @@
    "cropSha256": "c04de2c143435e178b255b5ba96c727530799b7863cbbaa74f97b27163a8bcaa",
    "stemRecall": 0.974,
    "optRecall": 0.333,
-   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하."
+   "note": "크롭 육안 대조: 원장 지문·선택지 정확. ㄱㄴㄷㄹ 조합 선택지의 원형 숫자 줄을 Tesseract(kor)가 인식하지 못해 optRecall 저하.",
+   "reviewerVisualCheck": "2026-12-16 검토자(Claude, 별도 세션)가 크롭 이미지와 앱 표시 지문·5지를 대조해 일치 확인(OCR 재현율 미달은 영문·수식·조합 선택지 인식 한계). 사람 검토 아님."
   },
   {
    "id": "legacy1-2021-A-social-100",

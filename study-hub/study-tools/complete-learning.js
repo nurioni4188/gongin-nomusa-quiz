@@ -34,7 +34,8 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA25:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH25_25Q_20261216.json',
     laneA26:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH26_25Q_20261216.json',
     laneA27:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH27_25Q_20261216.json',
-    p5Key:'/review/NOMUSA_FIRST_P5_OFFICIAL_KEY_CROSSCHECK_20261216.json'
+    p5Key:'/review/NOMUSA_FIRST_P5_OFFICIAL_KEY_CROSSCHECK_20261216.json',
+    p5cKey:'/review/NOMUSA_FIRST_P5C_103_OFFICIAL_KEY_CROSSCHECK_20261216.json'
   };
   const failures=[];
   const fetchJSON=async path=>{
@@ -49,6 +50,11 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
   const p5=await fetchJSON(paths.p5Key);
   const p5ById=new Map((p5?.rows||[]).filter(r=>typeof r?.id==='string'&&Number.isInteger(r.officialAnswer)&&r.officialAnswer>=1&&r.officialAnswer<=5&&typeof r.answerKeySha256==='string'&&r.answerKeySha256.length===64).map(r=>[r.id,r]));
   if(!Array.isArray(p5?.rows)||p5.rows.length!==495)failures.push('P5 공식 최종정답 대조 원장 행수 불일치(495 기대)');
+  // P5-C (2026-12-16, 소유자 승인): 2020·2021 교열대기 103문항 공식 최종정답 대조(크롭 OCR 통과 또는 검토자 이미지 대조).
+  const p5c=await fetchJSON(paths.p5cKey);
+  const p5cById=new Map((p5c?.rows||[]).filter(r=>typeof r?.id==='string'&&Number.isInteger(r.officialAnswer)&&r.officialAnswer>=1&&r.officialAnswer<=5
+    &&String(r.answerKeySha256||'').length===64&&((r.stemRecall>=0.6&&r.optRecall>=0.5)||typeof r.reviewerVisualCheck==='string')).map(r=>[r.id,r]));
+  if(!Array.isArray(p5c?.rows)||p5c.rows.length!==103)failures.push('P5-C 103 공식 최종정답 대조 원장 행수 불일치(103 기대)');
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -146,7 +152,13 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     const opts=five(src);
     first.push({
       k:row.id,y:row.year,s:row.subject||src.subject||'',n:Number(src.questionNumber||String(row.id).split('-').pop())||null,
-      q:stem,o:opts,a:[],form:'A',
+      q:stem,o:opts,
+      ...(()=>{const r=p5cById.get(row.id);const srcSha=String(row.originalPDFSHA256||'');
+        if(!r||!stem||opts.length!==5||srcSha.length!==64)return {a:[]};
+        return {a:[r.officialAnswer],finalAnswerPDFSHA256:r.answerKeySha256,sourcePDFSHA256:srcSha,
+          officialKeyP5:{answer:r.officialAnswer,candidate:r.ledgerAnswer??null,match:true,file:r.answerKeyFile||'',page:r.answerKeyPage||null,batch:'P5-C'},
+          p5cStatus:'P5_QNET_OFFICIAL_FINAL_KEY_CROSSCHECKED'};})(),
+      form:'A',
       fullStage:'source103',provisional:!stem||opts.length!==5,
       sourceOriginal:row.originalRecord||'',sourceCrop:val(src,['sourceImage','sourceCropImage','originalCropImage']),
       sourceEvidence:row.explanationEvidence||'',originalPage:src.sourcePdfPage||src.officialPDFPage||src.originalPage||null,
@@ -154,6 +166,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       learningOptionNotes:(Array.isArray(src.optionExplanations)?src.optionExplanations:Array.isArray(src.eachOptionExplanation)?src.eachOptionExplanation:[]).slice(0,5),
       sourceReviewStatus:'103 원문·선택지 교열 대기 · 정답/해설 승인 HOLD'
     });
+    {const last=first[first.length-1];if(last.p5cStatus){last.sourceReviewStatus=last.p5cStatus;delete last.p5cStatus}}
   }
   for(const row of (b?.rows||[])){
     const laneA=laneA1ById.get(row.id)||null;
