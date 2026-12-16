@@ -1,0 +1,55 @@
+name: NOMUSA 적용 체인 게이트 (V2~V15 재발 방지)
+
+# 2026-12-16 장애 재발 방지: 상태 플래그 하나로 V2~V15가 연쇄 중단돼도 어떤 검사도 잡지 못했음.
+# 모든 PR과 운영 소스 브랜치 push에서 실제 Chromium으로 확인한다.
+on:
+  pull_request:
+    paths:
+      - 'second/**'
+      - 'study-hub/**'
+      - 'rc27_essay_catalog.js'
+      - 'data.js'
+      - 'explanations-*.js'
+      - 'source-corrections-*.js'
+      - 'review/NOMUSA_APPLY_CHAIN_BASELINE.json'
+      - 'scripts/nomusa-apply-chain-gate.py'
+      - '.github/workflows/nomusa-apply-chain-gate.yml'
+  push:
+    branches:
+      - feature/nomusa-prd-v80
+      - 'review/**'
+    paths:
+      - 'second/**'
+      - 'study-hub/**'
+      - 'rc27_essay_catalog.js'
+      - 'data.js'
+      - 'review/NOMUSA_APPLY_CHAIN_BASELINE.json'
+      - 'scripts/nomusa-apply-chain-gate.py'
+      - '.github/workflows/nomusa-apply-chain-gate.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nomusa-apply-chain-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  chromium:
+    runs-on: ubuntu-24.04   # ubuntu-latest(26.04)에서는 Playwright 1.56 설치 실패
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 브라우저 테스트 도구 설치
+        run: |
+          python -m pip install --disable-pip-version-check playwright==1.56.0
+          python -m playwright install chromium --with-deps
+      - name: PC 1440 · 모바일 390/360 적용 체인 검사
+        run: python scripts/nomusa-apply-chain-gate.py .
