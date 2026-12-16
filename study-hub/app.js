@@ -197,7 +197,7 @@
         <nav class="nav" aria-label="주 메뉴">${navigation('nav')}</nav>
         <div class="sidebar-bottom">
           <div class="protect">${icon('shield')}<div><b>Preview 전용</b><br>이 브라우저에 학습 기록 저장</div></div>
-          ${locked() || S.qa ? '' : link(sourcePath('index.html'), '1차 전체 문제풀이 · RC35')}
+          ${locked() || S.qa ? '' : link('study-tools/', '1차 전체 문제풀이 · 집중학습')}
           ${locked() || S.qa ? '' : link('quality-console/', '문항 품질관리 · 1·2차')}
           ${locked() || S.qa ? '' : link('study-tools/', '전체 기출 학습 · 원문대조 HOLD 포함')}
         </div>
@@ -325,7 +325,7 @@
         </div>
         ${!essay && !locked() && !S.qa ? link(sourcePath('index.html'), '기존 RC35') : ''}
       </div>
-      ${!essay ? `<div class="notice gray"><div><b>1차 확장 문제은행 안내</b><p>현재 허브 내부 선택지는 2022~2026년 기존 ${firstRows.length.toLocaleString('ko-KR')}문항입니다. 2008~2026년 수록 ${firstCoverageTotal.toLocaleString('ko-KR')}문항은 <a href="${esc(sourcePath('index.html'))}">1차 전체 문제풀이 화면</a>에서 연도·과목을 선택하세요. 미편입 문항과 정답 검증 HOLD는 별도로 유지되며, 수록 후보를 공식 채점 승인으로 간주하지 않습니다.</p></div></div>` : ''}
+      ${!essay ? `<div class="notice gray"><div><b>1차 확장 문제은행 안내</b><p>현재 허브 내부 선택지는 2022~2026년 기존 ${firstRows.length.toLocaleString('ko-KR')}문항입니다. 2012~2026년 전 연도 문제풀이와 채점(Q-Net 공식 최종정답 또는 학원 정답표 대조)은 <a href="study-tools/">집중학습 화면</a>에서 이용하세요. 2008~2011년과 경제학원론은 소유자 설정으로 숨겼으며, 미확인 문항과 정답 검증 HOLD는 별도로 유지됩니다.</p></div></div>` : ''}
       <details class="study-filters" id="study-filters" ${filterOpen ? 'open' : ''}>
         <summary>연도·과목·회차 필터 <span>${rows.length.toLocaleString('ko-KR')}개</span></summary>
         <label class="search-field">${icon('search')}<input id="search" type="search" aria-label="문항 검색" placeholder="문제 · 논점 · ID 검색" value="${esc(filters.query)}"></label>

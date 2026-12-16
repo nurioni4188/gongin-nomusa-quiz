@@ -515,6 +515,14 @@ nav.tabs .n27-essay-entry:focus-visible{outline:3px solid var(--warn);outline-of
 @media(max-width:640px){.n108-explanation{padding:13px 12px}.n108-explanation .n108-choice{padding:8px}.n108-explanation h3{font-size:16px}}
 .source-layout{overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}.source-layout p{margin:.3em 0}.source-layout table{width:auto;min-width:0;border-collapse:collapse;white-space:normal}.source-layout th,.source-layout td{border:1px solid var(--line);padding:6px}
 .course-many{overflow-x:auto!important}.course-many>.grid{min-width:calc(65px + var(--year-count)*44px)}.source-layout pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:0}.source-layout img{display:block;max-width:100%;height:auto}
+.hero-cta-wrap{margin-top:16px}
+.hero-cta{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:48px;padding:12px 22px;border-radius:12px;background:var(--ok);color:#fff;font-size:15px;font-weight:800;line-height:1.35;text-align:center;text-decoration:none;transition:background .16s ease}
+.hero-cta:hover{background:#1c5d45}
+.hero-cta:focus-visible{outline:3px solid #6d9b86;outline-offset:3px}
+:root[data-theme="dark"] .hero-cta{background:var(--ok);color:#0f241c}
+:root[data-theme="dark"] .hero-cta:hover{background:#8ad3a0}
+.hero-cta-note{margin:8px 0 0;font-size:13px;line-height:1.6;color:#526873}
+:root[data-theme="dark"] .hero-cta-note{color:#d2e1dc}
 </style>
 </head>
 <body>
@@ -710,6 +718,10 @@ function vHome(){
       <div class="hero-eyebrow"><span class="live-dot"></span> WARM LIGHT STUDY <span class="hero-version">RC35</span></div>
       <h1>차분하게 한 문제씩,<br><em>합격에 가까워지기.</em></h1>
       <p class="sub">공인노무사 1차 기출 · <strong>${tot.toLocaleString()}문항</strong></p>
+      <div class="hero-cta-wrap">
+        <a class="hero-cta" href="study-hub/study-tools/">1차 문제풀이 시작 (전 연도·채점 가능)</a>
+        <p class="hero-cta-note">이 화면의 문제풀이는 2022~2026년 위주입니다. 2012~2021년 채점은 집중학습에서 됩니다.</p>
+      </div>
       <div class="hero-points"><span>✓ 연습·실전</span><span>✓ 자동 저장</span><span>✓ 오답 복습</span></div>
     </div>
     <div class="hero-side" aria-label="전체 학습 진행률 ${Math.round(done/tot*100)}퍼센트">
