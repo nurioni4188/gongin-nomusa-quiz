@@ -14,9 +14,10 @@ Codex, ChatGPT, Claude 등 이 저장소를 여는 모든 AI 에이전트는 작
 - 운영 배포 절차는 7장을 따른다.
 
 ## 1. 작업 범위
-- (2026-11-17 기준, 0장으로 대체) 작업 브랜치: `review/nomusa-auto-v1-20year-gate-20261115` (기존 Draft PR #3). 새 PR은 꼭 필요할 때만.
-- **변경 금지:** `main`, Production, 기존 Vercel Preview(`gongin-nomusa-rc27-preview`), RC27/RC35, 문제 ID, 수험생 저장키, `source_pdf/`의 공식 원본 파일.
-- **금지 행위:** 배포, Draft PR 병합, 신규 Vercel 프로젝트·DB·서버, AI 자동채점, 이메일 자동 발송.
+- 작업 브랜치·PR·배포 방식은 0장을 따른다. (옛 `review/nomusa-auto-v1-20year-gate-20261115`·Draft PR #3은 2026-12-16 정리 완료)
+- **변경 금지:** `main`(Vercel `gongin-nomusa-quiz` 공개 주소와 Git 연결 — 운영 소스로 쓰지 말 것), 기존 운영 배포, RC27/RC35, 문제 ID, 수험생 저장키, `source_pdf/`의 공식 원본 파일.
+- **소유자 승인 없이 금지:** PR 병합, 운영 반영(별칭 재지정), 브랜치·태그 삭제, 저장소 설정 변경, 신규 Vercel 프로젝트·DB·서버, AI 자동채점, 이메일 자동 발송.
+- 승인 없이 가능: 검토 브랜치 생성·커밋, Draft PR, 보호 Preview 배포(0장·7장 절차).
 - 변경 허용: 검토 브랜치의 검증 스크립트, 근거 자료, CI, 심사 패킷, 보고서, 스킬.
 
 ## 2. 먼저 읽을 파일 (순서대로)
@@ -84,6 +85,12 @@ python scripts/nomusa-v23-validation-ledger.py .
 | 2026-12-16 11:41 | `gongin-nomusa-rc27-preview-o3u1v26v3` | e1f60a3 (PR #7) | V31 학술형 50점 8건 다듬기, 오류 0건 |
 | 2026-12-16 11:51 | `gongin-nomusa-rc27-preview-ce4td01ld` | 4e2085b (PR #8) | 1차 686건 중 25문항 전사(채점 잠금 유지), 오류 0건 |
 | 2026-12-16 11:57 | `gongin-nomusa-rc27-preview-gyhvg4j38` | e56be4c (PR #9) | 시험일 법령 확인·민법 67번 후보 정정, 오류 0건 |
+
+### 브랜치·태그 현황 (2026-12-16 정리 후)
+- 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
+- 정리안: `review/NOMUSA_BRANCH_CLEANUP_PROPOSAL_20261216.md`. 병합 완료·내용 포함 브랜치는 삭제, 고유 커밋이 있던 브랜치는 `archive/*-20261216` 태그 6개로 보존 후 삭제(rc36·rc29·rc28·preview/nomusa-auto·preview/nomusa-sites-v4·preview/nomusa-v1107). 필요 시 태그에서 브랜치 재생성.
+- 미결정: `archive/rc36-preview-law-ai-20261216`의 법령 API(`api/law.js` 등, 서버 함수·AI 해설 포함) 도입 여부.
+- 이 작업 환경(Claude 클라우드)의 GitHub 연결은 브랜치 삭제, 태그 푸시, 저장소 설정 변경이 차단됨(브랜치 생성·커밋 푸시, PR 생성·병합·닫기는 가능) → 소유자 PC(Antigravity 또는 명령 프롬프트)에서 실행.
 
 ### 2026-12-16 장애 기록 (재발 방지 근거)
 - 원인 커밋 `6dc7994`: 2007~2011 법률 50점 6건을 `EXPLANATION_DRAFT`(`sourceOnly:false`)로 변경 → `second/legacy-181-answer-drafts-v1110.js`가 `sourceOnly` 행만 수집하여 181→175건 → canonical 6건 표시 불가 → `nomusa-thin-answer-apply-v2.js` 예외 → V3~V15 기준값 불일치로 연쇄 중단.
