@@ -1,0 +1,103 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2021-A-civil-051",
+      "page": 19,
+      "file": "legacy1-2021-A-civil-051.jpg",
+      "sha256": "5bab1e668ba8e4decf099019aaca2d05b6ca15b6ba1b1ac406128f70be7360e1",
+      "bytes": 80737,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-053",
+      "page": 19,
+      "file": "legacy1-2021-A-civil-053.jpg",
+      "sha256": "c635b0f94115ad404503ad8884f587a522100f98052a438670f29bb00fb856b4",
+      "bytes": 53015,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-061",
+      "page": 22,
+      "file": "legacy1-2021-A-civil-061.jpg",
+      "sha256": "bb53bb10e7222201152f3f948887f77affa137727778d8f1aee7f122b8352d19",
+      "bytes": 60202,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-062",
+      "page": 22,
+      "file": "legacy1-2021-A-civil-062.jpg",
+      "sha256": "91ff02b30130a81a5863f2616fd4a3966295f79d964f075abb1ced14710c00aa",
+      "bytes": 79018,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-063",
+      "page": 22,
+      "file": "legacy1-2021-A-civil-063.jpg",
+      "sha256": "f47e6bc3a8bba2f74dec1d80f1911ddfa2a2b710d20b5cd6a9830aba6d1be559",
+      "bytes": 84299,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-064",
+      "page": 23,
+      "file": "legacy1-2021-A-civil-064.jpg",
+      "sha256": "67363ad2f5c9b0eae1d926ba63120163c9f284161d0142789cd365032a642c21",
+      "bytes": 92452,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-065",
+      "page": 23,
+      "file": "legacy1-2021-A-civil-065.jpg",
+      "sha256": "a08e0c98109e82e910451da4f7aa1bb7aa9f864558b8b752519dd78447b44764",
+      "bytes": 87578,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-066",
+      "page": 23,
+      "file": "legacy1-2021-A-civil-066.jpg",
+      "sha256": "b658e1f70f032d0ab06f1f8c27eeb91b5f893a1b25dc4f4c40097ea7456b9c3c",
+      "bytes": 63394,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-068",
+      "page": 24,
+      "file": "legacy1-2021-A-civil-068.jpg",
+      "sha256": "8550d18c38ae1195b74205233550f5b17902e298ce1ae58e5d2e4ac13d326bf1",
+      "bytes": 82280,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-070",
+      "page": 25,
+      "file": "legacy1-2021-A-civil-070.jpg",
+      "sha256": "d51d2603fb5eab9307856332b76a384c7593cc830dc992a161b40ae4a8517a0f",
+      "bytes": 97782,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-civil-071",
+      "page": 25,
+      "file": "legacy1-2021-A-civil-071.jpg",
+      "sha256": "52d93dacbda999f444e57b90d2e8aba149819c01ed88c301e3df2c7e974495f0",
+      "bytes": 106208,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    }
+  ]
+}
