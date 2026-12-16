@@ -1,0 +1,124 @@
+{
+  "sourcePDFSHA256": "87e3913d8a6fe5a7973356d8e3063a8165ca36327874562268fc8b3e1b61c23d",
+  "crops": [
+    {
+      "id": "legacy1-2020-A-civil-051",
+      "page": 18,
+      "file": "legacy1-2020-A-civil-051.jpg",
+      "sha256": "fe341b2a715d0741ac8fcecda47a183204e386b6c26a0f26fd1091ccc9835241",
+      "bytes": 123851
+    },
+    {
+      "id": "legacy1-2020-A-civil-053",
+      "page": 18,
+      "file": "legacy1-2020-A-civil-053.jpg",
+      "sha256": "def3d1e497d419b707883ebcbcb90c04ebce1951d4780af0516e50b563226bde",
+      "bytes": 60631
+    },
+    {
+      "id": "legacy1-2020-A-civil-054",
+      "page": 19,
+      "file": "legacy1-2020-A-civil-054.jpg",
+      "sha256": "d1d3e8101e1a605ec1daf7c7894acc6f1715494b68b87541139dc187fd28b5f7",
+      "bytes": 59854
+    },
+    {
+      "id": "legacy1-2020-A-civil-056",
+      "page": 19,
+      "file": "legacy1-2020-A-civil-056.jpg",
+      "sha256": "63f6ef5b7c478dd67e6dbcd553e89d72d80a88ab6a21d0b8c0ff167e72624f5a",
+      "bytes": 112232
+    },
+    {
+      "id": "legacy1-2020-A-civil-058",
+      "page": 20,
+      "file": "legacy1-2020-A-civil-058.jpg",
+      "sha256": "b7b01e876e31ade3466c49a93114487b854047dc440250bf187733e6c302973e",
+      "bytes": 86233
+    },
+    {
+      "id": "legacy1-2020-A-civil-061",
+      "page": 21,
+      "file": "legacy1-2020-A-civil-061.jpg",
+      "sha256": "e234c6489c0b473c18c270c3c8ad545fdfad74481efdc854d25e373c4e1c34ce",
+      "bytes": 94692
+    },
+    {
+      "id": "legacy1-2020-A-civil-062",
+      "page": 21,
+      "file": "legacy1-2020-A-civil-062.jpg",
+      "sha256": "9882cc90531390126fcd869f706d7d0402cfebbfe35fa9e4133d659d5bf1ee55",
+      "bytes": 103818
+    },
+    {
+      "id": "legacy1-2020-A-civil-063",
+      "page": 21,
+      "file": "legacy1-2020-A-civil-063.jpg",
+      "sha256": "d3a3a9414acfe38779b024dba5e5b204e165164e313269d49a3d14d07138447d",
+      "bytes": 65343
+    },
+    {
+      "id": "legacy1-2020-A-civil-064",
+      "page": 22,
+      "file": "legacy1-2020-A-civil-064.jpg",
+      "sha256": "4b48641a79faf05d373b98ef7a9d6a1f0ca74225f01839e786e2a968275c21cf",
+      "bytes": 58707
+    },
+    {
+      "id": "legacy1-2020-A-civil-067",
+      "page": 23,
+      "file": "legacy1-2020-A-civil-067.jpg",
+      "sha256": "ec75e906722e101a51974d10d583d5a63263edb13cdb9bc750c5300465cedb11",
+      "bytes": 76422
+    },
+    {
+      "id": "legacy1-2020-A-civil-068",
+      "page": 23,
+      "file": "legacy1-2020-A-civil-068.jpg",
+      "sha256": "2346786d698227841159b638cd8a709239348bf8b78e39dafb29ccd5c7bd2206",
+      "bytes": 104361
+    },
+    {
+      "id": "legacy1-2020-A-civil-070",
+      "page": 24,
+      "file": "legacy1-2020-A-civil-070.jpg",
+      "sha256": "27490d5c2cc5c7d69ea311558e4e83bd12d87982332ac7f6d4ecb7f504c972c5",
+      "bytes": 104035
+    },
+    {
+      "id": "legacy1-2020-A-civil-071",
+      "page": 24,
+      "file": "legacy1-2020-A-civil-071.jpg",
+      "sha256": "a431306c528557332489854e77dfdeb256f815841cb312b95b9f9c99aace1da4",
+      "bytes": 76193
+    },
+    {
+      "id": "legacy1-2020-A-civil-072",
+      "page": 24,
+      "file": "legacy1-2020-A-civil-072.jpg",
+      "sha256": "a8bb5105a131412e7848b79773c1324ee0ab7f2c1aba78b74de2b0b110ec13b1",
+      "bytes": 86892
+    },
+    {
+      "id": "legacy1-2020-A-civil-073",
+      "page": 25,
+      "file": "legacy1-2020-A-civil-073.jpg",
+      "sha256": "9b4ccce037de72ad2c9e21a5aa1cf83249f7bb2e0fa23860be859067f596d444",
+      "bytes": 73390
+    },
+    {
+      "id": "legacy1-2020-A-civil-074",
+      "page": 25,
+      "file": "legacy1-2020-A-civil-074.jpg",
+      "sha256": "2065d3be7f0af7f86a2d50426b1d865fc94e5960ba1a3bbb230f1ba9d5601e54",
+      "bytes": 93091
+    },
+    {
+      "id": "legacy1-2020-A-civil-075",
+      "page": 25,
+      "file": "legacy1-2020-A-civil-075.jpg",
+      "sha256": "2856ec2a8b40590f35600099c9e7d4368e0cf9fea4100f767b6ff4cbaf73391f",
+      "bytes": 94288
+    }
+  ]
+}
