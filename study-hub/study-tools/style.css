@@ -25,3 +25,17 @@
 .source-proof{background:#f1f6f2;border:1px solid #bfd6c5;border-radius:9px;padding:11px 13px;margin:11px 0;font-size:12px;line-height:1.65;color:#2b6549;overflow-wrap:anywhere}.source-proof strong{font-size:12px}.source-proof p{font-size:11px;color:#6c7d6f;margin:6px 0 0}.source-proof+.hold{margin-top:9px}@media(max-width:700px){.source-proof{padding:9px 10px}}
 
 .source-page-hint{margin:8px 0 12px;padding:10px 13px;border-radius:9px;border:1px dashed #d8c99e;background:#fff9eb;display:flex;gap:7px;flex-wrap:wrap;align-items:baseline}.source-page-hint strong{font-size:12px;color:#6d5929}.source-page-hint span{font-size:11px;color:#776e57}@media(max-width:700px){.source-page-hint{padding:9px 10px;display:block}.source-page-hint strong{display:block;margin-bottom:5px}}
+/* 2026-12-17 모바일 편의: 문제를 첫 화면에, [이전·정답·다음]을 하단 고정 */
+@media(max-width:700px){
+ .intro,.safety,#sourceCoverage,.section-title p{display:none!important}
+ .mast-inner{padding:8px 12px}.mast .quiet{display:none}.mast nav a{display:inline-flex;align-items:center;min-height:44px}
+ .switch{margin:8px 0}.section-title{margin:4px 0 6px}.section-title h2{font-size:17px;margin:0}
+ .toolbar{padding:8px 10px;gap:6px}.toolbar>label{font-size:12px}.toolbar select,.toolbar input[type=search]{min-height:40px}
+ .study-status{margin:4px 0}
+ #focusPanel .commandbar{position:fixed;left:0;right:0;bottom:0;z-index:50;margin:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid #dfe5de;box-shadow:0 -4px 14px rgba(0,0,0,.06);display:flex;gap:8px}
+ #focusPanel .commandbar button{flex:1 1 0;min-height:48px;font-size:14px;padding:8px 6px}
+ #focusPanel .commandbar #reveal{flex:1.4 1 0}
+ main{padding-bottom:96px}
+}
+@media(max-width:700px) and (prefers-color-scheme:dark){#focusPanel .commandbar{background:rgba(24,28,26,.97);border-top-color:#333}}
+@media print{#focusPanel .commandbar{position:static}}
