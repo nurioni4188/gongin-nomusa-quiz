@@ -90,7 +90,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 - 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
 - 정리안: `review/NOMUSA_BRANCH_CLEANUP_PROPOSAL_20261216.md`. 병합 완료·내용 포함 브랜치는 삭제, 고유 커밋이 있던 브랜치는 `archive/*-20261216` 태그 6개로 보존 후 삭제(rc36·rc29·rc28·preview/nomusa-auto·preview/nomusa-sites-v4·preview/nomusa-v1107). 필요 시 태그에서 브랜치 재생성.
 - 미결정: `archive/rc36-preview-law-ai-20261216`의 법령 API(`api/law.js` 등, 서버 함수·AI 해설 포함) 도입 여부.
-- 이 작업 환경(Claude 클라우드)의 GitHub 연결은 브랜치·태그 삭제/생성 푸시와 저장소 설정 변경이 차단됨 → 소유자 PC(Antigravity 또는 명령 프롬프트)에서 실행.
+- 이 작업 환경(Claude 클라우드)의 GitHub 연결은 브랜치 삭제, 태그 푸시, 저장소 설정 변경이 차단됨(브랜치 생성·커밋 푸시, PR 생성·병합·닫기는 가능) → 소유자 PC(Antigravity 또는 명령 프롬프트)에서 실행.
 
 ### 2026-12-16 장애 기록 (재발 방지 근거)
 - 원인 커밋 `6dc7994`: 2007~2011 법률 50점 6건을 `EXPLANATION_DRAFT`(`sourceOnly:false`)로 변경 → `second/legacy-181-answer-drafts-v1110.js`가 `sourceOnly` 행만 수집하여 181→175건 → canonical 6건 표시 불가 → `nomusa-thin-answer-apply-v2.js` 예외 → V3~V15 기준값 불일치로 연쇄 중단.
