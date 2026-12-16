@@ -1,0 +1,112 @@
+{
+  "crops": [
+    {
+      "id": "legacy1-2021-A-labor2-031",
+      "page": 11,
+      "file": "legacy1-2021-A-labor2-031.jpg",
+      "sha256": "8585c19d23d0215b33f1a0781fcc5205357b268d01a9dead0d91873d56ad9c8f",
+      "bytes": 76503,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-034",
+      "page": 13,
+      "file": "legacy1-2021-A-labor2-034.jpg",
+      "sha256": "97118c34cd266e23b13394ba1f4f33b14a7f56d38599b8ef02a20e21cddc4925",
+      "bytes": 116697,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-035",
+      "page": 13,
+      "file": "legacy1-2021-A-labor2-035.jpg",
+      "sha256": "860b0e09c9923e2ff994701de30a8fd40c5502cd7f39195982e40860e839be95",
+      "bytes": 92272,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-036",
+      "page": 14,
+      "file": "legacy1-2021-A-labor2-036.jpg",
+      "sha256": "c4961b791e359b2450d8213d5d65978ab8e92ed54eae119c9f385db25f8347d0",
+      "bytes": 105930,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-038",
+      "page": 14,
+      "file": "legacy1-2021-A-labor2-038.jpg",
+      "sha256": "28880bc0a6230b7f6df12ef73a893cb6c9b68e229856771f1b71b974a264f71a",
+      "bytes": 70740,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-039",
+      "page": 15,
+      "file": "legacy1-2021-A-labor2-039.jpg",
+      "sha256": "6d15b2527430442d635a9bec2d6b3e178305d262c8a9a84813be8655cc9d5d84",
+      "bytes": 105467,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-040",
+      "page": 15,
+      "file": "legacy1-2021-A-labor2-040.jpg",
+      "sha256": "227ec74ff5d230e32124a4627042a7af13588e7ddd563935afbe75f05e961371",
+      "bytes": 98115,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-041",
+      "page": 15,
+      "file": "legacy1-2021-A-labor2-041.jpg",
+      "sha256": "5e48ce125ec6aba1a325b392af5f610e9fec2aca2278d2e6f99ee3b4112de441",
+      "bytes": 75713,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-043",
+      "page": 16,
+      "file": "legacy1-2021-A-labor2-043.jpg",
+      "sha256": "291b9a69cfa0a77729be8a7181c34f31c2786d6ed15dd8c05710715b14c54991",
+      "bytes": 59139,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-044",
+      "page": 16,
+      "file": "legacy1-2021-A-labor2-044.jpg",
+      "sha256": "e29505a2480a525afc0a5054a197a6fe71c1b669afac1bf72550555de77fe507",
+      "bytes": 91179,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-046",
+      "page": 17,
+      "file": "legacy1-2021-A-labor2-046.jpg",
+      "sha256": "6b552b5d0f0e3f36feb2e61d3432ab48819903376ec5f17db34b8cf413f6caf2",
+      "bytes": 65398,
+      "sourcePDF": "2021-booklet-econ-group.pdf",
+      "sourcePDFSha256": "df53b6c7474281984a8155fea25762cbb6f175f7aeaa721236c523aac87f7531"
+    },
+    {
+      "id": "legacy1-2021-A-labor2-048",
+      "page": 18,
+      "file": "legacy1-2021-A-labor2-048.jpg",
+      "sha256": "3aab884648ec6bcc4e53dbd901acd9128fc3621d66ba29a68e6dd3c7db05ee7d",
+      "bytes": 71331,
+      "sourcePDF": "2021-booklet-mgmt-group.pdf",
+      "sourcePDFSha256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52"
+    }
+  ]
+}
