@@ -1,0 +1,2316 @@
+{
+ "schema": "NOMUSA_FIRST_P6_177_SOURCE_HOLD/1",
+ "asOfKST": "2026-12-16",
+ "scope": "1차 686건 중 Lane A 전사 509건을 뺀 177건(2013 제3자 미러만 150, 공식 원본 미확인 27 — 당초 191건 중 2017·2019 V35 크롭 14건은 배치5로 전사됨). 공식 원본이 없어 전사하지 않고 HOLD로 종결",
+ "method": "V54 원장 sourceGrade 기준 분류(추가 외부 탐색은 비용 대비 효과가 낮아 이번 범위에서 생략). 재개 조건: Q-Net 공식 A형 원본 PDF와 SHA 확보 시 PRD P2 파이프라인(크롭→OCR 게이트→전사)으로 처리",
+ "counts": {
+  "2010|NO_VERIFIED_OFFICIAL_A_PDF_HOLD": 25,
+  "2011|NO_VERIFIED_OFFICIAL_A_PDF_HOLD": 1,
+  "2012|NO_VERIFIED_OFFICIAL_A_PDF_HOLD": 1,
+  "2013|THIRD_PARTY_2013_MIRROR_ONLY_HOLD": 150
+ },
+ "total": 177,
+ "rows": [
+  {
+   "id": "legacy1-2010-A-economics-001",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 1,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-002",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 2,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-003",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 3,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-004",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 4,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-005",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 5,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-006",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 6,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-007",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 7,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-008",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 8,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-009",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 9,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-010",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 10,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-011",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 11,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-012",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 12,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-013",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 13,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-014",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 14,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-015",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 15,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-016",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 16,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-017",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 17,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-018",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 18,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-019",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 19,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-020",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 20,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-021",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 21,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-022",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 22,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-023",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 23,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-024",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 24,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2010-A-economics-025",
+   "year": 2010,
+   "subject": "경제학원론",
+   "questionNumber": 25,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2011-A-economics-014",
+   "year": 2011,
+   "subject": "경제학원론",
+   "questionNumber": 14,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2012-A-economics-119",
+   "year": 2012,
+   "subject": "경제학원론",
+   "questionNumber": 119,
+   "sourceGrade": "NO_VERIFIED_OFFICIAL_A_PDF_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 PDF 미확인 — 원본 없이 전사 불가",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-101",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 101,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-102",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 102,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-103",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 103,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-104",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 104,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-105",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 105,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-106",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 106,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-107",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 107,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-108",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 108,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-109",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 109,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-110",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 110,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-111",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 111,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-112",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 112,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-113",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 113,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-114",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 114,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-115",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 115,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-116",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 116,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-117",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 117,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-118",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 118,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-119",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 119,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-120",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 120,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-121",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 121,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-122",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 122,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-123",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 123,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-124",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 124,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-management-125",
+   "year": 2013,
+   "subject": "경영학개론",
+   "questionNumber": 125,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-101",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 101,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-102",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 102,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-103",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 103,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-104",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 104,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-105",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 105,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-106",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 106,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-107",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 107,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-108",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 108,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-109",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 109,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-110",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 110,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-111",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 111,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-112",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 112,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-113",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 113,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-114",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 114,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-115",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 115,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-116",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 116,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-117",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 117,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-118",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 118,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-119",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 119,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-120",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 120,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-121",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 121,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-122",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 122,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-123",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 123,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-124",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 124,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-economics-125",
+   "year": 2013,
+   "subject": "경제학원론",
+   "questionNumber": 125,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-001",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 1,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-002",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 2,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-003",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 3,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-004",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 4,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-005",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 5,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-006",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 6,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-007",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 7,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-008",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 8,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-009",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 9,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-010",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 10,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-011",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 11,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-012",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 12,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-013",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 13,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-014",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 14,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-015",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 15,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-016",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 16,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-017",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 17,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-018",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 18,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-019",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 19,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-020",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 20,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-021",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 21,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-022",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 22,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-023",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 23,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-024",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 24,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor1-025",
+   "year": 2013,
+   "subject": "노동법Ⅰ",
+   "questionNumber": 25,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-026",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 26,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-027",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 27,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-028",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 28,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-029",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 29,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-030",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 30,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-031",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 31,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-032",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 32,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-033",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 33,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-034",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 34,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-035",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 35,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-036",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 36,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-037",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 37,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-038",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 38,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-039",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 39,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-040",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 40,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-041",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 41,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-042",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 42,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-043",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 43,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-044",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 44,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-045",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 45,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-046",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 46,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-047",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 47,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-048",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 48,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-049",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 49,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-labor2-050",
+   "year": 2013,
+   "subject": "노동법Ⅱ",
+   "questionNumber": 50,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-051",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 51,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-052",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 52,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-053",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 53,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-054",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 54,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-055",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 55,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-056",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 56,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-057",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 57,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-058",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 58,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-059",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 59,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-060",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 60,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-061",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 61,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-062",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 62,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-063",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 63,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-064",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 64,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-065",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 65,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-066",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 66,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-067",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 67,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-068",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 68,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-069",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 69,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-070",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 70,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-071",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 71,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-072",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 72,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-073",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 73,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-074",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 74,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-civil-075",
+   "year": 2013,
+   "subject": "민법",
+   "questionNumber": 75,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-076",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 76,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-077",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 77,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-078",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 78,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-079",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 79,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-080",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 80,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-081",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 81,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-082",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 82,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-083",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 83,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-084",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 84,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-085",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 85,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-086",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 86,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-087",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 87,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-088",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 88,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-089",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 89,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-090",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 90,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-091",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 91,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-092",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 92,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-093",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 93,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    2
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-094",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 94,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-095",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 95,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    5
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-096",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 96,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-097",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 97,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    1
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-098",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 98,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-099",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 99,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    4
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  },
+  {
+   "id": "legacy1-2013-A-social-100",
+   "year": 2013,
+   "subject": "사회보험법",
+   "questionNumber": 100,
+   "sourceGrade": "THIRD_PARTY_2013_MIRROR_ONLY_HOLD",
+   "holdReason": "공식 Q-Net A형 원본 미확보 — 제3자 재게시본만 존재(V62 미러 비교). 제3자 자료로 전사하지 않음",
+   "historicCandidateUnapproved": [
+    3
+   ],
+   "scoringApproved": false,
+   "status": "HOLD_CLOSED_NO_OFFICIAL_SOURCE"
+  }
+ ]
+}

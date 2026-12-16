@@ -61,6 +61,12 @@ python scripts/nomusa-v23-validation-ledger.py .
 - 같은 브랜치를 여러 에이전트가 동시에 수정하지 않는다. 한쪽 작업이 커밋된 뒤 다음 작업을 시작한다.
 - 생성물 `review-artifacts/`는 커밋하지 않는다(CI artifact로 게시).
 
+## 6-1. 1차 전사 규칙 (2026-12-16 PR #16 사고 후)
+- 1차 Lane A 배치(`review/NOMUSA_FIRST_V80_LANE_A_BATCH*`)와 크롭을 바꾸는 PR은 `scripts/nomusa-first-transcription-ocr-gate.py`(CI: `nomusa-first-ocr-gate.yml`) FAIL 0건이 필수다. 예외는 `review/NOMUSA_FIRST_OCR_GATE_ALLOWLIST.json`에 사유와 함께, 대조한 주체(사람/AI)를 사실대로 적는다.
+- 전사는 반드시 크롭 이미지를 열어 보고 한다. 병렬 서브에이전트가 이미지를 읽지 않고 채운 사례(2026-12-16, 428건 중 약 200건 재작업)가 있다.
+- 선택지 `originalFiveOptionsDraft`는 5개 문자열 배열, `sourceCropSha256`은 64자 전체, `sourceCropImage`는 저장소 경로 전체로 적는다.
+- Windows에서 게이트를 돌릴 때 `PYTHONUTF8=1`.
+
 ## 7. 운영 배포 절차 (2026-12-16)
 운영판 nomu-go는 별칭이므로 **"검증된 Preview 배포에 별칭을 옮기는 것"이 곧 운영 반영**이다. 소유자 승인 후에만 실행한다.
 
@@ -87,6 +93,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 | 2026-12-16 11:51 | `gongin-nomusa-rc27-preview-ce4td01ld` | 4e2085b (PR #8) | 1차 686건 중 25문항 전사(채점 잠금 유지), 오류 0건 |
 | 2026-12-16 11:57 | `gongin-nomusa-rc27-preview-gyhvg4j38` | e56be4c (PR #9) | 시험일 법령 확인·민법 67번 후보 정정, 오류 0건 |
 | 2026-12-16 13:05 | `gongin-nomusa-rc27-preview-4j3a7z9fr` | 1cf1750 (PR #12, Git 소스) | 1차 사회보험법 7문항 전사(67/686, 채점 잠금 유지)·개정 11건 연혁 대조, 오류 0건 |
+| 2026-12-16 17:33 | `gongin-nomusa-rc27-preview-a0ow8rfjc` | 39e5d56 (PR #16, Git 소스) | 1차 전사 509/686(채점 잠금 유지), OCR 전사 대조 게이트 도입, 오류 0건 |
 
 ### 브랜치·태그 현황 (2026-12-16 정리 후)
 - 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
