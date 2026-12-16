@@ -1,6 +1,6 @@
 {
  "schema": "NOMUSA_FIRST_P5B_PACK_OFFICIAL_KEY_CROSSCHECK/1",
- "note": "Q-Net(2012/2014/2015/2017/2019) 및 court.lawschool.co.kr(2011) 공식 1차 A형 최종정답과 study-hub/first-2011-2019-a-pack.js 묶음 answer(a)를 스크립트로 대조. 정답표·문제지 원본은 저장소 밖 캐시에서 열람, 커밋하지 않음. / 2026-12-16: 2015년 150행에 소유자가 학원에서 받은 제3자 배포 A형 HWP 문제지 SHA·지문 대조값 추가(sourceProvenance 참고).",
+ "note": "Q-Net(2012/2014/2015/2017/2019) 및 court.lawschool.co.kr(2011) 공식 1차 A형 최종정답과 study-hub/first-2011-2019-a-pack.js 묶음 answer(a)를 스크립트로 대조. 정답표·문제지 원본은 저장소 밖 캐시에서 열람, 커밋하지 않음. / 2026-12-16: 2015년 150행에 소유자가 학원에서 받은 제3자 배포 A형 HWP 문제지 SHA·지문 대조값 추가(sourceProvenance 참고). / 2026-12-16: 2017년 공통과목 행에 학원 제공 A형 PDF(제3자 배포본) SHA·지문 대조값 추가.",
  "perYearSummary": {
   "2011": {
    "match": 149,
@@ -10530,9 +10530,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-002",
@@ -10547,9 +10550,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-003",
@@ -10564,9 +10570,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-004",
@@ -10581,9 +10590,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-005",
@@ -10598,9 +10610,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-006",
@@ -10615,9 +10630,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-007",
@@ -10632,9 +10650,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-008",
@@ -10649,9 +10670,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-009",
@@ -10666,9 +10690,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-010",
@@ -10683,9 +10710,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-011",
@@ -10700,9 +10730,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-012",
@@ -10717,9 +10750,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-013",
@@ -10734,9 +10770,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-014",
@@ -10751,9 +10790,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-015",
@@ -10768,9 +10810,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-016",
@@ -10785,9 +10830,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-017",
@@ -10802,9 +10850,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-018",
@@ -10819,9 +10870,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-019",
@@ -10836,9 +10890,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-020",
@@ -10853,9 +10910,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-021",
@@ -10870,9 +10930,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-022",
@@ -10887,9 +10950,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-023",
@@ -10904,9 +10970,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-024",
@@ -10921,9 +10990,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor1-025",
@@ -10938,9 +11010,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-026",
@@ -10955,9 +11030,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-027",
@@ -10972,9 +11050,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-028",
@@ -10989,9 +11070,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-029",
@@ -11006,9 +11090,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-030",
@@ -11023,9 +11110,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-031",
@@ -11040,9 +11130,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-032",
@@ -11057,9 +11150,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-033",
@@ -11074,9 +11170,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-034",
@@ -11091,9 +11190,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-035",
@@ -11108,9 +11210,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-036",
@@ -11125,9 +11230,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-037",
@@ -11142,9 +11250,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-038",
@@ -11159,9 +11270,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-039",
@@ -11176,9 +11290,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-040",
@@ -11193,9 +11310,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-041",
@@ -11210,9 +11330,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-042",
@@ -11227,9 +11350,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-043",
@@ -11244,9 +11370,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-044",
@@ -11261,9 +11390,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-045",
@@ -11278,9 +11410,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-046",
@@ -11295,9 +11430,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 0.976,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-047",
@@ -11312,9 +11450,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-048",
@@ -11329,9 +11470,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-049",
@@ -11346,9 +11490,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-labor2-050",
@@ -11363,9 +11510,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-051",
@@ -11380,9 +11530,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-054",
@@ -11397,9 +11550,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-055",
@@ -11414,9 +11570,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-056",
@@ -11431,9 +11590,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 0.972,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-057",
@@ -11448,9 +11610,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 0.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-058",
@@ -11465,9 +11630,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-059",
@@ -11482,9 +11650,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-060",
@@ -11499,9 +11670,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-061",
@@ -11516,9 +11690,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-062",
@@ -11533,9 +11710,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 0.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-063",
@@ -11550,9 +11730,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-065",
@@ -11567,9 +11750,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-066",
@@ -11584,9 +11770,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-067",
@@ -11601,9 +11790,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-068",
@@ -11618,9 +11810,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-069",
@@ -11635,9 +11830,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-070",
@@ -11652,9 +11850,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-071",
@@ -11669,9 +11870,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-072",
@@ -11686,9 +11890,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-073",
@@ -11703,9 +11910,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-074",
@@ -11720,9 +11930,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-civil-075",
@@ -11737,9 +11950,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-076",
@@ -11754,9 +11970,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-077",
@@ -11771,9 +11990,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-078",
@@ -11788,9 +12010,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-079",
@@ -11805,9 +12030,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 0.978,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-080",
@@ -11822,9 +12050,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-081",
@@ -11839,9 +12070,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-082",
@@ -11856,9 +12090,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-083",
@@ -11873,9 +12110,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-084",
@@ -11890,9 +12130,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-085",
@@ -11907,9 +12150,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-086",
@@ -11924,9 +12170,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-087",
@@ -11941,9 +12190,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 0.976,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-088",
@@ -11958,9 +12210,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-089",
@@ -11975,9 +12230,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-090",
@@ -11992,9 +12250,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 0.994,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-091",
@@ -12009,9 +12270,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-092",
@@ -12026,9 +12290,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-093",
@@ -12043,9 +12310,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 0.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-094",
@@ -12060,9 +12330,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 0.0,
+   "optRecallAcademy": 0.992,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-095",
@@ -12077,9 +12350,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 0.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-096",
@@ -12094,9 +12370,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-097",
@@ -12111,9 +12390,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-098",
@@ -12128,9 +12410,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-099",
@@ -12145,9 +12430,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-social-100",
@@ -12162,9 +12450,12 @@
    "answerKeySha256": "e9fed8b09db806d80325291c2e4110d5cfebaa6732c13f431eccf3982fabc537",
    "answerKeyFile": "최종정답.hwp",
    "answerKeyPage": "BIN0002(hwp embedded image, 1교시 A형)",
-   "sourcePdfSha256": null,
-   "sourcePdfFile": null,
-   "textMatch": null
+   "sourcePdfSha256": "9e0d1215eff779b8b0dffb79200c2293c557529953dbee9a26823a04b90b9aa4",
+   "sourcePdfFile": "★공인노무사 A형 경영학.pdf",
+   "textMatch": 1.0,
+   "optRecallAcademy": 1.0,
+   "sourceGrade": "THIRD_PARTY_ACADEMY_COPY_TEXT_CROSSCHECK",
+   "sourceProvenance": "제3자 배포본: 소유자가 학원(cpla.lawschool.co.kr 게시글 num=73334)에서 받은 ZIP「2017년_공인노무사_기출문제_1.zip」(SHA-256 40f88201a07d3a3e21eacc6807cbcdd532829acbef1a120ab8114fec30c1d097) 안의 A형 PDF. Q-Net 공식 게시본 아님. 정답은 Q-Net 공식 최종정답표(P5-B)로 확인, 이 파일은 지문·선택지 대조에만 사용(검토자 Claude, 2026-12-16). 소유자 승인으로 채점 근거에 포함."
   },
   {
    "id": "legacy1-2017-A-economics-101",
