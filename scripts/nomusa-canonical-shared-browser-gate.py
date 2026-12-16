@@ -77,8 +77,11 @@ def inventory(page):
              unique:new Set((g.rows||[]).map(x=>x.id)).size===88,issues:g.issues||[],previousPreserved:(g.rows||[]).length===88 && g.rows.every(r=>
                !!c.items[r.id]?.detailedBeforeV20 && !!c.items[r.id]?.compressedBeforeV20),
              grows:(g.rows||[]).length===88 && g.rows.every(r=>r.currentDetailedChars>r.previousDetailedChars+180 &&
-               c.items[r.id]?.detailed?.includes('## V20 원문 연동 심화논증') &&
-               c.items[r.id]?.compressed?.includes('[V20 추가 핵심]')),
+               // V31(2026-12-16)이 V20 보강문을 본문에 통합한 8건은 보존본(detailedBeforeV31)에서 확인한다.
+               (c.items[r.id]?.detailed?.includes('## V20 원문 연동 심화논증') ||
+                (c.items[r.id]?.qualityV31 && c.items[r.id]?.detailedBeforeV31?.includes('## V20 원문 연동 심화논증'))) &&
+               (c.items[r.id]?.compressed?.includes('[V20 추가 핵심]') ||
+                (c.items[r.id]?.qualityV31 && c.items[r.id]?.compressedBeforeV31?.includes('[V20 추가 핵심]')))),
              noScoring:(g.rows||[]).length===88 && g.rows.every(r=>c.items[r.id]?.scoringApproved===false),
              approval:g.expertApproval,source:g.originalCatalogChanged,keys:g.storageKeysChanged,
              sampleTrade:c.items['legacy2-2007-labor-economics-q1']?.detailed?.includes('스톨퍼-새뮤얼슨'),

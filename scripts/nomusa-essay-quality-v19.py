@@ -84,7 +84,8 @@ def audit(root, expected, baseline):
     n50 = sum(r["points"] == 50 for r in priority)
     n25 = sum(r["points"] == 25 for r in priority)
     status = "PASS_STRUCTURAL_AUDIT_CONTENT_HOLD" if len(priority) <= baseline else "HOLD_PROXY_COUNT_WORSE"
-    v20 = [r for r in original if "## V20 원문 연동 심화논증" in r["detailed"]]
+    # V31(2026-12-16)은 8건의 V20 보강문을 본문에 통합했으므로 V31 검증상태 표기로도 V20 대상임을 인정한다.
+    v20 = [r for r in original if "## V20 원문 연동 심화논증" in r["detailed"] or "[검증상태] V31(" in r["detailed"]]
     if len(v20) != 88 or sum(int(r["points"]) == 50 for r in v20) != 32 or sum(int(r["points"]) == 25 for r in v20) != 56:
         raise ValueError("HOLD_V20_88_COVERAGE")
     summary = {

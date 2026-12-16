@@ -31,7 +31,9 @@ REQUIRED = ['NOMUSA_THIN_ENRICHMENT_V2', 'NOMUSA_20YEAR_V3_GATE', 'NOMUSA_V4_DEE
             'NOMUSA_V5_MANUSCRIPT_GATE', 'NOMUSA_V6_MANUSCRIPT_GATE', 'NOMUSA_V7_MANUSCRIPT_GATE',
             'NOMUSA_V8_QUALITY_GATE', 'NOMUSA_V9_QUALITY_GATE', 'NOMUSA_V10_QUALITY_GATE',
             'NOMUSA_V11_QUALITY_GATE', 'NOMUSA_V12_QUALITY_GATE', 'NOMUSA_V13_QUALITY_GATE',
-            'NOMUSA_V15_QUALITY_GATE']
+            'NOMUSA_V15_QUALITY_GATE', 'NOMUSA_V31_ACADEMIC8_GATE']
+# 체인 끝 단계 중 실패 시 예외 대신 HOLD 상태만 남기는 단계는 상태값까지 확인한다.
+STATUS_PASS = {'NOMUSA_V31_ACADEMIC8_GATE': 'PASS_'}
 EXPECT_RENDERABLE, EXPECT_LEGACY = 328, 181
 
 PROBE = """() => {
@@ -48,7 +50,8 @@ PROBE = """() => {
   return { globals,
     renderable: g.renderable ?? null, notRenderable: g.notRenderable ?? null,
     legacy: Object.keys(window.NOMUSA_LEGACY_181_DRAFTS?.items || {}).length,
-    hscroll: document.documentElement.scrollWidth - document.documentElement.clientWidth };
+    hscroll: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    statuses: Object.fromEntries(['NOMUSA_V31_ACADEMIC8_GATE'].map(k => [k, String(window[k]?.status || '')])) };
 }"""
 
 
@@ -83,6 +86,9 @@ def main() -> int:
                     problems = []
                     if errors: problems.append(f'페이지 오류 {len(errors)}건: ' + ' | '.join(e[:120] for e in errors[:5]))
                     if missing: problems.append('적용 결과 누락: ' + ', '.join(missing))
+                    for k, pre in STATUS_PASS.items():
+                        if k in d['globals'] and not d['statuses'].get(k, '').startswith(pre):
+                            problems.append(f"{k} 상태 {d['statuses'].get(k) or '없음'}")
                     if d['renderable'] != EXPECT_RENDERABLE: problems.append(f"표시 가능 답안 {d['renderable']}/{EXPECT_RENDERABLE}")
                     if d['notRenderable']: problems.append('표시 불가: ' + ', '.join(d['notRenderable']))
                     if d['legacy'] != EXPECT_LEGACY: problems.append(f"v1110 사이드카 {d['legacy']}건(기대 {EXPECT_LEGACY})")
