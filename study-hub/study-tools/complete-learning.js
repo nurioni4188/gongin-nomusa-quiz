@@ -11,7 +11,29 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     laneA2:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH2_10Q_20261119.json',
     laneA3:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH3_25Q_20261216.json',
     laneA4:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH4_7Q_20261216.json',
-    laneA5:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH5_14Q_20261216.json'
+    laneA5:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH5_14Q_20261216.json',
+    laneA6:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH6_18Q_20261216.json',
+    laneA7:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH7_14Q_20261216.json',
+    laneA8:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH8_17Q_20261216.json',
+    laneA9:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH9_16Q_20261216.json',
+    laneA10:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH10_11Q_20261216.json',
+    laneA11:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH11_15Q_20261216.json',
+    laneA12:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH12_12Q_20261216.json',
+    laneA13:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH13_11Q_20261216.json',
+    laneA14:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH14_8Q_20261216.json',
+    laneA15:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH15_6Q_20261216.json',
+    laneA16:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH16_25Q_20261216.json',
+    laneA17:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH17_25Q_20261216.json',
+    laneA18:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH18_25Q_20261216.json',
+    laneA19:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH19_25Q_20261216.json',
+    laneA20:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH20_25Q_20261216.json',
+    laneA21:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH21_25Q_20261216.json',
+    laneA22:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH22_25Q_20261216.json',
+    laneA23:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH23_25Q_20261216.json',
+    laneA24:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH24_25Q_20261216.json',
+    laneA25:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH25_25Q_20261216.json',
+    laneA26:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH26_25Q_20261216.json',
+    laneA27:'/review/NOMUSA_FIRST_V80_LANE_A_BATCH27_25Q_20261216.json'
   };
   const failures=[];
   const fetchJSON=async path=>{
@@ -21,7 +43,7 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
       return await r.json();
     }catch(err){failures.push(path+': '+err.message);return null}
   };
-  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5)]);
+  const [a,b,c,laneA1,laneA2,laneA3,laneA4,laneA5,laneA6,laneA7,laneA8,laneA9,laneA10,laneA11,laneA12,laneA13,laneA14,laneA15,laneA16,laneA17,laneA18,laneA19,laneA20,laneA21,laneA22,laneA23,laneA24,laneA25,laneA26,laneA27]=await Promise.all([fetchJSON(paths.first103),fetchJSON(paths.first686),fetchJSON(paths.essay328),fetchJSON(paths.laneA1),fetchJSON(paths.laneA2),fetchJSON(paths.laneA3),fetchJSON(paths.laneA4),fetchJSON(paths.laneA5),fetchJSON(paths.laneA6),fetchJSON(paths.laneA7),fetchJSON(paths.laneA8),fetchJSON(paths.laneA9),fetchJSON(paths.laneA10),fetchJSON(paths.laneA11),fetchJSON(paths.laneA12),fetchJSON(paths.laneA13),fetchJSON(paths.laneA14),fetchJSON(paths.laneA15),fetchJSON(paths.laneA16),fetchJSON(paths.laneA17),fetchJSON(paths.laneA18),fetchJSON(paths.laneA19),fetchJSON(paths.laneA20),fetchJSON(paths.laneA21),fetchJSON(paths.laneA22),fetchJSON(paths.laneA23),fetchJSON(paths.laneA24),fetchJSON(paths.laneA25),fetchJSON(paths.laneA26),fetchJSON(paths.laneA27)]);
   if(!Array.isArray(a?.rows)||a.rows.length!==103)failures.push('103 원장 행수 불일치');
   if(!Array.isArray(b?.rows)||b.rows.length!==686)failures.push('686 원장 행수 불일치');
   if(!Array.isArray(c?.rows)||c.rows.length!==328)failures.push('328 원장 행수 불일치');
@@ -30,6 +52,28 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
   if(!Array.isArray(laneA3?.rows)||laneA3.rows.length!==25)failures.push('V80 Lane A 3차 배치(25문항) 원장 행수 불일치');
   if(!Array.isArray(laneA4?.rows)||laneA4.rows.length!==7)failures.push('V80 Lane A 4차 배치(7문항) 원장 행수 불일치');
   if(!Array.isArray(laneA5?.rows)||laneA5.rows.length!==14)failures.push('V80 Lane A 5차 배치(14문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA6?.rows)||laneA6.rows.length!==18)failures.push('V80 Lane A 6차 배치(18문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA7?.rows)||laneA7.rows.length!==14)failures.push('V80 Lane A 7차 배치(14문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA8?.rows)||laneA8.rows.length!==17)failures.push('V80 Lane A 8차 배치(17문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA9?.rows)||laneA9.rows.length!==16)failures.push('V80 Lane A 9차 배치(16문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA10?.rows)||laneA10.rows.length!==11)failures.push('V80 Lane A 10차 배치(11문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA11?.rows)||laneA11.rows.length!==15)failures.push('V80 Lane A 11차 배치(15문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA12?.rows)||laneA12.rows.length!==12)failures.push('V80 Lane A 12차 배치(12문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA13?.rows)||laneA13.rows.length!==11)failures.push('V80 Lane A 13차 배치(11문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA14?.rows)||laneA14.rows.length!==8)failures.push('V80 Lane A 14차 배치(8문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA15?.rows)||laneA15.rows.length!==6)failures.push('V80 Lane A 15차 배치(6문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA16?.rows)||laneA16.rows.length!==25)failures.push('V80 Lane A 16차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA17?.rows)||laneA17.rows.length!==25)failures.push('V80 Lane A 17차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA18?.rows)||laneA18.rows.length!==25)failures.push('V80 Lane A 18차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA19?.rows)||laneA19.rows.length!==25)failures.push('V80 Lane A 19차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA20?.rows)||laneA20.rows.length!==25)failures.push('V80 Lane A 20차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA21?.rows)||laneA21.rows.length!==25)failures.push('V80 Lane A 21차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA22?.rows)||laneA22.rows.length!==25)failures.push('V80 Lane A 22차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA23?.rows)||laneA23.rows.length!==25)failures.push('V80 Lane A 23차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA24?.rows)||laneA24.rows.length!==25)failures.push('V80 Lane A 24차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA25?.rows)||laneA25.rows.length!==25)failures.push('V80 Lane A 25차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA26?.rows)||laneA26.rows.length!==25)failures.push('V80 Lane A 26차 배치(25문항) 원장 행수 불일치');
+  if(!Array.isArray(laneA27?.rows)||laneA27.rows.length!==25)failures.push('V80 Lane A 27차 배치(25문항) 원장 행수 불일치');
   // Overlay only: never mutates the 686 ledger itself, only supplies transcribed
   // stem/options/reasoned-candidate content for rows whose id matches. Later
   // batches take priority over earlier ones on id collision (none expected).
@@ -38,7 +82,29 @@ window.NOMUSA_COMPLETE_LOAD = async function(){
     ...(laneA2?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA3?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
     ...(laneA4?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
-    ...(laneA5?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row])
+    ...(laneA5?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA6?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA7?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA8?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA9?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA10?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA11?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA12?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA13?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA14?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA15?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA16?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA17?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA18?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA19?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA20?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA21?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA22?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA23?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA24?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA25?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA26?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row]),
+    ...(laneA27?.rows||[]).filter(row=>typeof row?.id==='string').map(row=>[row.id,row])
   ]);
   const sourcePaths=[...new Set((a?.rows||[]).map(row=>row.originalRecord).filter(path=>/^review\/[A-Za-z0-9_./-]+\.json$/.test(path)))];
   const sources=await Promise.all(sourcePaths.map(async path=>[path,await fetchJSON('/'+path)]));
