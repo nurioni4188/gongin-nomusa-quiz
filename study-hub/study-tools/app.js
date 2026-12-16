@@ -102,7 +102,10 @@ const hasP5OfficialKeyEvidence=q=>q.sourceReviewStatus==='P5_QNET_OFFICIAL_FINAL
  &&typeof q.finalAnswerPDFSHA256==='string'&&q.finalAnswerPDFSHA256.length===64
  &&typeof q.sourcePDFSHA256==='string'&&q.sourcePDFSHA256.length===64
  &&q.officialKeyP5&&Number(q.a?.[0])===Number(q.officialKeyP5.answer);
-const confirmKey=q=>q&&Array.isArray(q.o)&&q.o.length===5&&Array.isArray(q.a)&&q.a.length===1
+// 2023 스캔본 91문항 등: 공식 문항 이미지(img)·원본 대조(chk MATCH)·출처(src)는 있으나 OCR 텍스트에서 선택지가 분리되지 않은 문항.
+// 원본 이미지를 그대로 보여 주고 ①~⑤로 풀게 한다(선택지 텍스트를 추정해 만들지 않음).
+const isImageOnlyOfficial=q=>!!q&&hasLegacyQdataEvidence(q)&&/^[0-9]{4}-[A-Za-z0-9]+-[0-9]{3}\.png$/.test(q.img)&&(!Array.isArray(q.o)||q.o.length===0);
+const confirmKey=q=>q&&((Array.isArray(q.o)&&q.o.length===5)||isImageOnlyOfficial(q))&&Array.isArray(q.a)&&q.a.length===1
  &&Number.isInteger(Number(q.a[0]))&&Number(q.a[0])>=1&&Number(q.a[0])<=5
  &&(hasLegacyQdataEvidence(q)||hasV42CrosscheckedEvidence(q)||hasP5OfficialKeyEvidence(q));
 const sel=(id,values,label,valueFn)=>{
@@ -139,7 +142,11 @@ function renderQuestion(){
  if(!q){E('question').innerHTML='<p class="empty">필터에 맞는 문항이 없습니다. 다른 연도·과목 또는 복습 조건을 선택해 주세요.</p>';E('selectCard').checked=false;return}
  const rec=item(q.k);
  store.lastId=q.k;save();
- const optionHTML=Array.isArray(q.o)&&q.o.length===5?
+ const imageOnly=isImageOnlyOfficial(q);
+ const optionHTML=imageOnly?
+  '<figure class="source-crop"><figcaption>공식 문제지 원본 문항 이미지 · 선택지는 이미지에서 확인하세요 (누르면 크게 보기)</figcaption><a href="../../img/'+encodeURIComponent(q.img)+'" target="_blank" rel="noopener"><img loading="lazy" alt="'+esc(q.k)+' 원본 문항 이미지" src="../../img/'+encodeURIComponent(q.img)+'"></a></figure>'+
+  '<div class="options">'+[1,2,3,4,5].map(n=>'<button type="button" class="choice'+(rec.choice===n?' chosen':'')+'" data-choice="'+n+'"><span class="num">'+n+'</span><span>'+'①②③④⑤'[n-1]+' (이미지의 '+n+'번 선택지)</span></button>').join('')+'</div>':
+ Array.isArray(q.o)&&q.o.length===5?
   '<div class="options">'+q.o.map((value,i)=>'<button type="button" class="choice'+(rec.choice===i+1?' chosen':'')+'" data-choice="'+(i+1)+'"><span class="num">'+(i+1)+'</span><span>'+esc(value)+'</span></button>').join('')+'</div>':
   '<div class="hold">이 문항의 선택지 전사·구조화는 확인되지 않았습니다. 원본 문제지를 열어 직접 확인해야 합니다.</div>'+
   '<div class="manual-choice" role="group" aria-label="원전 확인 후 예상 답안 선택"><p>원문을 확인했다면 본인의 예상 답안을 선택하세요. <strong>자동채점·정답 확정이 아닙니다.</strong></p><div class="manual-choice-buttons">'+[1,2,3,4,5].map(n=>'<button type="button" class="choice'+(rec.choice===n?' chosen':'')+'" data-choice="'+n+'" aria-label="내 예상 선택지 '+n+'번">'+n+'번</button>').join('')+'</div></div>';
@@ -165,7 +172,7 @@ function renderQuestion(){
  if(!evidenceLinks.length&&q.fullStage)evidenceLinks.push('<a target="_blank" rel="noopener" href="'+esc(toRepo('review/NOMUSA_FIRST_V54_686_UNIFIED_PRIMARY_SOURCE_LEDGER_20261118.json'))+'">원문 수집·검토 장부</a>');
  const cropPath=typeof q.sourceCrop==='string' && /^review\/first-v(?:41-native-crops|48-provisional-crops|42-four-corrected-crops)\/legacy1-[A-Za-z0-9-]+\.jpg$/.test(q.sourceCrop)?q.sourceCrop:'';
  const cropHTML=cropPath?'<figure class="source-crop"><figcaption>원본문항 이미지 후보 · 지문/선택지 위치 독립 대조 HOLD</figcaption><img loading="lazy" alt="문제지의 잠정 발췌 이미지 — 배점·지문 및 5지 대조 전" src="../../'+cropPath.split('/').map(encodeURIComponent).join('/')+'"></figure>':'';
- const sourceNote=!q.q||!Array.isArray(q.o)||q.o.length!==5?
+ const sourceNote=imageOnly?'':!q.q||!Array.isArray(q.o)||q.o.length!==5?
   '<div class="hold">원문·선택지 전사 미확인: 아래 근거를 확인하며 학습 메모를 작성할 수 있지만, 공식 문제풀이와 채점은 HOLD입니다.</div>':
   (q.fullStage?'<div class="hold">원문 전사 초안 · 독립 교열 대기 · 정답·해설 최종승인 HOLD</div>':'');
  const answer=revealed?
@@ -190,10 +197,10 @@ function renderQuestion(){
    '</details>':'';
  const reviewStatus=rec.dueAt?'다음 복습: '+new Date(rec.dueAt).toLocaleDateString('ko-KR'):'복습 간격 미설정';
  E('question').innerHTML='<div class="question-head"><span class="eyebrow">'+esc(q.y+'년 · '+q.s+' · '+q.n+'번')+'</span><span class="tag hold">'+(approved?'정답표 대조 · 전문가 승인 HOLD':'정답 근거 HOLD')+'</span></div>'
-  +'<div class="question-id">'+esc(q.k)+'</div><div class="stem">'+esc(q.q||'텍스트 원문 대조 필요 · 기존 1차 문제지에서 확인하세요.')+'</div>'
+  +'<div class="question-id">'+esc(q.k)+'</div>'+(imageOnly?'':'<div class="stem">'+esc(q.q||'텍스트 원문 대조 필요 · 기존 1차 문제지에서 확인하세요.')+'</div>')
   +sourceIntegrity+sourcePageHelp+sourceNote+cropHTML+optionHTML+answer+officialExplanation+draftRationale
   +(q.fullStage?'<div class="evidence-links">'+evidenceLinks.join(' ')+'</div>':'')
-  +(!q.q||!Array.isArray(q.o)||q.o.length!==5?
+  +(!imageOnly&&(!q.q||!Array.isArray(q.o)||q.o.length!==5)?
      '<label class="first-note-label">원전 대조·학습 메모 (개인 기록)<textarea id="firstNote" maxlength="15000" placeholder="원본을 확인하면서 개인 메모를 남기세요. 공식 문제로 자동 확정되지 않습니다.">'+esc(rec.note||'')+'</textarea></label>':'')
   +'<div class="question-foot"><span>'+esc(reviewStatus)+'</span><a href="../../" target="_blank" rel="noopener">기존 1차 화면 열기</a></div>';
  E('selectCard').checked=!!rec.card;
@@ -226,12 +233,12 @@ E('selectCard').onchange=e=>{const q=current();if(!q)return;item(q.k).card=e.tar
 for(const id of ['fYear','fSubject','fWrong','fDue'])E(id).addEventListener('change',()=>updatePool());
 E('fQuery').addEventListener('input',()=>updatePool());
 setInterval(()=>{if(currentSection!=='focus'||!pool.length)return;const sec=Math.floor((Date.now()-start)/1000);E('focusTimer').textContent='경과 '+String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')},1000);
-function cardItems(){return questions.filter(q=>store.items[q.k]?.card&&confirmKey(q))}
+function cardItems(){return questions.filter(q=>store.items[q.k]?.card&&confirmKey(q)&&!isImageOnlyOfficial(q))}  // 이미지 전용 문항은 텍스트 암기카드에서 제외
 function updateCardCount(){const size=cardItems().length;E('ankiCount').textContent='Anki 내보내기 대상 '+size+'개 · 선택한 문항 중 정답표 번호와 5지 구조가 확인된 것만 포함됩니다.'}
 E('addWrongCards').onclick=()=>{
  let count=0,skipped=0;
  for(const q of questions)if(savedWrong.has(q.k)){
-  if(confirmKey(q)){item(q.k).card=true;count++}else skipped++;
+  if(confirmKey(q)&&!isImageOnlyOfficial(q)){item(q.k).card=true;count++}else skipped++;
  }
  save();renderQuestion();notice('오답 '+count+'개 선택 · 근거 미확인 '+skipped+'개 제외');
 };
