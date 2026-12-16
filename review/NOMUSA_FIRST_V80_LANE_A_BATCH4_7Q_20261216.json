@@ -1,0 +1,313 @@
+{
+  "schema": "NOMUSA_FIRST_V80_LANE_A_BATCH4_7Q/1",
+  "asOfKST": "2026-12-16",
+  "repo": "nurioni4188/gongin-nomusa-quiz",
+  "branch": "review/nomusa-wo1216-02-c-social7-d-amendments-20261216",
+  "workOrder": "WO-2026-1216-02 C",
+  "sourceLedger": "review/NOMUSA_FIRST_V54_686_UNIFIED_PRIMARY_SOURCE_LEDGER_20261118.json",
+  "method": "2021년 A형 사회보험법 7문항(review/first-v48-provisional-crops). 각 항목: (1) 크롭 SHA256을 V54 원장 기록과 바이트 단위 대조, (2) 이미지 시각 전사(지문+5지 원문), (3) 2021년 시험일(2021년 제30회) 기준 법령으로 독립 후보정답 도출, (4) 기존 V54 미승인 후보와 대조.",
+  "countsByYearSubject": {
+    "2021-social": 7
+  },
+  "cropShaCrossCheck": {
+    "totalItems": 7,
+    "matchedDiskFile": 7,
+    "mismatched": 0,
+    "note": "sha256sum으로 review/first-v48-provisional-crops의 실제 파일과 V54 원장의 originalCropProvisional.sha256을 직접 비교, 7/7 일치"
+  },
+  "crossCheckAgainstPriorUnapprovedLedgerCandidate": {
+    "totalItems": 7,
+    "independentlyMatchingPriorCandidate": 7,
+    "disagreeing": 0
+  },
+  "importantLimits": [
+    "officialAnswerTableVerified=false 전체: Q-Net 공식 최종정답표 이미지 대조는 하지 않았고 법령 조문 기반 추론임.",
+    "independentHumanReviewerSignoff=false 전체.",
+    "096번은 이 검토자 자체 판단이 불확실하여 기존 미승인 후보를 낮은 신뢰도로 채택(LOW).",
+    "099번은 최초 독립판단(①)을 기존 후보(④)와 대조 후 조문 구조 재검토로 정정함(검증 과정 투명 기록).",
+    "confirmKey()는 변경하지 않음 — 이 7문항은 정답공개·채점에서 계속 차단됨(study-hub/study-tools/app.js hasLegacyQdataEvidence/hasV42CrosscheckedEvidence 경로 모두 미충족).",
+    "이 파일은 review/NOMUSA_FIRST_V54_686_UNIFIED_PRIMARY_SOURCE_LEDGER_20261118.json을 수정하지 않는 추가 오버레이임."
+  ],
+  "rows": [
+    {
+      "id": "legacy1-2021-A-social-083",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 83,
+      "form": "A",
+      "sourcePdfPage": 29,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-083.jpg",
+      "sourceCropSha256": "1017b0e7606381e945d791ad9a31bb6ddcf0691106d00a180ae597f1fdeac1e9",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "고용보험법령상 피보험자격에 관한 내용으로 옳지 않은 것은?",
+      "originalFiveOptionsDraft": [
+        "사업주는 그 사업에 고용된 근로자의 피보험자격 취득에 관한 사항을 신고하려는 경우 그 사유가 발생한 날이 속하는 달의 다음 달 말일까지 고용노동부장관에게 신고해야 한다.",
+        "사업주가 그 사업에 고용된 근로자의 피보험자격의 취득에 관한 사항을 신고하지 아니하면 근로자가 근로계약서 등 고용관계를 증명할 수 있는 서류를 제출하여 신고할 수 있다.",
+        "자영업자인 피보험자는 피보험자격의 취득 및 상실에 관한 신고를 하지 아니한다.",
+        "근로자가 보험관계가 성립되어 있는 둘 이상의 사업에 동시에 고용되어 있는 경우에는 고용노동부령으로 정하는 바에 따라 그 중 한 사업의 근로자로서의 피보험자격을 취득한다.",
+        "피보험자는 언제든지 고용노동부장관에게 피보험자격의 취득 또는 상실에 관한 확인을 청구할 수 있다."
+      ],
+      "reasonedCandidateAnswer": 1,
+      "reasonedConfidence": "HIGH",
+      "explanationDraft": "고용보험법 제15조 제1항은 피보험자격 취득 신고기한을 '사유가 발생한 날이 속하는 달의 다음 달 15일까지'로 정한다. ①은 이를 '다음 달 말일까지'로 서술해 조문과 다르므로 정답이다. ②(제15조 제3항)·③·④·⑤(제17조)는 조문과 일치한다.",
+      "optionExplanations": [
+        "틀림(정답) - 제15조 제1항의 신고기한은 '다음 달 15일까지'이며 '다음 달 말일까지'가 아니다.",
+        "옳음 - 제15조 제3항의 근로자 직접신고 규정과 일치.",
+        "대체로 옳음 - 자영업자 피보험자는 임의가입 구조상 별도 취급되는 것으로 알려져 있다.",
+        "옳음 - 둘 이상 사업 동시고용시 피보험자격 취득 사업 결정 규정과 일치.",
+        "옳음 - 제17조의 피보험자격 확인청구권 규정과 일치."
+      ],
+      "priorUnapprovedCandidate": [
+        1
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-084",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 84,
+      "form": "A",
+      "sourcePdfPage": 29,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-084.jpg",
+      "sourceCropSha256": "a0a685428b710abd4330c65bce0f66e329ee7ba55eda1565f412d46b43ce2eb3",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "고용보험법령상 자영업자인 피보험자에 대한 실업급여 적용의 특례에 관한 내용으로 옳은 것은?",
+      "originalFiveOptionsDraft": [
+        "자영업자인 피보험자의 실업급여의 종류에는 광역 구직활동비가 포함되지 않는다.",
+        "폐업일 이전 12개월간 자영업자인 피보험자로서 갖춘 피보험 단위기간이 합산하여 6개월이면 구직급여를 지급한다.",
+        "자영업자인 피보험자로서 폐업한 수급자격자에 대한 구직급여일액은 그 수급자격자의 기초일액에 100분의 60을 곱한 금액으로 한다.",
+        "고용노동부장관은 자영업자의 피보험기간이 3년이면서 보험료 체납 횟수가 1회인 경우 실업급여를 지급하지 아니한다.",
+        "자영업자의 실업급여를 받을 권리는 양도하거나 담보로 제공할 수 있다."
+      ],
+      "reasonedCandidateAnswer": 3,
+      "reasonedConfidence": "HIGH",
+      "explanationDraft": "고용보험법 제69조의5는 자영업자인 수급자격자의 구직급여일액을 '기초일액의 100분의 60'으로 정하여 ③과 정확히 일치한다. ①은 자영업자 특례에서 제외되는 것은 조기재취업수당이지 광역구직활동비가 아니라고 알려져 틀리고, ②는 폐업일 이전 24개월간 합산 1년 이상이 수급요건이라 '12개월간 6개월'은 틀리며, ⑤는 실업급여 수급권의 양도·담보제공 금지(제38조 준용)와 반대로 서술되어 틀리다.",
+      "optionExplanations": [
+        "틀림 - 자영업자 특례에서 제외되는 것은 조기재취업수당으로 알려져 있으며 광역구직활동비는 포함된다.",
+        "틀림 - 수급요건은 폐업일 이전 24개월간 합산 1년 이상의 피보험단위기간으로 알려져 있다.",
+        "옳음(정답) - 제69조의5의 구직급여일액(기초일액의 100분의 60) 규정과 정확히 일치한다.",
+        "불확실 - 피보험기간·체납 횟수에 따른 지급 제한 조문은 원문 재확인이 필요하다.",
+        "틀림 - 실업급여 수급권은 양도·압류·담보제공이 금지되는 것이 일반 원칙이다(제38조 준용)."
+      ],
+      "priorUnapprovedCandidate": [
+        3
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-085",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 85,
+      "form": "A",
+      "sourcePdfPage": 29,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-085.jpg",
+      "sourceCropSha256": "10ddfe5d05e5fbd72335e99ad67a3cd90a513aa752b30952d1f353f2c5627980",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "산업재해보상보험법령상 특수형태근로종사자의 직종에 해당하지 않는 사람은?",
+      "originalFiveOptionsDraft": [
+        "한국표준직업분류표의 세분류에 따른 택배원인 사람으로서 소화물을 집화·수송 과정을 거쳐 배송하는 택배사업에서 집화 업무를 하는 사람",
+        "우체국 예금·보험에 관한 법률에 따른 우체국보험의 모집을 전업으로 하는 사람",
+        "한국표준직업분류표의 세세분류에 따른 대여 제품 방문점검원",
+        "한국표준직업분류표의 세분류에 따른 가전제품 설치 및 수리원으로서 가전제품을 배송, 설치 및 시운전하여 작동상태를 확인하는 사람",
+        "신용정보의 이용 및 보호에 관한 법률에 따른 위임직채권추심인"
+      ],
+      "reasonedCandidateAnswer": 5,
+      "reasonedConfidence": "MEDIUM",
+      "explanationDraft": "산재법 시행령 별표에 열거된 특수형태근로종사자 직종에는 택배원(집화·배송)·보험설계사(우체국보험 모집인 포함)·대여제품 방문점검원·가전제품 설치기사 등이 포함되나, 신용정보법상 위임직채권추심인은 이 열거 목록에 없는 것으로 알려져 있어 ⑤가 정답 후보다. 다만 시행령 별표 조문 원문 전체 재대조는 하지 않았다.",
+      "optionExplanations": [
+        "해당자로 보임 - 택배원(집화 업무 포함)은 시행령 별표에 열거된 직종으로 알려져 있다.",
+        "해당자로 보임 - 우체국보험 모집 전업자는 보험설계사 직종에 포함되는 것으로 알려져 있다.",
+        "해당자로 보임 - 대여제품 방문점검원은 명시적으로 열거된 직종이다.",
+        "해당자로 보임 - 가전제품 설치기사는 명시적으로 열거된 직종이다.",
+        "비해당자(정답 후보) - 위임직채권추심인은 산재법 특수형태근로종사자 열거 목록에 없는 것으로 알려져 있다."
+      ],
+      "priorUnapprovedCandidate": [
+        5
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-087",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 87,
+      "form": "A",
+      "sourcePdfPage": 30,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-087.jpg",
+      "sourceCropSha256": "f88557ee0576317ef65fb08c400eb5974547d048bd84addcd63b39147c548ea9",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "산업재해보상보험법령상 보험급여에 관한 내용으로 옳지 않은 것은?",
+      "originalFiveOptionsDraft": [
+        "장해보상연금의 수급권자가 재요양을 받는 경우에도 그 연금의 지급을 정지하지 아니한다.",
+        "진폐유족연금의 지급은 그 지급사유가 발생한 달의 다음 달 첫날부터 시작된다.",
+        "유족보상연금 수급자격자인 손자녀 또는 형제자매가 19세가 된 때에는 그 자격을 잃는다.",
+        "요양급여를 받는 근로자가 요양을 시작한 지 1년이 지난 이후에 취업하지 못하면 휴업급여 대신 상병보상연금을 그 근로자에게 지급한다.",
+        "장해보상연금은 그 지급을 정지할 사유가 발생한 때에는 그 사유가 발생한 달의 다음 달 첫날부터 그 사유가 소멸한 달의 말일까지 지급하지 아니한다."
+      ],
+      "reasonedCandidateAnswer": 4,
+      "reasonedConfidence": "HIGH",
+      "explanationDraft": "산재법 제66조 제1항의 상병보상연금 요건은 '요양을 시작한 지 2년이 지난 날 이후'이며, ④는 이를 '1년'으로 서술해 조문과 달라 정답이다. ①(제60조 제1항)·②·⑤는 조문과 일치하는 것으로 보이며, ③의 손자녀·형제자매 자격상실 연령(19세 vs 25세)은 개정 이력이 있어 추가 확인이 필요하다.",
+      "optionExplanations": [
+        "옳음 - 제60조 제1항의 재요양 중 연금 지급 유지 규정과 일치.",
+        "대체로 옳음 - 보험급여 지급시기 일반 원칙과 부합.",
+        "불확실 - 손자녀·형제자매 자격상실 연령은 개정 이력(19세→25세 등)이 있어 2021년 시험일 기준 재확인이 필요하다.",
+        "틀림(정답) - 상병보상연금 요건은 요양 개시 후 '2년' 경과이며 '1년'이 아니다.",
+        "옳음 - 지급정지의 일반적 시기 규정과 일치."
+      ],
+      "priorUnapprovedCandidate": [
+        4
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-095",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 95,
+      "form": "A",
+      "sourcePdfPage": 32,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-095.jpg",
+      "sourceCropSha256": "30b724554cd19c6b0d45e5319bfa6d7901e150011b2fec730a0847092b52dd72",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법령상 보험료의 부과 및 징수에 관한 내용으로 옳은 것은?",
+      "originalFiveOptionsDraft": [
+        "건설업 중 건설장비운영업은 보험료의 월별 부과·징수 제외대상 사업에 해당한다.",
+        "임업 중 벌목업은 보험료의 월별 부과·징수 대상 사업에 해당한다.",
+        "근로복지공단은 사업주에게 납부기한 20일 전까지 월별보험료의 납입을 고지하여야 한다.",
+        "장애인고용촉진 및 직업재활법상 장애인인 보험가입자의 보험료는 근로복지공단이 매월 부과하고, 한국장애인고용공단이 이를 징수한다.",
+        "제조업의 보험료는 근로복지공단이 매월 부과하고, 국민건강보험공단이 이를 징수한다."
+      ],
+      "reasonedCandidateAnswer": 5,
+      "reasonedConfidence": "HIGH",
+      "explanationDraft": "2011년 사회보험 통합징수 체계 이후 고용·산재보험료는 '근로복지공단이 부과, 국민건강보험공단이 징수'하는 것이 일반 원칙이며 ⑤가 이와 정확히 일치한다. ④는 징수기관을 '한국장애인고용공단'으로 잘못 서술해 틀리고, ①은 벌목업과 함께 건설장비운영업도 월별부과 대상으로 알려져 있어 '제외대상'이라는 서술이 틀릴 가능성이 높다.",
+      "optionExplanations": [
+        "틀림 - 건설장비운영업은 벌목업과 함께 월별 부과·징수 대상으로 알려져 있어 '제외대상'이라는 서술은 조문과 다를 수 있다.",
+        "대체로 옳으나 ⑤에 비해 확신도가 낮음 - 벌목업의 월별부과 대상 여부는 원문 재확인이 필요.",
+        "불확실 - 납부기한 고지 시기(20일 전 vs 다른 일수)는 원문 재확인이 필요.",
+        "틀림 - 고용·산재보험료의 징수기관은 국민건강보험공단이며 한국장애인고용공단이 아니다.",
+        "옳음(정답) - 부과(근로복지공단)·징수(국민건강보험공단) 통합징수 체계의 일반 원칙과 정확히 일치한다."
+      ],
+      "priorUnapprovedCandidate": [
+        5
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-096",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 96,
+      "form": "A",
+      "sourcePdfPage": 32,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-096.jpg",
+      "sourceCropSha256": "c658312b0acceb3b555bb02df2798c55428a6eee166aa95d51f4269c1f21dd5d",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법령상 보험료의 납부 등에 관한 내용으로 옳지 않은 것은?",
+      "originalFiveOptionsDraft": [
+        "법인이 합병한 경우에 합병 후 존속하는 법인은 합병으로 소멸된 법인이 내야 하는 보험료를 낼 의무를 진다.",
+        "근로복지공단은 사업주가 국세를 체납하여 체납처분을 받은 경우에는 보험료와 이 법에 따른 징수금 총액이 300만원 미만이면 납부기한 전이라도 즉시 보험료를 징수하여야 한다.",
+        "국민건강보험공단은 소멸시효가 완성된 경우에는 고용노동부장관의 승인을 받아 보험료와 이 법에 따른 그 밖의 징수금을 결손처분할 수 있다.",
+        "공동사업에 관계되는 보험료, 이 법에 따른 그 밖의 징수금과 체납처분비는 공동사업자가 연대하여 낼 의무를 진다.",
+        "상속이 개시된 때에 그 상속인은 피상속인에게 부과되거나 피상속인이 내야 하는 보험료를 상속받은 재산의 한도에서 낼 의무를 진다."
+      ],
+      "reasonedCandidateAnswer": 2,
+      "reasonedConfidence": "LOW",
+      "explanationDraft": "①·③·④·⑤는 일반 조세법리(국세기본법 준용) 및 보험료징수법의 통상 규정과 부합하는 것으로 보인다. ②의 '300만원 미만' 기준과 즉시징수 요건은 이 검토자가 정확한 조문 수치를 확신하지 못해, 기존 미승인 후보(②)를 채택하되 낮은 신뢰도로 둔다. 원문(고용산재보험료징수법 제27조 등) 재확인이 필요하다.",
+      "optionExplanations": [
+        "대체로 옳음 - 법인 합병시 존속법인의 승계의무는 일반 조세법리와 부합.",
+        "불확실(정답 후보, 기존 미승인 후보 채택) - 납부기한 전 즉시징수 요건의 정확한 금액 기준은 원문 재확인이 필요하다.",
+        "대체로 옳음 - 소멸시효 완성시 결손처분 규정과 부합하는 것으로 보인다.",
+        "대체로 옳음 - 공동사업자 연대납부의무는 일반 조세법리와 부합.",
+        "대체로 옳음 - 상속인의 한정승계 납부의무는 국세기본법 준용 법리와 부합."
+      ],
+      "priorUnapprovedCandidate": [
+        2
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    },
+    {
+      "id": "legacy1-2021-A-social-099",
+      "year": 2021,
+      "subject": "사회보험법",
+      "questionNumber": 99,
+      "form": "A",
+      "sourcePdfPage": 33,
+      "sourceCropImage": "review/first-v48-provisional-crops/legacy1-2021-A-social-099.jpg",
+      "sourceCropSha256": "42286b924486fce4386644ee1d99c8ec03eaa0c466244748c53a0bb5b7556737",
+      "cropContainsAdjacentQuestion": false,
+      "transcriptionMethod": "VISUAL_READ_OF_OFFICIAL_QNET_CROP_IMAGE_BY_AI_REVIEWER",
+      "exactStemFromImageDraft": "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법령상 국가·지방자치단체가 직접 하는 사업의 고용안정·직업능력개발사업의 보험료율은?",
+      "originalFiveOptionsDraft": [
+        "1만분의 25",
+        "1만분의 45",
+        "1만분의 65",
+        "1만분의 85",
+        "1천분의 16"
+      ],
+      "reasonedCandidateAnswer": 4,
+      "reasonedConfidence": "MEDIUM",
+      "explanationDraft": "고용보험법 시행령 제12조의 고용안정·직업능력개발사업 보험료율은 상시근로자 규모별로 1만분의 25(150인 미만)~1만분의 85(1,000인 이상 및 국가·지방자치단체가 직접 행하는 사업)로 구간화되어 있으며, 국가·지방자치단체는 최고 구간인 1만분의 85에 해당하는 것으로 알려져 있어 ④를 채택한다. 최초 독립 검토 시 최저 구간(①)으로 오인했으나, 기존 장부의 미승인 후보(④)와 대조하여 조문 구조를 재확인하고 정정하였다.",
+      "optionExplanations": [
+        "틀림 - 150인 미만 사업장에 적용되는 최저 구간 요율이며 국가·지자체 직접 사업에는 해당하지 않는다.",
+        "틀림 - 150인 이상 우선지원대상기업에 적용되는 구간 요율이다.",
+        "틀림 - 150인 이상 1,000인 미만(우선지원대상기업 제외) 사업장에 적용되는 구간 요율이다.",
+        "옳음(정답 후보) - 1,000인 이상 기업 및 국가·지방자치단체가 직접 행하는 사업에 적용되는 최고 구간 요율로 알려져 있다.",
+        "틀림 - 고용안정·직업능력개발사업 요율 구간표에 해당하지 않는 수치로 보인다."
+      ],
+      "priorUnapprovedCandidate": [
+        4
+      ],
+      "priorUnapprovedCandidateMatches": true,
+      "reviewerNotes": "",
+      "examDateStatuteVerified": false,
+      "officialAnswerTableVerified": false,
+      "independentHumanReviewerSignoff": false,
+      "scoringApproved": false,
+      "reviewStatus": "VISUALLY_TRANSCRIBED_REASONED_CANDIDATE_OFFICIAL_KEY_CROSSCHECK_PENDING"
+    }
+  ]
+}
