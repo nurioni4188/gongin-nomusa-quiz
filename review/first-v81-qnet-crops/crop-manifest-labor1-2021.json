@@ -1,0 +1,110 @@
+{
+  "sourcePDFSHA256": "d2e056f47d3debf41e016e3cba71ec7d2416b07fc4a692eb9c1d080257e3dd52",
+  "crops": [
+    {
+      "id": "legacy1-2021-A-labor1-001",
+      "page": 1,
+      "file": "legacy1-2021-A-labor1-001.jpg",
+      "sha256": "a5b58df4299095d837167fb57b090d21293a7502c369717d6cbbee2bf2d78af2",
+      "bytes": 65836
+    },
+    {
+      "id": "legacy1-2021-A-labor1-002",
+      "page": 1,
+      "file": "legacy1-2021-A-labor1-002.jpg",
+      "sha256": "76c61c18606d2fd91c59d3406387134f5aa2e9343cc93d1118f2e8e428eb3b61",
+      "bytes": 54675
+    },
+    {
+      "id": "legacy1-2021-A-labor1-003",
+      "page": 1,
+      "file": "legacy1-2021-A-labor1-003.jpg",
+      "sha256": "e8bc57c3035b7e0c3f079ffc7194a6f95a08ae3dc034f71c76a34e9a02ad5419",
+      "bytes": 81790
+    },
+    {
+      "id": "legacy1-2021-A-labor1-004",
+      "page": 2,
+      "file": "legacy1-2021-A-labor1-004.jpg",
+      "sha256": "998d0b310c3499258408eb883051c0e713566a637b9bd50c718ded2509cbf454",
+      "bytes": 49718
+    },
+    {
+      "id": "legacy1-2021-A-labor1-005",
+      "page": 2,
+      "file": "legacy1-2021-A-labor1-005.jpg",
+      "sha256": "6c92b975c93240ca7c95a07e5686185c8379f7a15e2e3c2ad7a62aba5e65ade4",
+      "bytes": 129825
+    },
+    {
+      "id": "legacy1-2021-A-labor1-006",
+      "page": 2,
+      "file": "legacy1-2021-A-labor1-006.jpg",
+      "sha256": "82e01faba34f6fd10776ca92a8e1e3eb4e51b5b2b37be7f6f847bd2e087b923c",
+      "bytes": 43392
+    },
+    {
+      "id": "legacy1-2021-A-labor1-007",
+      "page": 3,
+      "file": "legacy1-2021-A-labor1-007.jpg",
+      "sha256": "066efafa3797ca90d99143250f54aab2e0ba927769c41673f5f71a4362b722e0",
+      "bytes": 155697
+    },
+    {
+      "id": "legacy1-2021-A-labor1-008",
+      "page": 3,
+      "file": "legacy1-2021-A-labor1-008.jpg",
+      "sha256": "178082c85e375259d49c4df37101fbc3222a335aadbe2f8fbfcf3055ad3c3aa5",
+      "bytes": 88884
+    },
+    {
+      "id": "legacy1-2021-A-labor1-009",
+      "page": 4,
+      "file": "legacy1-2021-A-labor1-009.jpg",
+      "sha256": "e7d0981edbbcc944248b4a6def17fe4c4e45193e30269db2b2240f9b0fca6e3d",
+      "bytes": 52945
+    },
+    {
+      "id": "legacy1-2021-A-labor1-011",
+      "page": 4,
+      "file": "legacy1-2021-A-labor1-011.jpg",
+      "sha256": "0d4bcd5c165695b08d0b5b192fc741d15c5b8e8249afa58080aa3ecaef9499e1",
+      "bytes": 47191
+    },
+    {
+      "id": "legacy1-2021-A-labor1-012",
+      "page": 5,
+      "file": "legacy1-2021-A-labor1-012.jpg",
+      "sha256": "dcfd283508d618bb04b06ef5b0f3ec88d54cc214dc732c6530a9ccd0bc9e3625",
+      "bytes": 99531
+    },
+    {
+      "id": "legacy1-2021-A-labor1-013",
+      "page": 5,
+      "file": "legacy1-2021-A-labor1-013.jpg",
+      "sha256": "4559879179bb8cebf0189532d8557068df293816547174a6a686e0dd81d9b283",
+      "bytes": 86449
+    },
+    {
+      "id": "legacy1-2021-A-labor1-017",
+      "page": 6,
+      "file": "legacy1-2021-A-labor1-017.jpg",
+      "sha256": "5cdc20632bda406be17e54add8419572aebe00f05d75e51f3104ac1325339a72",
+      "bytes": 50932
+    },
+    {
+      "id": "legacy1-2021-A-labor1-018",
+      "page": 7,
+      "file": "legacy1-2021-A-labor1-018.jpg",
+      "sha256": "97c58338ace6058325e976acb26d3492463db94e2292e0e424a621c252b811e7",
+      "bytes": 101749
+    },
+    {
+      "id": "legacy1-2021-A-labor1-021",
+      "page": 8,
+      "file": "legacy1-2021-A-labor1-021.jpg",
+      "sha256": "35956539ec21d021f4f12693c65b55be2a6e6270bd06c869fde4c05375a99ec9",
+      "bytes": 79151
+    }
+  ]
+}
