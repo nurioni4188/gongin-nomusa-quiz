@@ -12,12 +12,13 @@ OCR은 판정 보조일 뿐 전사의 정답 근거가 아니다. 이 게이트�
   크롭 파일 없음·SHA 불일치(64자 전체) → FAIL
 예외는 review/NOMUSA_FIRST_OCR_GATE_ALLOWLIST.json 에 사람이 원본을 보고 확인한 ID만 기록한다.
 
+Windows: 출력 인코딩을 UTF-8로 고정하므로 PYTHONUTF8 설정 불필요.
 사용: python scripts/nomusa-first-transcription-ocr-gate.py . [--min-batch 6] [--report out.json]
 필요: tesseract + kor 언어팩
 """
 import argparse, collections, glob, hashlib, json, os, re, subprocess, sys
 
-def norm(s): return re.sub(r'[^가-힣0-9]', '', s or '')
+def norm(s): return re.sub(r'[^가-힣ㄱ-ㅎㅏ-ㅣ0-9]', '', s or '')  # 낱자모(ㄱ·ㄴ…) 포함: 보기 조합형 선택지
 def bigram_recall(text, ocr):
     a = collections.Counter(text[i:i+2] for i in range(len(text)-1))
     b = collections.Counter(ocr[i:i+2] for i in range(len(ocr)-1))
@@ -41,7 +42,7 @@ def main():
             if not os.path.exists(p): why.append('CROP_MISSING')
             else:
                 if hashlib.sha256(open(p, 'rb').read()).hexdigest() != r.get('sourceCropSha256'): why.append('CROP_SHA_MISMATCH')
-                ocr = norm(subprocess.run(['tesseract', p, 'stdout', '-l', 'kor', '--psm', '6'], capture_output=True, text=True).stdout)
+                ocr = norm(subprocess.run(['tesseract', p, 'stdout', '-l', 'kor', '--psm', '6'], capture_output=True, text=True, encoding='utf-8', errors='replace').stdout)
                 opts = r.get('originalFiveOptionsDraft') or []
                 if len(opts) != 5 or all(re.fullmatch(r'\s*[①-⑤1-5]?\.?\s*', o or '') for o in opts): why.append('OPTIONS_NOT_TRANSCRIBED')
                 sr = bigram_recall(norm(r.get('exactStemFromImageDraft')), ocr)
