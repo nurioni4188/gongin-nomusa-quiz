@@ -157,9 +157,11 @@ function resultLine(q,rec){const a=Number(q.a[0]);if(!rec.choice)return '<span c
 // V1.1 UX: 선택하면 바로 정답 확인(기본 켜짐). 화면 설정이라 학습기록과 분리된 키에 저장합니다.
 const instantKey='nomusa_first_instant_check_v1';let instantCheck=true;try{instantCheck=localStorage.getItem(instantKey)!=='off';}catch(e){}
 function updateFilterSummary(){const sm=document.getElementById('filterSummary');if(!sm)return;const y=E('fYear').value,s=E('fSubject').value,q=E('fQuery').value.trim();const parts=[y?y+'년':'전체 연도',s||'전체 과목'];if(q)parts.push('검색: '+q);if(E('fWrong').checked)parts.push('오답만');if(E('fDue').checked)parts.push('복습 예정만');sm.textContent=parts.join(' · ');}
+// 2026-12-18: 홈(2022~2026) 기록과 이 화면 기록을 합친 푼 문항 수(읽기 전용 합산).
+function solvedCount(){const ids=new Set();Object.entries(store.items||{}).forEach(([k,v])=>{if(v&&Number(v.choice)>0)ids.add(k)});[...Object.entries(hub?.first?.att||{}),...Object.entries(hub?.first?.ungraded||{})].forEach(([k,v])=>{if(v&&v.n>0&&questionById.has(k))ids.add(k)});return ids.size}
 function renderQuestion(){
  const q=current();
- E('focusCount').textContent=visibleQuestions.length.toLocaleString('ko-KR')+'문항 · 내 오답 '+savedWrong.size+'개';
+ E('focusCount').textContent=visibleQuestions.length.toLocaleString('ko-KR')+'문항 · 푼 문항 '+solvedCount().toLocaleString('ko-KR')+' · 내 오답 '+savedWrong.size+'개';
  E('sourceCoverage').textContent=complete.failures.length?
    '원장 로드 오류 '+complete.failures.length+'건 · 전체 수록 상태 HOLD':
    '1차 '+questions.length.toLocaleString('ko-KR')+'개 ID 조회 · 103 집중검토 '+complete.report.first103+' · 원문대조 '+complete.report.first686+' · 원문 미확인 문항은 선택지·정답 공개 HOLD';
