@@ -1,0 +1,6 @@
+/* 2026-12-18 모바일 품질 보정: 2차 논술 화면 전용 — 버튼·선택상자·상단 링크 터치 높이 44px */
+html body button,
+html body select,
+html body input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]) { height: auto !important; min-height: 44px !important; }
+html body header a,
+html body nav a { display: inline-flex; align-items: center; min-height: 44px; }

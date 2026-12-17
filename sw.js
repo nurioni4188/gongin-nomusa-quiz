@@ -1,6 +1,6 @@
 /* RC35: cache shell on HTTPS and cache problem images only after viewing.
    Never fetch or publish content to any third-party endpoint. */
-const CACHE_VERSION="nomusa-rc35-v67";
+const CACHE_VERSION="nomusa-rc35-v68";
 const SHELL=["./","./index.html","./data.js","./study-hub/first-2008-a.js","./study-hub/first-2009-a.js","./study-hub/first-2010-a.js","./study-hub/first-2011-2019-a-pack.js","./manifest.webmanifest","./icon.svg"];
 self.addEventListener("install",e=>{
   e.waitUntil(caches.open(CACHE_VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()));
@@ -17,13 +17,11 @@ self.addEventListener("fetch",e=>{
     e.respondWith(fetch(e.request).then(res=>{if(res.ok){const copy=res.clone();caches.open(CACHE_VERSION).then(c=>c.put(e.request,copy)).catch(()=>{});}return res;}).catch(()=>caches.match(e.request).then(c=>c||caches.match("./index.html"))));
     return;
   }
-  e.respondWith(caches.match(e.request).then(cached=>{
-    if(cached)return cached;
-    return fetch(e.request).then(res=>{
-      if(res.ok && (url.pathname.includes("/img/")||SHELL.some(path=>url.pathname.endsWith(path.replace("./","/"))))){
-        const copy=res.clone();caches.open(CACHE_VERSION).then(cache=>cache.put(e.request,copy)).catch(()=>{});
-      }
-      return res;
-    });
-  }));
+  // V68(2026-12-18): 문제 데이터(data.js 등)도 네트워크 우선 · 실패할 때만 저장본.
+  // 브라우저 HTTP 캐시가 변경 없는 파일은 304로 처리하므로 데이터가 바뀌면 캐시 버전을 올리지 않아도 바로 반영됩니다.
+  const keep=res=>res.ok&&(url.pathname.includes("/img/")||SHELL.some(path=>url.pathname.endsWith(path.replace("./","/"))));
+  e.respondWith(fetch(e.request).then(res=>{
+    if(keep(res)){const copy=res.clone();caches.open(CACHE_VERSION).then(cache=>cache.put(e.request,copy)).catch(()=>{});}
+    return res;
+  }).catch(()=>caches.match(e.request).then(cached=>cached||Response.error())));
 });

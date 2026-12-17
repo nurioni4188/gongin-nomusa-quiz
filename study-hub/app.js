@@ -92,6 +92,9 @@
     ['backup', 'folder', '기록 백업', '백업'],
   ];
   const title = Object.fromEntries(nav.map(([page, , label]) => [page, label]));
+  // 2026-12-18 모바일 품질: 운영판(nomu-go)에서는 개발용 검증 메뉴·카드·버전 문구를 숨김. Preview·QA·로컬에서는 그대로 보임.
+  const showDev = isVercelPreview || /[?&]qa=/.test(location.search || '') || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  const navShown = showDev ? nav : nav.filter(([id]) => id !== 'verify');
   const steps = [
     ['detail', '상세답안'], ['compressed', '시험장 압축답안'],
     ['write', '직접 작성'], ['compare', '비교·복습'],
@@ -187,7 +190,7 @@
   }
 
   function renderShell() {
-    const navigation = className => nav.map(([id, symbol, label, short]) =>
+    const navigation = className => navShown.map(([id, symbol, label, short]) =>
       `<a href="#${id}" data-nav="${id}" class="${view === id ? 'active' : ''}" ${view === id ? 'aria-current="page"' : ''}>
         ${icon(symbol)}<span>${className === 'mobile-nav' ? short : label}</span>
       </a>`).join('');
@@ -198,13 +201,13 @@
         <div class="sidebar-bottom">
           <div class="protect">${icon('shield')}<div><b>Preview 전용</b><br>이 브라우저에 학습 기록 저장</div></div>
           ${locked() || S.qa ? '' : link('study-tools/', '1차 전체 문제풀이 · 집중학습')}
-          ${locked() || S.qa ? '' : link('quality-console/', '문항 품질관리 · 1·2차')}
+          ${locked() || S.qa || !showDev ? '' : link('quality-console/', '문항 품질관리 · 1·2차')}
           ${locked() || S.qa ? '' : link('study-tools/', '전체 기출 학습 · 원문대조 HOLD 포함')}
         </div>
       </aside>
       <div class="page">
         <header class="topbar"><div class="breadcrumb"><b>${title[view]}</b></div>
-          <div class="top-right"><span class="preview-pill"><i class="dot"></i>${S.qa ? '검증 기록 격리' : 'Preview'}</span></div>
+          <div class="top-right">${showDev ? `<span class="preview-pill"><i class="dot"></i>${S.qa ? '검증 기록 격리' : 'Preview'}</span>` : ''}</div>
         </header>
         <main class="main" id="main" tabindex="-1"></main>
       </div>
@@ -217,7 +220,7 @@
     document.getElementById('main').innerHTML =
       (S.storageError ? notice(esc(S.storageError), 'red') : '') +
       (locked() ? renderExam() : '') + renderRetestBanner() + pages[view]() +
-      `<footer class="footer"><span>누리온 · 공인노무사 학습·검증 허브</span><span>${esc(D.sourceVersion)}</span></footer>`;
+      `<footer class="footer"><span>누리온 · 공인노무사 학습 허브</span>${showDev ? `<span>${esc(D.sourceVersion)}</span>` : ''}</footer>`;
     bindFields();
   }
 
@@ -233,7 +236,7 @@
           <div class="hero-actions">
             ${button('2차 답안학습 시작 ' + icon('arrow'), 'start-essay', 'white')}
             ${button('최근 문항 이어풀기', 'continue', 'ghost')}
-            ${locked() || S.qa ? '' : '<a class="button ghost" href="quality-console/">문항 품질관리</a>'}
+            ${locked() || S.qa || !showDev ? '' : '<a class="button ghost" href="quality-console/">문항 품질관리</a>'}
             ${locked() || S.qa ? '' : '<a class="button ghost" href="study-tools/">1차·2차 전체 기출 연습</a>'}
           </div>
         </div>
@@ -264,11 +267,11 @@
           ${progressLine('1차 기존 허브 풀이 기록(2022~2026)', doneFirst, firstRows.length)}
           <p class="muted small">최근 문항 · ${row.year}년 ${esc(row.subject)} · ${esc(row.topic)}</p>
         </section></div>
-        <div><section class="card"><div class="section-head"><h2>Preview 검증</h2></div>
+        ${showDev ? `<div><section class="card"><div class="section-head"><h2>Preview 검증</h2></div>
           <p class="muted">PC 1440px와 모바일 360·390px에서 답안 저장, 복원, 실전 모드와 JSON 백업을 확인합니다.</p>
           ${button('검증 대시보드', 'verify', 'primary')}
           ${!locked() && !S.qa ? `<p class="original-link">${link(sourcePath('index.html'), '기존 1차 RC35')}</p>` : ''}
-        </section></div>
+        </section></div>` : ''}
       </div>`;
   }
 
