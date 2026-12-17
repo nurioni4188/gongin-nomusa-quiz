@@ -39,3 +39,8 @@
 }
 @media(max-width:700px) and (prefers-color-scheme:dark){#focusPanel .commandbar{background:rgba(24,28,26,.97);border-top-color:#333}}
 @media print{#focusPanel .commandbar{position:static}}
+
+/* 2026-12-17 디자인 정리: 터치 크기·글자 */
+@media(min-width:701px){.mast nav a{min-height:40px;display:inline-flex;align-items:center}}
+#question button[data-choice]{min-height:48px}
+@media(max-width:700px){.stem{font-size:16px}#question button[data-choice]{font-size:15px}.study-status{font-size:13px}}
