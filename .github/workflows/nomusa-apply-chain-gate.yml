@@ -13,6 +13,7 @@ on:
       - 'source-corrections-*.js'
       - 'review/NOMUSA_APPLY_CHAIN_BASELINE.json'
       - 'scripts/nomusa-apply-chain-gate.py'
+      - 'scripts/nomusa-build-bundle.py'
       - '.github/workflows/nomusa-apply-chain-gate.yml'
   push:
     branches:
@@ -25,6 +26,7 @@ on:
       - 'data.js'
       - 'review/NOMUSA_APPLY_CHAIN_BASELINE.json'
       - 'scripts/nomusa-apply-chain-gate.py'
+      - 'scripts/nomusa-build-bundle.py'
       - '.github/workflows/nomusa-apply-chain-gate.yml'
   workflow_dispatch:
 
@@ -47,6 +49,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: 묶음 파일이 원본 스크립트와 같은지 검사 (2026-12-18)
+        run: python scripts/nomusa-build-bundle.py --check
       - name: 브라우저 테스트 도구 설치
         run: |
           python -m pip install --disable-pip-version-check playwright==1.56.0
