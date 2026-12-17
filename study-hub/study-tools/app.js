@@ -224,7 +224,7 @@ function renderQuestion(){
      '<p class="rationale-notice">선택지별 독립 논증·교열 대기</p>')+
    '</details>':'';
  const reviewStatus=rec.dueAt?'다음 복습: '+new Date(rec.dueAt).toLocaleDateString('ko-KR'):'복습 간격 미설정';
- E('question').innerHTML='<div class="question-head"><span class="eyebrow">'+esc(q.y+'년 · '+q.s+' · '+q.n+'번')+'</span><span class="tag hold">'+(approved?(q.thirdPartyKeyP5D?'학원 정답표 대조':'정답표 대조')+' · 전문가 승인 HOLD':'정답 근거 HOLD')+'</span></div>'
+ E('question').innerHTML='<div class="question-head"><span class="eyebrow">'+esc(q.y+'년 · '+q.s+' · '+q.n+'번')+'</span><span class="tag hold">'+(approved?(q.thirdPartyKeyP5D?'학원 정답표 기준':'정답표 기준')+' · 해설 검수 중':'정답 확인 중')+'</span></div>'
   +'<div class="question-id">'+esc(q.k)+'</div>'+(imageOnly?'':'<div class="stem">'+esc(q.q||'텍스트 원문 대조 필요 · 기존 1차 문제지에서 확인하세요.')+'</div>')
   +sourceIntegrity+sourcePageHelp+sourceNote+cropHTML+optionHTML+answer+officialExplanation+draftRationale
   +(q.fullStage?'<div class="evidence-links">'+evidenceLinks.join(' ')+'</div>':'')
