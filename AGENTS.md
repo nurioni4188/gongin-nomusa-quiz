@@ -12,6 +12,7 @@ Codex, ChatGPT, Claude 등 이 저장소를 여는 모든 AI 에이전트는 작
   `python scripts/nomusa-apply-chain-gate.py .` (CI: `.github/workflows/nomusa-apply-chain-gate.yml`) 통과 필수.
   특히 `answerStatus`·`sourceOnly`·`approved` 같은 **상태 필드 변경**은 V2~V15 적용 체인을 끊을 수 있다(2026-12-16 장애, 7장).
 - 운영 배포 절차는 7장을 따른다.
+- **스크립트 묶음(2026-12-18~):** `study-hub/`·`second/` index.html은 `BUNDLE-SOURCES` 주석 목록 순서로 만든 `hub-bundle.js`·`second-bundle.js`만 불러온다. 원본 .js나 목록을 고치면 `python scripts/nomusa-build-bundle.py`로 묶음을 다시 만들어 같은 커밋에 넣는다(안 하면 CI FAIL).
 
 ## 1. 작업 범위
 - 작업 브랜치·PR·배포 방식은 0장을 따른다. (옛 `review/nomusa-auto-v1-20year-gate-20261115`·Draft PR #3은 2026-12-16 정리 완료)
@@ -98,6 +99,7 @@ python scripts/nomusa-v23-validation-ledger.py .
 | 2026-12-18 06:36 이전(반영 확인 시각) | `gongin-nomusa-rc27-preview-dmewz9xzf` | acd4803 (PR #58, Git 소스) | 1차 홈·집중학습 표시 정리(문항 범위·진행률 기준·학습자용 상태 배지·품질관리 링크 숨김), 로컬 360px 오류 0건 |
 | 2026-12-18 06:39~06:43 | `gongin-nomusa-rc27-preview-l9nhfgcus` | 7a83667 (PR #59, Git 소스) | 홈·집중학습 푼 문항 수 읽기 전용 합산 표시(저장키 변경 없음), 오류 0건 |
 | 2026-12-18 06:58 | `gongin-nomusa-rc27-preview-aslh7o56w` | 2500d30 (PR #60, Git 소스) | 모바일 품질 보정(글자 12px·대비 4.5:1·터치 44px, 운영판 개발용 표시 숨김, SW v68 네트워크 우선), 모바일웹 품질평가 73→89점, 오류 0건 |
+| 2026-12-18 07:16 | `gongin-nomusa-rc27-preview-8le4c26sj` | 2e63ef1 (PR #62, Git 소스) | 학습 허브·2차 논술 스크립트 묶음(요청 257→7, 248→8; `scripts/nomusa-build-bundle.py --check` CI 추가), 오류 0건 |
 
 ### 브랜치·태그 현황 (2026-12-16 정리 후)
 - 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
