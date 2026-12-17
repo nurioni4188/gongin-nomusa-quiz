@@ -528,6 +528,7 @@ nav.tabs .n27-essay-entry:focus-visible{outline:3px solid var(--warn);outline-of
 .chip{min-height:44px}
 @media(max-width:640px){.chip{font-size:13.5px;min-height:44px;padding:10px 13px}.muted{font-size:13.5px}.section-side{font-size:12.5px}.cell small{font-size:12px}.stat small,.stat .lbl{font-size:13px}.cell b{font-size:13px}.grid .s,.grid .h{font-size:12px}.hero-points span{font-size:12px}.section-kicker{font-size:12px}.stat span{font-size:12px}small{font-size:max(11px,.8em)}.sub strong{font-size:inherit}}
 </style>
+<link rel="stylesheet" href="mobile-quality.css">
 </head>
 <body>
 <header class="top"><div class="topin">
@@ -760,7 +761,7 @@ function vHome(){
       <div class="hero-points"><span>✓ 연습·실전</span><span>✓ 자동 저장</span><span>✓ 오답 복습</span></div>
     </div>
     <div class="hero-side" aria-label="이 화면 학습 진행률 ${Math.round(done/tot*100)}퍼센트">
-      <div class="hero-ring" style="--progress:${(done/tot*100).toFixed(2)}%"><div><b>${Math.round(done/tot*100)}%</b><small>이 화면 진행률</small></div></div>
+      <div class="hero-ring" style="--progress:${(done/tot*100).toFixed(2)}%"><div><b>${Math.round(done/tot*100)}%</b><small>진행률</small></div></div>
       <p><strong>${done.toLocaleString()}</strong> / ${tot.toLocaleString()}문항 완료</p>${allDoneLine()}
     </div>
   </section>

@@ -1,0 +1,98 @@
+/* 2026-12-18 모바일 품질 보정 (PR: review/mobile-quality-20261218)
+   - 글자 12px 이상, 본문 대비 4.5:1 이상, 터치 대상 44px 이상
+   - 4개 화면(/, /study-hub/, /study-hub/study-tools/, /second/)에서 맨 마지막에 불러와 기존 스타일 위에 덮어씀
+   - 색·크기만 바꾸고 구조·기능·저장 동작은 건드리지 않음 */
+
+/* ---------- 1차 홈 (/) ---------- */
+html body .logo small,
+html body #tabs button span,
+html body #tabs a span,
+html body .stats .stat > span,
+html body .stat b small,
+html body .hero-eyebrow,
+html body .hero-side p,
+html body .hero-ring small,
+html body .setup-card-head span { font-size: 12px !important; }
+html body .hero .sub { font-size: 13px !important; }
+@media (prefers-color-scheme: light) {
+  html:not([data-theme="dark"]) body .section-kicker { color: #3b6a58 !important; }
+  html:not([data-theme="dark"]) body .stat b small,
+  html:not([data-theme="dark"]) body .setup-card-head span { color: #56606b !important; }
+}
+html body .hero-ring small { line-height: 1.2; }
+html body .icon-btn, html body #themeBtn { min-height: 44px; min-width: 44px; }
+
+/* ---------- 학습 허브 (/study-hub/) ---------- */
+html body .year-card small,
+html body .progress-heading span,
+html body .mobile-nav a span,
+html body .stat .stat-top,
+html body .stat .unit,
+html body .stat p,
+html body .button.mini,
+html body .page-title p,
+html body .section-head p,
+html body .footer span { font-size: 12px !important; }
+html body .hero-actions .button,
+html body .hero > div > p { font-size: 13px !important; }
+html body .year-card small { color: #56634f !important; }
+html body .progress-heading span,
+html body .progress-heading span b,
+html body .stat .unit,
+html body .stat p,
+html body .stat p .button.mini,
+html body .footer span { color: #59645a !important; }
+html body .muted,
+html body .muted a,
+html body .page-title p,
+html body .section-head p { color: #5a6364 !important; }
+html body .button { height: auto !important; min-height: 44px !important; }
+html body .button.mini { display: inline-flex; align-items: center; }
+
+/* ---------- 집중학습 (/study-hub/study-tools/) ---------- */
+html body .mini-stat,
+html body .tag,
+html body .question-id,
+html body .question-foot,
+html body main > footer { font-size: 12px !important; }
+html body .study-status,
+html body .question-id,
+html body .question-foot,
+html body .export-area p,
+html body .note,
+html body main > footer { color: #56685c !important; }
+html body .tick input { width: 24px !important; height: 24px !important; flex: 0 0 24px !important; }
+html body .toolbar select,
+html body .toolbar input:not([type=checkbox]) { height: 44px !important; }
+html body .mast nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+
+/* ---------- 2차 논술 (/second/) ---------- */
+html body .v1090-kpis small,
+html body .n27-tag,
+html body .v1090-overline,
+html body .v1090-warning,
+html body .v1090-foot { font-size: 12px !important; }
+html body .v1090-kpis small { color: #55646b !important; }
+html body .n27-note,
+html body .n27-note b,
+html body .n27-note strong,
+html body > footer { color: #535b64 !important; }
+html body > footer { padding-left: 16px; padding-right: 16px; }
+html body details > summary { min-height: 44px; box-sizing: border-box; }
+html body .n27-detail a:not(p a):not(li a),
+html body .n1079-question-tools a { display: inline-flex; align-items: center; min-height: 44px; }
+html body .n27-detail select,
+html body .n27-filters select,
+html body .n27-filters input,
+html body .btn,
+html body .v1090-shell button,
+html body .v1090-shell select { height: auto !important; min-height: 44px !important; }
+html body .n27-detail input[type=checkbox],
+html body .n27-detail input[type=radio],
+html body .v1090-shell input[type=checkbox] { width: 24px !important; height: 24px !important; flex: 0 0 24px; }
+
+/* 학습 허브 요약 카드: 좁은 화면에서 3열이면 글자·버튼이 잘려 1열로 */
+@media (max-width: 480px) {
+  html body section.stats { grid-template-columns: 1fr !important; }
+  html body section.stats .button.mini { white-space: normal; }
+}
