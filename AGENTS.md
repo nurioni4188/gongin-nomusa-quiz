@@ -95,6 +95,9 @@ python scripts/nomusa-v23-validation-ledger.py .
 | 2026-12-16 13:05 | `gongin-nomusa-rc27-preview-4j3a7z9fr` | 1cf1750 (PR #12, Git 소스) | 1차 사회보험법 7문항 전사(67/686, 채점 잠금 유지)·개정 11건 연혁 대조, 오류 0건 |
 | 2026-12-16 17:33 | `gongin-nomusa-rc27-preview-a0ow8rfjc` | 39e5d56 (PR #16, Git 소스) | 1차 전사 509/686(채점 잠금 유지), OCR 전사 대조 게이트 도입, 오류 0건 |
 | 2026-12-16 18:14 | `gongin-nomusa-rc27-preview-8xllx3r3n` | 640d725 (PR #21, Git 소스) | 1차 493문항 채점 개방(P5 공식 최종정답 근거, 복수정답 2건 잠금), 오류 0건 |
+| 2026-12-18 06:36 이전(반영 확인 시각) | `gongin-nomusa-rc27-preview-dmewz9xzf` | acd4803 (PR #58, Git 소스) | 1차 홈·집중학습 표시 정리(문항 범위·진행률 기준·학습자용 상태 배지·품질관리 링크 숨김), 로컬 360px 오류 0건 |
+| 2026-12-18 06:39~06:43 | `gongin-nomusa-rc27-preview-l9nhfgcus` | 7a83667 (PR #59, Git 소스) | 홈·집중학습 푼 문항 수 읽기 전용 합산 표시(저장키 변경 없음), 오류 0건 |
+| 2026-12-18 06:58 | `gongin-nomusa-rc27-preview-aslh7o56w` | 2500d30 (PR #60, Git 소스) | 모바일 품질 보정(글자 12px·대비 4.5:1·터치 44px, 운영판 개발용 표시 숨김, SW v68 네트워크 우선), 모바일웹 품질평가 73→89점, 오류 0건 |
 
 ### 브랜치·태그 현황 (2026-12-16 정리 후)
 - 원격 브랜치: `feature/nomusa-prd-v80`(기본·운영 소스), `main`(공개 `gongin-nomusa-quiz.vercel.app` 연결, 변경 금지) 두 개만 유지.
