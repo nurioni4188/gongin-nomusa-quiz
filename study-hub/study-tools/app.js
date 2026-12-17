@@ -151,7 +151,7 @@ function updatePool(preferredId){
 function current(){return pool[cursor]||null}
 function renderQuestion(){
  const q=current();
- E('focusCount').textContent=questions.length.toLocaleString('ko-KR')+'개 ID · 기존 오답 '+savedWrong.size+'개';
+ E('focusCount').textContent=visibleQuestions.length.toLocaleString('ko-KR')+'문항 · 내 오답 '+savedWrong.size+'개';
  E('sourceCoverage').textContent=complete.failures.length?
    '원장 로드 오류 '+complete.failures.length+'건 · 전체 수록 상태 HOLD':
    '1차 '+questions.length.toLocaleString('ko-KR')+'개 ID 조회 · 103 집중검토 '+complete.report.first103+' · 원문대조 '+complete.report.first686+' · 원문 미확인 문항은 선택지·정답 공개 HOLD';
@@ -415,4 +415,14 @@ window.NOMUSA_STUDY_TOOLS_READONLY=Object.freeze({
  getState:()=>({selectedAnki:cardItems().length,lastId:store.lastId,reviewItems:Object.keys(store.items).length}),
  hasScoringMutation:false,storageKey:STORAGE
 });
+})();
+
+// 2026-12-17 편의: 모바일 좌우 밀기(이전·다음), PC 키보드(1~5 선택 · Enter 정답 · ←/→ 이동). 데이터·저장키 변경 없음.
+(()=>{const q=document.getElementById('question');if(!q)return;let sx=0,sy=0,t=0;
+ q.addEventListener('touchstart',e=>{const p=e.changedTouches[0];sx=p.clientX;sy=p.clientY;t=Date.now();},{passive:true});
+ q.addEventListener('touchend',e=>{const p=e.changedTouches[0],dx=p.clientX-sx,dy=p.clientY-sy;if(Date.now()-t>700||Math.abs(dx)<70||Math.abs(dy)>45)return;const b=document.getElementById(dx<0?'next':'prev');if(b&&!b.disabled)b.click();},{passive:true});
+ document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const tag=(e.target&&e.target.tagName)||'';if(/INPUT|TEXTAREA|SELECT/.test(tag)||e.target.isContentEditable)return;const panel=document.getElementById('focusPanel');if(!panel||panel.hidden)return;
+  if(/^[1-5]$/.test(e.key)){const b=q.querySelector('button[data-choice="'+e.key+'"]');if(b){b.click();e.preventDefault();}}
+  else if(e.key==='Enter'&&e.target===document.body){const b=document.getElementById('reveal');if(b&&!b.disabled){b.click();e.preventDefault();}}
+  else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const b=document.getElementById(e.key==='ArrowRight'?'next':'prev');if(b&&!b.disabled){b.click();e.preventDefault();}}});
 })();
