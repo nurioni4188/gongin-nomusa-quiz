@@ -44,3 +44,25 @@
 @media(min-width:701px){.mast nav a{min-height:40px;display:inline-flex;align-items:center}}
 #question button[data-choice]{min-height:48px}
 @media(max-width:700px){.stem{font-size:16px}#question button[data-choice]{font-size:15px}.study-status{font-size:13px}}
+/* V1.1 UX(2026-12-17): 정답·오답 표시, 필터 접기, 터치 영역 */
+.choice.correct{border:2px solid #2f8a5b;background:#e3f4ea}
+.choice.correct .num::after{content:" ✓";color:#2f8a5b}
+.choice.wrong{border:2px solid #c2453d;background:#fdecea}
+.choice.wrong .num{color:#a3322b}.choice.wrong .num::after{content:" ✗";color:#a3322b}
+.answer .result{display:block;font-weight:800;font-size:16px;margin-bottom:4px}
+.answer .result.ok{color:#256b47}.answer .result.ng{color:#a3322b}.answer .result.none{color:#5b6b63}
+.filter-fold{border:1px solid #dbe4df;border-radius:12px;background:#fff;margin:8px 0 10px}
+.filter-fold>summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;cursor:pointer;list-style:none;font-size:14px}
+.filter-fold>summary::-webkit-details-marker{display:none}
+.filter-fold .filter-label{font-weight:800;color:#285a4f;flex:0 0 auto}
+.filter-fold #filterSummary{flex:1 1 auto;color:#3c5249;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.filter-fold .filter-edit{flex:0 0 auto;font-size:13px;font-weight:700;color:#285a4f;border:1px solid #b9cfc3;border-radius:8px;padding:4px 10px}
+.filter-fold[open] .filter-edit{visibility:hidden}
+.filter-fold>.toolbar{margin:0;border:0;border-top:1px solid #e6ece8;border-radius:0 0 12px 12px}
+.tick{min-height:44px;cursor:pointer}
+.tick input{width:22px!important;height:22px!important;flex:0 0 22px}
+.question-foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+.choice .num{white-space:nowrap}
+.answer:has(.result.ng){background:#fdecea;color:#7d2a24}
+.export-actions label.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+footer a,.mast a.home{display:inline-flex;align-items:center;min-height:44px}

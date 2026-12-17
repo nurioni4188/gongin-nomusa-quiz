@@ -144,11 +144,19 @@ function updatePool(preferredId){
  const year=E('fYear').value,subject=E('fSubject').value,query=E('fQuery').value.trim().toLowerCase();
  pool=visibleQuestions.filter(q=>(!year||String(q.y)===year)&&(!subject||q.s===subject)
   &&(!query||[q.k,q.q,q.s,String(q.n)].some(x=>plain(x).toLowerCase().includes(query)))
-  &&(!E('fWrong').checked||isWrong(q))&&(!E('fDue').checked||due(q)));
+  &&(!E('fWrong').checked||isWrong(q))&&(!E('fDue').checked||due(q)))
+  .sort((a,b)=>Number(b.y)-Number(a.y));/* V1.1 UX: 전체 연도는 최신 연도(2026)부터 · 같은 연도 안 순서는 그대로 */
+ updateFilterSummary();
  const i=pool.findIndex(q=>q.k===(preferredId||store.lastId));
  cursor=i>=0?i:0;revealed=false;start=Date.now();renderQuestion();
 }
 function current(){return pool[cursor]||null}
+// V1.1 UX: 정답을 보면 정답 선택지는 초록, 내가 고른 오답은 빨강으로 표시하고 맞음/틀림을 한 줄로 알려 줍니다(정답표 대조 승인 문항만).
+function markCls(q,rec,n){if(!revealed||!confirmKey(q))return '';const a=Number(q.a[0]);return n===a?' correct':(rec.choice===n?' wrong':'');}
+function resultLine(q,rec){const a=Number(q.a[0]);if(!rec.choice)return '<span class="result none">선택하지 않았습니다.</span> ';return rec.choice===a?'<span class="result ok">✓ 맞았습니다.</span> ':'<span class="result ng">✗ 틀렸습니다. 내 선택 '+rec.choice+'번 · 정답 '+a+'번</span> ';}
+// V1.1 UX: 선택하면 바로 정답 확인(기본 켜짐). 화면 설정이라 학습기록과 분리된 키에 저장합니다.
+const instantKey='nomusa_first_instant_check_v1';let instantCheck=true;try{instantCheck=localStorage.getItem(instantKey)!=='off';}catch(e){}
+function updateFilterSummary(){const sm=document.getElementById('filterSummary');if(!sm)return;const y=E('fYear').value,s=E('fSubject').value,q=E('fQuery').value.trim();const parts=[y?y+'년':'전체 연도',s||'전체 과목'];if(q)parts.push('검색: '+q);if(E('fWrong').checked)parts.push('오답만');if(E('fDue').checked)parts.push('복습 예정만');sm.textContent=parts.join(' · ');}
 function renderQuestion(){
  const q=current();
  E('focusCount').textContent=visibleQuestions.length.toLocaleString('ko-KR')+'문항 · 내 오답 '+savedWrong.size+'개';
@@ -165,9 +173,9 @@ function renderQuestion(){
  const imageOnly=isImageOnlyOfficial(q);
  const optionHTML=imageOnly?
   '<figure class="source-crop"><figcaption>공식 문제지 원본 문항 이미지 · 선택지는 이미지에서 확인하세요 (누르면 크게 보기)</figcaption><a href="../../img/'+encodeURIComponent(q.img)+'" target="_blank" rel="noopener"><img loading="lazy" alt="'+esc(q.k)+' 원본 문항 이미지" src="../../img/'+encodeURIComponent(q.img)+'"></a></figure>'+
-  '<div class="options">'+[1,2,3,4,5].map(n=>'<button type="button" class="choice'+(rec.choice===n?' chosen':'')+'" data-choice="'+n+'"><span class="num">'+n+'</span><span>'+'①②③④⑤'[n-1]+' (이미지의 '+n+'번 선택지)</span></button>').join('')+'</div>':
+  '<div class="options">'+[1,2,3,4,5].map(n=>'<button type="button" class="choice'+(rec.choice===n?' chosen':'')+markCls(q,rec,n)+'" data-choice="'+n+'"><span class="num">'+n+'</span><span>'+'①②③④⑤'[n-1]+' (이미지의 '+n+'번 선택지)</span></button>').join('')+'</div>':
  Array.isArray(q.o)&&q.o.length===5?
-  '<div class="options">'+q.o.map((value,i)=>'<button type="button" class="choice'+(rec.choice===i+1?' chosen':'')+'" data-choice="'+(i+1)+'"><span class="num">'+(i+1)+'</span><span>'+esc(value)+'</span></button>').join('')+'</div>':
+  '<div class="options">'+q.o.map((value,i)=>'<button type="button" class="choice'+(rec.choice===i+1?' chosen':'')+markCls(q,rec,i+1)+'" data-choice="'+(i+1)+'"><span class="num">'+(i+1)+'</span><span>'+esc(value)+'</span></button>').join('')+'</div>':
   '<div class="hold">이 문항의 선택지 전사·구조화는 확인되지 않았습니다. 원본 문제지를 열어 직접 확인해야 합니다.</div>'+
   '<div class="manual-choice" role="group" aria-label="원전 확인 후 예상 답안 선택"><p>원문을 확인했다면 본인의 예상 답안을 선택하세요. <strong>자동채점·정답 확정이 아닙니다.</strong></p><div class="manual-choice-buttons">'+[1,2,3,4,5].map(n=>'<button type="button" class="choice'+(rec.choice===n?' chosen':'')+'" data-choice="'+n+'" aria-label="내 예상 선택지 '+n+'번">'+n+'번</button>').join('')+'</div></div>';
  const approved=confirmKey(q);
@@ -196,7 +204,7 @@ function renderQuestion(){
   '<div class="hold">원문·선택지 전사 미확인: 아래 근거를 확인하며 학습 메모를 작성할 수 있지만, 공식 문제풀이와 채점은 HOLD입니다.</div>':
   (q.fullStage?'<div class="hold">원문 전사 초안 · 독립 교열 대기 · 정답·해설 최종승인 HOLD</div>':'');
  const answer=revealed?
-  '<div class="'+(approved?'answer':'hold')+'">'+(approved?'기존 정답표 번호 <strong>'+Number(q.a[0])+'번</strong> · 최종 내용 승인과 별개입니다.':'원본 선택지·정답표 일대일 대조 미확인 · 정답 공개 HOLD')+'</div>':'';
+  '<div class="'+(approved?'answer':'hold')+'">'+(approved?resultLine(q,rec)+'기존 정답표 번호 <strong>'+Number(q.a[0])+'번</strong> · 최종 내용 승인과 별개입니다.':'원본 선택지·정답표 일대일 대조 미확인 · 정답 공개 HOLD')+'</div>':'';
  const explEntry=revealed?window.NOMUSA_V108_EXPLANATIONS?.entries?.[q.k]:null;
  const officialExplanation=!revealed?'':
   explEntry?
@@ -234,7 +242,7 @@ E('question').addEventListener('input',ev=>{
 E('question').addEventListener('click',ev=>{
  const btn=ev.target.closest('[data-choice]'),q=current();
  if(!btn||!q)return;
- item(q.k).choice=Number(btn.dataset.choice);save();renderQuestion();
+ item(q.k).choice=Number(btn.dataset.choice);save();if(instantCheck&&confirmKey(q))revealed=true;renderQuestion();
 });
 E('prev').onclick=()=>go(cursor-1);E('next').onclick=()=>go(cursor+1);
 E('reveal').onclick=()=>{revealed=!revealed;renderQuestion()};
@@ -399,6 +407,9 @@ function switchTo(next){
 }
 E('showFocus').onclick=()=>switchTo('focus');E('showPdf').onclick=()=>switchTo('pdf');
 selectPItems();
+// V1.1 UX: 휴대폰에서는 필터를 접어 문제가 첫 화면에 보이게 합니다(펼치면 그대로 사용).
+(()=>{const tb=document.querySelector('#focusPanel .toolbar');if(!tb||tb.closest('details'))return;const d=document.createElement('details');d.className='filter-fold';d.open=!window.matchMedia('(max-width:700px)').matches;d.innerHTML='<summary><span class="filter-label">문제 범위</span><span id="filterSummary">전체 연도 · 전체 과목</span><span class="filter-edit">변경</span></summary>';tb.parentNode.insertBefore(d,tb);d.appendChild(tb);
+ const lab=document.createElement('label');lab.className='tick instant-tick';lab.innerHTML='<input type="checkbox" id="fInstant"> 선택하면 바로 정답 확인';tb.appendChild(lab);const cb=lab.querySelector('input');cb.checked=instantCheck;cb.onchange=()=>{instantCheck=cb.checked;try{localStorage.setItem(instantKey,instantCheck?'on':'off')}catch(e){}};})();
 updatePool();
 updateCardCount();
 if(location.hash==='#pdf')switchTo('pdf');
